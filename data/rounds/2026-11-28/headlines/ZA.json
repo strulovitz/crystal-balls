@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "round": "2026-11-28",
+  "code": "ZA",
+  "name": "South Africa",
+  "window_start": "2026-11-21",
+  "window_end": "2026-11-28",
+  "fetched_at": "2026-11-28T23:42:24+02:00",
+  "total_items": 79,
+  "sources": [
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "count": 13,
+      "relevant_before_cap": 13,
+      "filtered_out": 87,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "S&P lifts South Africa ratings on improving fiscal position",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQklQRkxLSGpCOEgyT2VnaDRTWTFpZ2gteFI2SHhaN2EwYW1zZHllNUVJY0RPYnJ6UjBlN2QwX0FHZC1ZWlZhc2VLSk45eWx0SmdJbDF0cGpiazRCQWE3emI5VEs4cDVRT2UtMEUyeWx1REd1TXJQTVFoajFQZWg4Vmh1ZmRCUGVQME51NU5QZnBTVEd3V1NRelYtZG45Q2swM0JqRFhBdw?oc=5"
+        },
+        {
+          "title": "Johannesburg picks Mashaba as mayor in ANC-backed deal",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFYzUXM4NkFwbnZYYkx3c1RoTGE4VTRuei1BUlZtZUN0ZVZBcDBBR1I3dHZCcGJ1WTgxLXE3dERES080VktEUWQ0bjkxdTJhelZxRzA0SUs1bDNhazlSRHZrTE40RnhHQ0g2ZElnWVVNZlRBTXk0eVVFM0phN2dfSUozRXc1ekszVERaSzdNWGlkNl9ONWxaTGVXRjY5ZVhIeXc?oc=5"
+        },
+        {
+          "title": "Explainer: Has organised crime penetrated South Africa's police and justice system?",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGhLcXI5V0liWmJVdW5rVTdvbVY0U2VjSkpsWGdiOGNyd2VaRkZqSE1zaW9PbG9nS3BJNWtHLUdpUXhLUWk5UXFhSXAzLTJmLTVVZXZQdm1qdlJVTmlUOC1rb2tNUjJlelhRMVp6YmJ3QmczUHBQbnlLVmlPOUF2blU4dTJQMjlPeWJ5OFN4XzZxcG1NbklrNEtTd0llX1pHaEtZdk1CdDAtNXZzcHVFNGJGMmdsRkJZN1hzdWFDWmJadzg?oc=5"
+        },
+        {
+          "title": "South African retailer SPAR flags up to 50% drop in annual earnings",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWw5V3ViazJGb2FXUVJxemlRTy1EU29iSnZFRnRndGowc0U1cTFiMUwyRmwzSzRvSGJyeThPQTRYZVNpMmpaTC13WHB0NjlCWS1xY2xQUS1nZWZIUmpFTDZTUjlYTS15OHRoSmN0bkZLTmljN0Y4bk1HZlVxdElYenlKYTBseFNCRjA2OFpPaS0yQTg0Qkx0WWlDNkNaN005U290OS1kRHpJVHNIZFE?oc=5"
+        },
+        {
+          "title": "Two bowlers out of South Africa squad for Bangladesh series",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN21Bd3JvMW1MS3hGQkVWeThQODFMcHFqczJYcUF2MzRhaVR2OHFudGg0M2ZRUlhKeE9XRExKNkZDQ3UzTk9SSTNycUtLVGMzNnNKaXA1QkxyWkt6c1ZRNS1Uc0haalBuODBtaGNhWWpQelFkc1dUU0w5UWRnektveEQ5X0c4eVh6X19Db2NULUFwV1ZQZW5ZSmFKNmtvQkFPejFHOFB3?oc=5"
+        },
+        {
+          "title": "South African rand holds steady after October producer inflation",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejFWZndKZmdWbWwyZzN0aUtyQll5YlRvbHp2MnEtODJJdWppNFdGdUtlaFNTQ2stQ0E4elBzbTdkMXVFTUZWQWFSRTNHLUxfY0hPcEVQUms2RGdwdnJZNnc0c1F3bzZIX3JUOWpXcF9PeV9mYVQwVkNXMm5meUEwdkRhVy1CZWkxSWY0WXcyUUZDWXpEb1VTaDFvNVRoOGROTE9LMDVRcw?oc=5"
+        },
+        {
+          "title": "South African leader wins reprieve in impeachment threat over cash in sofa",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVk9EcXVDa196N2RoazJVYUFyYjJqNFdJc290RDVfZTRZaGRqY2kzRVNNRTV4X1JWQVpSTDlydUlrakxsT29yeUYtVUlfOW4tLWxqV1ZSY0k1cEJNd0VZb1hubzFyTFZ3MzYzUWtWNExtVGJGV3o0SG5OdGtWUE9KbWFqSFdncWpBcFVJMGpINzNySVcwLV9UWk5yaWtSbFhnT3hYXzRLR3FJcnNVczFYTWY2bUZjekJpcnM0?oc=5"
+        },
+        {
+          "title": "South African rand eases, with US inflation data in focus",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlVVOWFGRmwwd21mNktNbFJuZzVvTGpOYXczbGFaREwzZUZWRmo4WjhPZ2NWc3NxSlJmNFJ2WWlyaWlmTjRVc1NoTjRlelNieFNodjFXb1BWNzF2WkY5d01jOV9wOUFyLUItN1JaU3BQZ0h1Wk12Wk5RLVBJTVNzU1hzOU5GUXB0czFmRFNfVEVXbFpXdExudWRfMEw3aXBMMzBvSQ?oc=5"
+        },
+        {
+          "title": "South African rand weakens as focus shifts to US inflation data",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWY2RzNzT1B3UmdMVS02RzlLQUVHeDg3N0d3ZEVFc2dJeHp1a1ZaN0libnlNbE9SekMyUlVZRmJKcGhHTzV2NFVsTmNxM0F6VzJDWkRYZURTbU1VOHlUNHl2dDk5eXVUcFBzTlBrVk02bzZnLVYzVl8yRDJMOFhvdldDUi0tb0JPcGNuZHVNZWdvOFNnSVp1OXIxenVVVkktTXlJSzlB?oc=5"
+        },
+        {
+          "title": "South Africans Marx, Nche shortlisted for world player of the year award",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2xfSHpYWmVuTG90TFZKWGtDaGZQUHZ2djd5czZaLWdZajNXTFpzUFB0ck5zeXVSX2wwVmVkRmN4RXVFaWRfNGVjaVR6ZEFFb3FWU3FDLWctd3A5VGsySWJYakZLYjZZUHBQY0RBVWhlbWFPczBSckE1Q08zaXNEb3lhVjZIeG1fazZLakNpeEhFYXBqeVlJTmNKY3FhZnllSVJTQ282UTA0Y25zTXc?oc=5"
+        },
+        {
+          "title": "Vitol expects to start $2.3 billion South African LNG project in late 2028",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPem13Wk1GdEVZUGxDbXlYLUtUOVVBV2NLTnRXYjhBRTRWMnJDQ2NHdnBpd3BNUTFHZUFsOXVIUEh5Y3dxX2dwaTYwSVFQYWZnMEFrZjRsa1JKbkNYVWRMeXhSWGxOR1NrZE9tYjFvRUNmWFEwYXlVZGdMbi0ycEg1MjlvQUNId3BZQlY0REl5cUZFX3VITTVabTBVaWZueXE1UktmaW12TGNFX2ZYTWpaMl8xek9iT0d5Q0E?oc=5"
+        },
+        {
+          "title": "South African rand gains as commodity prices rise and dollar weakens",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1dzajc5TC1sVnNkQXJfS2hwXzNRdDJjN3d1WUVBamJNNmRQV3FQSXo2Y1BIMmhjYW1JYUg5UGJCVlA2dENsR1Y3SGY0TTQ1OHlFdXFrZnUxVDF3QjBLeDVmV1FQc1V5Y21HU0s0dGFxSUhkZWliQUZ5SGFRVW9aZDNiZXFqVjV0aWU5QWExc0lTTWJaanRYOFkyU0UxVWRTeU9UWW1DT1A0Wm5TU3I4?oc=5"
+        },
+        {
+          "title": "South Africa suffer Ireland defeat but book Nations Championship final spot",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmlYZlVVbUhZZndpWmFjY3pZSXh4NWRqRnBMdWtaNUtjUXhvbkFlV1ZIektlQWlwTWlod2JBMWQwZ2ZQY1ZTSHBlZzg4OFJkdnJZMXNzZzUyWmtkeU9zWjNDRVV5VVdfdjQ0WUV5ckl3amJtZzc2OU1vWmxzVGRUaXljVUliQXFwYXVBcDQyak9JMnRHZ2NHVmpaWmxPRkZHX0VjVkxlV0ZmRXlwSmlJaTRDdEY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "count": 12,
+      "relevant_before_cap": 12,
+      "filtered_out": 87,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Tiny bee hotels open a hidden world of city pollinators in South Africa",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnVRMk5DOFVZb1hLcURSbTdIVnFfVmptakNYZ1ktZXZxY1JLU3hmRWR5bi1maGdYNXYxdHBiQjhUa3ZHLW10bFowMTJIeDFlX1FyOFZRZDFqN2xZQ1RGYnQ2Mk5JNjdQOU02WGVIdFk0b0Jja19wLU1WNDZwQ2hkRDdyanpfcHZlOXVvUjY1MjdqWU5xZzhNSUo3OHNJUzVmRng0dG1ZQlE3Nk1xT1E?oc=5"
+        },
+        {
+          "title": "South Africa's Biovac aims to dramatically increase vaccine production with help from an EU loan",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVMVmtPLUZMZVd2QUFrRjNGM0c5MVRrSDJWcFlLekh2R0VjdEFRNnE1bTZFTFVIc1lDUkItWTY2dkZyckJiVDE1THJSYnBOR2xXUGFabGRMMDhKZVVGTm1tQTIwRHpJWjY5VEdiX01NVTJIT1RBWHh5cTB3YWhXMW1iMVBFQ1M2TDk3VXB4cThUN09wb1IycUN0Yw?oc=5"
+        },
+        {
+          "title": "South African court throws out critical report over Ramaphosa farm cash theft",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaXB4NlVmOTdyYm1KYzhhYVZ0X1FtY1VVZzZNNTJ5czNTYkRDRnllX3ZJOGRBaUN6a0YtQmdWS1F4eGZUSUVhNjB4bWd4UlNHbkpGYjE0Zlp3YVVabVBaVVBieVozNVBrS212UXpFQTBuX1gzWGZTSHMwUWMybUdYLTV0N2VFUE9sSGRpV3ByM1NjNVk5RTZ3aEJKYVh3ay1ISmhjUFl0dW9rWTRPY3c?oc=5"
+        },
+        {
+          "title": "Mulder's 7-wicket haul inspires South Africa rout of Bangladesh to win second test and series",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjZVM2V2d2dHdjFua25Dam1tb1NkVkF1S0dKa3RJVUNFVGtWdTN0X3JYMXNVekFXZlZGR1hVNHpkV2x0V2IzMmVETlBDcUpqMW44eExXd1YwRlFwVXhkandUNE96UXpHTHRvOTJrNlktaTQ4NkF1aDg1d0I4NHZ5MkdKRnVpMFNPTkFwZjI0UmhSaEE3LTZGUmoyMUZlQ0R3Z1hob1dFTDFCeFU?oc=5"
+        },
+        {
+          "title": "Big injury blow for South Africa as Du Toit ruled out of Nations Championship final",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjF6TVZjaW13NGF2Vks5OVlnNnlxblJHZFFCRlVaWkZpaGxHVkpjRnV3Y2dWVk9RNXBaZzF6dmU0Si10SktXNHNndnA2eVJ5Um9URFVRLTNLQlRXcE5uVjBSWVhHbDU5SkViR09JVkxzYVo3dHVtcW9KYVQ1NGZYYW9UY0xWbFF4SnFab3ZMRjZlMVhV?oc=5"
+        },
+        {
+          "title": "South Africa convicts Zimbabwean who tried to travel to Russia to fight against Ukraine",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclNrdUlnYW1obXBWbjMxR0FsT0lVYWJBY3U4SnhEMHNNY2xQM1lLX0dtU0txdmdBSHVfZlpqaGNNMWl5Qkd0ZGw2QVZTX196Q1FzdkI4bHQ5OVlESDJHcnB1UGM1WkpmSDNSS3RDenA4TVZ0WmFkaG5XY29pbmJrdHZ3RWlTV2RvMUpCTnNMY3FUT1pCV29wclpKNklrSFQwaF9Z?oc=5"
+        },
+        {
+          "title": "Ackerman and Mulder centuries power South Africa to 403-run lead over Bangladesh",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ00ycGxxQlBYMmNHdjRTSGZRdVI4WDhBcW01d29YNHloSk1jeXR2cTc0VkZkNE9GakkwcHctNDBXWkxjenRpZ2xVVDJhcjRaYmdWWWZ1WWZUaEo1S05uYVVieFR2Q0dMQ0ZMRW5wNllqU1RJbXpFQnFCTmhEQm9WQzFnQnJwMUh6cjhuTnRsY1dnUnpXMGFFT2txQTdUb01HTWE3Z3pLSDA2RXZSX1E?oc=5"
+        },
+        {
+          "title": "A converted shipping container became an unexpected source of mental health help in South Africa",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDhTNmpxZ0dEODk4VVE5aDN6elcxeHdRRGFLOS12VERtTExsSkF2ejBodC1iekk0ZUZnQkV5UklSbFpNd3dUUDhVSFdaMTdIeE9ZVEJpVGFoVXdZenVKOGt3azBaSkVMb1pjNldJNGJGTGNkUWFubUVjcmpxd1p6NXZGMVJ6TTJJUEF5UDRnMnFnaWxHc29TSnk0bkdFSDF5QlQ5WlBwVHBCNnRHRGd3Z3BuQ1hKVGRMSmc?oc=5"
+        },
+        {
+          "title": "South Africa 88-1 at stumps on Day 1 after Bangladesh crashes to 91 all out in 2nd test",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmp0QklsU2FWTDgxMVFfRnFsMTZRa09ZQ3BXMVBpR3R2RU9lcXhpQWpPeXE3V21ISmtuVEs5dC1wcUlLYTI0TTFTRzBNMWZqVm03Y1BuUWk4Q1NfS3BrZFlvTktpVGJoNDZWMm9OSXh4TDhaUVpJcFpIcjdsQ1owRW1KX3lVLVNveFItZG9sZW9RZ0V5bm9kWEIwV0swMmZ1UERBa1ZscjQ?oc=5"
+        },
+        {
+          "title": "Phumzile Mlambo-Ngcuka, former South Africa deputy president and UN Women chief, dies at 71",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd0lJTWktaUFCdjJlNHdvWUY3YThWbnJjMGpCUTJSejQyLXUwdVFvbkM4Wk5uMnZvczVRWV9YOVFFeWJWcDBCQXBSNFg5NmpHdkVKb3gzbUJwTnk2V3ROTlVhWnJ5Q1Z3QVN0alotWXRnVURER1hRSVNQbXE3YndXQTNzTk9lYUxOOElUTHd0MHdRQWppM2VMZmdCVHJuNjA3c2ZodVlxdm9RblN5RUEzdQ?oc=5"
+        },
+        {
+          "title": "South Africa stumbles into Nations Championship final after losing to Ireland 20-17",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVC01TWlxdWxXZGIxWjRRN3ppOHl4WGNiTElwS2lTVnhEVHhzV3F5RG5Wb29oSGw1TUs5bll2bEV3dUdfQmV5VFhqWHhBcVhlOTdMYW1UaFAyaUFHYWVJVkJ4V1I2dU56bUU0Rzdyc3RncHRHTDY4WHJBTFhTNS1GU3RTdlhqWWhFS2lmUWg2QUdWN0gzYUxDa3NOVGNpSkdvbm5nal9uUUQ?oc=5"
+        },
+        {
+          "title": "Ireland 20, South Africa 17",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUcwbEE1blhYNFBaN0hFZ3JSOFNNM3Y1YVRqbVZwSUZla1BUOE53VU5EaEJUWlYyaVl3R2RrRXppQlFpZTBlOHRmSVJNZDZWZjZZSV92aWRkMFowdmIxTHVhc3lZRHhNbW5oNG41WVhfQUw0NkVYd1pJdThTQ1Y3SW05Sm81TlRnZFF1dmdLWU1GRVNBTXhPeU12bE9qbF9w?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "afp",
+      "name": "AFP",
+      "count": 7,
+      "relevant_before_cap": 7,
+      "filtered_out": 48,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Mulder takes seven as South Africa sweep aside Bangladesh",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3ppd216b195VElYSkZIVXZwUzFSbzVyV1JuMnhISDBmYWROanVVSlY1YjNURlZ3ZWp3R29IQ3ZJRVlDZGIxT0lVQm1ydkdrR0l0cUxjZlJwVkx3alJ0Y09NVVJNSkFNbVdBNFgtMldxU1Z6dzNwUHRNa0VpcTljd3VHQQ?oc=5"
+        },
+        {
+          "title": "'Free-flowing' Ackerman leads South African charge against Bangladesh",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0lUWlZtMENSUVR1T1liRTU3Z0RMYVp6a3hUQ3AzME1UNldtbndXcmVMdThWNmQ0bEQ3cDRMOEw2Q0R6RDYtV2h0T1F5Yi1hZjVDanhwazV5aFlQbVZrMF9uZzZXUUlVVGx1QVl1MUplZ3J4MG0zQkhTN0tjM2c1eVlTc1dHYkNJR3BJa1VCV1FhR3BF?oc=5"
+        },
+        {
+          "title": "Comsol Networks selects managed optical fiber network solution from Adtran and NEC XON to drive 5G growth in South Africa",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iZUc3NXhmLUlCZmtteVJ1YnNvY1pFNmlBTVNVZDJLZjNsLV96OFM1NjNHbm90VGhSOFk5RjVfVmJ1VEtNM1dXVlphMA?oc=5"
+        },
+        {
+          "title": "Bangladesh skittled as South Africa take control of 2nd Test",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2tqeWU3MmlYemZ3c0V2bFJYS0JxMXdRZFZkODY3aWx1djhUSVF0UnNMdGpVZmhQLXRpMW96enBNZTFJV05Wb2RCeHdoNHpvN2dDUHB4SFpsTXlVb3FEeU5lbG1TdWpvcDBqbGhsdXoxYlBUSUh4ekFKd0w3MXRTcHBsZw?oc=5"
+        },
+        {
+          "title": "Job done for France but Dupont wary of South Africa final",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kNEJuTkxnNS0yTzdPSmJFOFQ5U2FhSWM2WmFKVXRwZlNMWnNDWV85YUZOa3AyVlAwLXRfaWFRTDhMVlFQVmJ6aV8ycHV4dGtTVjZ0djAycm9uMXhFMXp1R3NlMGhuQnJMMHBXWVZGdHI2TG1pU3I5Qw?oc=5"
+        },
+        {
+          "title": "'Inspirational' France will play with style in South Africa final",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUlkWVdnVmlDMzZjMWwwZTVEbHVKTzdwZEZIc21kTGM1ZzhSVloyek9sX1A0eVFCa25rWWUzMm5GbXk0X0o4S2pyZTBrdDk3OXBZVVJfV0ZFcVp5SW5pRWdmajNFZnowUEp1LTlWYnc2ekdOMjlqQWJzT2N4SXhMVzVyQ0M?oc=5"
+        },
+        {
+          "title": "South African bowlers 'fired up' for second Test against Bangladesh",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPck42RjBmaXF3MHVZZkdyTThlUDRKRkd2ZzE2ZDA0SGJ0MklEM0lOaE4yQXVmZnA2QkptUGxTTkNMTWxmMkVVRmlDRE1LUFVDWEdjSUkxb3hnbDdrZElsd0pXRWVuVERRU2Z6ZnBMbzRfMlk3WDhBU0dRQ04xUDhKaDByaHF0amVj?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "count": 23,
+      "relevant_before_cap": 23,
+      "filtered_out": 77,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Marumo Gallants vs Richards Bay: South Africa PSL stats & head-to-head",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rd3kxU25JNE5helAwUFZzVUpFdEEwSTZjMlBEYzVRdmZnN19JMlZib18zRU51VzFmRWtQanZUSjFaWGNiVXpQLXNnNzlaNThNNXFPRnNOZHZvcXRMcEFIV1praw?oc=5"
+        },
+        {
+          "title": "Sekhukhune United vs Siwelele: South Africa PSL stats & head-to-head",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsX0NJSmNNZnhOa1pPVHJlNGE3VXpOVVlkZDVEN0JyQ2d6ZDdtNU5PaTJkMWd5OHZrRGFqQ0M3RF9ELUEtSXcyWW55T3YySEFpamNTM1pQWGFEcTNhOHRGTFpmZw?oc=5"
+        },
+        {
+          "title": "Chippa United vs Kaizer Chiefs: South Africa PSL stats & head-to-head",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Lbk9oZ2hEX0QwNG1sbTVXSFBVbTRCN0VvRmxEZDBDRzlEQ011aDliQk54NDJYak1NczYwdTF3aUNENHNjSUg1Z1k3a3lJeXZXM1ZxbGtzbHhSR05mN1hET1lNRQ?oc=5"
+        },
+        {
+          "title": "Kruger United vs Mamelodi Sundowns: South Africa PSL stats & head-to-head",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqRmJ4X1dPUng1b0dLUDc3OEhZSEFZbXNyb0RiX3YzcUlnejhaS0JFUE9zWHRPamVTSlFfWkt1ckJvd0ZJMnM4YlUtZi1IUGJSVEpTUkxhLUdSWTNqdDh4WG9rNA?oc=5"
+        },
+        {
+          "title": "Stellenbosch vs TS Galaxy: South Africa PSL stats & head-to-head",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xUnNsaGR0Yk5hZ3ZGSXBDQlJQMGpQZWswRVNOZ2xZcVRTVVBLV25VSm9pcFNGMG04WmhVV2QyTWJHQ3ROME9pSVlYZGk4cWN2VUVHMElnNm00SG9jT2pxQ2N0NA?oc=5"
+        },
+        {
+          "title": "No post-match drug testing in South Africa v New Zealand series",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VcG5EWGE5OUUyOFA1OFRCbFhTcEJ6eGZVZ2tobjdSOEhYaUdPQlZrNFB6cWZJUGIzTXV1UTFXU19fT0NOS0FJbHdVLW5ldnRpNFVFQ08xZUlwUnpnOEVDZVVCZ3BxS2JlckhKdg?oc=5"
+        },
+        {
+          "title": "Phala Phala farm theft: South Africa's Ramaphosa wins court battle over impeachment threat",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdXZ5WElEcVIxakx2c0ZUbF9pWkdlRUN5eUx1ZHBWWHBidGZFczR1SmxCMHZnVmFaT3BYUURya3RhSG5WaWdsS2ZhVjJZY2dEcVc4Z2x6UFVVdnc?oc=5"
+        },
+        {
+          "title": "Orlando Pirates vs Golden Arrows: South Africa PSL stats & head-to-head",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HUG00Z2FSc084b0l1Y3F1dXVWMGZZQm1FczdfdGRZMjc3Vk1GSTh2Ti1BNkxWVHF6MUJzT055WWJJMGM3T0VUUENXTTJfUlY3RUdMdkc5ZTRHbW9EUEZuaVhmWQ?oc=5"
+        },
+        {
+          "title": "Phala Phala farm theft: Ụlọikpe kagburu mgbọ a na-agba ịchụpụ Onyeisiala Cyril Ramaphosa n'ọkwa",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HRXJ6aDNGMkdIWEZWMTRGNTFEU1NpcFF3N3k4WXp1SmotTk9KWXhiQ1R5alBlWnlpV3VaOHpfRkZKakRzNHRkM0JDbHI4blBZaWF6cGNvalZwbTDSAWBBVV95cUxNMXBYNzN2Y2ltd1ZMQzdKOXEzT3kwbFpqY09xMVJfamRURmhUSFdnMlFNZU5XLTJscWxaV0lrSVEzY3pCTU9ST3RMek9JUjkzU2xpbjl4SG1LcW41V213VTM?oc=5"
+        },
+        {
+          "title": "AmaZulu vs Milford: South Africa PSL stats & head-to-head",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xM1M3VDI4d0dqNE1HeEthRjliQlIxY1V0U0E0RXRpSnBDVmRTVEFKYXBJVVNfbnVuXzRvcHFySG0zMTdxQzlEOWU1d2hEUlhrQ2JUNEd4X09mUHJxc1JwM2NfTQ?oc=5"
+        },
+        {
+          "title": "Nations Championship: Ireland head coach Andy Farrell's side against Australia out to 'back up' South Africa win",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EMHNkNUVnMDRIQ3JIVjNnVmt6Nm5ENVpGby1fWmJ2bHFZYnA0YmdOdk9BaXhhMVhjTU1TcXBXc3U1R0pDakctSElMNGxNZlpuUkE1YUxJVXo0djkxdUhtN2tFdS1HYlhGOWNKYw?oc=5"
+        },
+        {
+          "title": "South African court convicts Zimbabwean of trying to fight in Russia-Ukraine war",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMX0xsTzVtcGdvTV9nWTlqVVVhV2RIZUd3ZmlqcmxqVnBsQUxwNGk2a2Y0T0lsMXFTWkJXSmE2djE5X0FrVXdvUTV6Z2N0b2JRQTlmWVVjVFR3RVk?oc=5"
+        },
+        {
+          "title": "South Africa femicide: Night-time curfews and street patrols after women murdered in Ekurhuleni",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcXhiUnpBMkVfSkhLSm16bC1NWExIM0cyT3V1ZXhEb0FHbldiOXFSbVI2QTJmeGV4ejJNUkxjQTh6enFoSVgxYUVna3RtaFdQa1ltZnVMQ1lqUTQ?oc=5"
+        },
+        {
+          "title": "Durban City vs Polokwane City: South Africa PSL stats & head-to-head",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91WGxwd2lZNWZFX2Z1VXVIRVlqaHVfbnIwR09uTVFzNmNCTWlmOEd5X09YTnN1SnZoODE5ckU1MDVPZU5yemU0SWdlOU1LclZydGNjMi1ZNDR5QTFGd0NfTnR3TQ?oc=5"
+        },
+        {
+          "title": "AB De Villiers: Former South Africa batter claims Australia were ball-tampering from first Test of 2018 series",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IdVNnYXlrd21JN1lfcHdUVDV2a0N1OEhOQWVoYWZxbEVuR3VCVnlLT1RvUzFOZ2JTdUNOcGJjcEpIUkxrZUp3MngwQlFKNW83bjAwWC1iMWtDZ1dSRkEzVVNxYWRXS00?oc=5"
+        },
+        {
+          "title": "Ireland 20-17 South Africa: Andy Farrell says Springboks win 'sets us up nicely'",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZkNQc2g4THJUUjdpb3VjQUxRaV9zTzhpQzlHVU4wS2d4Ykp3S0VabHBHOUVhaDI0WWpMS3RaRS1vRVJQcllZOFFGTDhBSzExVVVhSzhxQ182WUEzMVg2bTZiMmhUa3ZsTG1iVg?oc=5"
+        },
+        {
+          "title": "Ireland 20-17 South Africa: Did hosts 'change the narrative' against the Springboks?",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVVRMenNEUHJJQWstazJRR3R1bE1pUXpTSzM5N2VzYVYwNklkVDRQLVVBcWRSMUhieV9XZEtLd3NsaXY1N1ZJRkZpZ280UjdwNEdsNXpfRktmOWhQODdRQ2xsSFhUVGd5UllhVA?oc=5"
+        },
+        {
+          "title": "Ireland 20 South Africa 17: Van der Flier pays tribute to versatile Sheehan",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PYUF0MHMyVzhmeHFJdS04MklIZ1B3ZWtFd3BIX3Q1bklCdFotRVBZRjY3RE50Y2pTd1EzQTlpUkQ5emdkQmdLUGxPVEVEOHZyX0U3UktJaF9HOGE0SC1lOGk0Y2NhYWxwSGc?oc=5"
+        },
+        {
+          "title": "Highlights: Ireland hang on to beat South Africa",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQmx1bmR6bXVfRTZ0QkV6N2dtUXFvbWl1Y3ltOV92UnpTZTFTNERxWWR4YUxZR2VaQ0hqWU5maFlLdzlYTXhmanYyR0tsZkFyeUFoaGo5QVlEdw?oc=5"
+        },
+        {
+          "title": "Phumzile Mlambo-Ngcuka: South Africa mourn death of first female deputy president wey die afta medical complications",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIT0ptRFZlX1cxQzBjNUs2WmNlb1JReVpDZW9oZWRwQmg5RmhrcHFQUXNZa3oyQ203RDczOThzSXdxcV9nYUlXNmJIMzhodU9lcTh0dTZrQVRSSmZsX3fSAWNBVV95cUxQanBmZEdicDhHN3R2TnBYdFJSMnB0dGVUMGhPcTNjeHBJc0hleV9UeHZ6NTFsZm03UTJoY01ET3h1UkVndE1wUC1aWmxrLWdXOUtVT0pHY3pzZ3ItZno2cEdwT0E?oc=5"
+        },
+        {
+          "title": "England call up Ben McKinney for South Africa tour after Jacob Bethell injury",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1QWVxV2pxZjBKM0FIMHNLLWxKOVNlZWtWNXJkLWNpNEFNWnVsWnktWWFWTHQ0ckZYSUMzMkVUZHR3SkR5LWpJazB4NnRCM2x4QXY4WVpQSTlLanZlckxWUl9KcGwySjg?oc=5"
+        },
+        {
+          "title": "Ireland 20-17 South Africa: Andy Farrell defends Sam Prendergast after Springbok camp comments",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOTU1TWVyMGN0a2hfdUhRaVc2SFFOUnA1UWJtTG9TTl9sRGRaZ09QWEx0dER4djRaNHBkRzVHdTl4Zk9mQUdQYkFpb3RzYkZYdHVOYnYwV0tpa20yZ2tzQUJ1eW5TTjZicVp3eQ?oc=5"
+        },
+        {
+          "title": "Farrell reacts to Ireland's win over South Africa",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41eTBwYWdMb00tQWJ6VzVKTlNPNTNQZTI3aGhwcndTVk1sbVlfNkVsMFVaQlZ5UXpkRnlLcDFOaTdtQkFNZ3dDMHB6dHZfZU9IdDEyRG9lOTQ1NEphSUhHMlZGMVFaWmVKQ2c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 4,
+      "out_of_window": 0,
+      "items": []
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "count": 6,
+      "relevant_before_cap": 6,
+      "filtered_out": 81,
+      "out_of_window": 12,
+      "items": [
+        {
+          "title": "South Africa's 'xenophobia' crisis: How safe are Ghanaians?",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUENVdGtTbk5DaWFCTkFna0hON0xwV2dHT2RpY0FBMDAzZTMyN2ZyczZ6X2ZIWFlMMmxfd29HdVJvNzd5ZkZrYUU2OHhMUDJhd29NQ2lGM1dlUXhKQ0R5N2RURl9DdVFNMUxMLXAyOGJqMzhoVmItZTU5cFZLN2ZYVVdpUU9hQkF2NjlUNVBzVmxJMERFR2c?oc=5"
+        },
+        {
+          "title": "Can the army curb South Africa's organized crime wave?",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0NZeUdaaVNtZ3RkTnIxSXVRZnY0RjVCbERCMnFfY1dnSVBxWGFNSHl3NmJFNVo1UWFvOC0tN01nZkFlQU9SM3RrdHVwaFVjcm9QWWlZYm0zbkhHYXY2YzhGR09GUnpVTFljMURHZ3BJT0FyY2NLdEZVdUtVTVljQjl1ekZCOFIzVUdqWTlaNzFMb2M?oc=5"
+        },
+        {
+          "title": "Why South Africans are stranded in the Gulf",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19hLXJoZ3ljTDBVdmxZUFRzT2wwOEtNS1FQYW42OWpwbEpnTUtqdmwzNGhDQ2s2TEpFRkVMeUhhMUZNVXM2ZHVzZ0NQTWJEVjNKdEp5NVJXUVhwMW9uOEc5alpDalpITG11Ullzdm5ZUzFRSzFmVTc1Smxod0o0NGFqb0FKMUE?oc=5"
+        },
+        {
+          "title": "South Africa: Can ANC’s election collapse force anti-corruption action",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUJYNWJNS2ZLUFJEbDBSQ19waWczSWhrdGFnZnYyeVljVS0wY01jMXgwS3E3X2xIQTEyX2gxYmIwcF9MV1A2XzI4cm9lMDhhYWVaZUxyaVpxdkE3V1Bxbi1nQWJULUFYVmVFUlFBZVBMUXAwS3B5bXRjLTB4Qi1sUVFrSFZ5dDBxdFhlRjRKdHBqa0pTbDhheTRGX1FBQl9HaUdiMkg5THo?oc=5"
+        },
+        {
+          "title": "Artificial wetlands are cleaning one of South Africa’s dirtiest rivers",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1VRaV9ZM0RRa1VheTJxclBqS1Y5YUFOemhEX1MzTmhQTUwwemI3aXVsSnlDS0c3UV9rOFhVekRmMDVCdk5RdzZrMFFqZ21qSlB6WlNaUTV1RU9xaDAtN05ZaFRTREFJa1Fyalgtd3Fha211QTRPbG10ZE5CdFZ4dmRB?oc=5"
+        },
+        {
+          "title": "South Africa – All Content on this topic – Page 1 of 23",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXLWJxTkZRTGNBT3RaQnBjcEpERFZhMlhzUTg5UXhqaThUMUppNS1SMjkxTldLWU5sLVhibmdUNUl3amF0ZUdLMlBnakl4MzRNZlhUVE9DMEFaRThMTUt1eXdR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tv5monde",
+      "name": "TV5Monde",
+      "count": 4,
+      "relevant_before_cap": 4,
+      "filtered_out": 96,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "VIDÉO. Afrique du Sud : Le réchauffement climatique augmente les risques de prématurité",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMUVpZEhGSkJ4NWJ2V0FLTVJVakNaSV9jZWFITHNJSl9lYUdzYWxUTnBKTHVtYUpEZzV4bkxTazdhcGJNVzhIdkpNU1VoVnlpS1BwdWRIS0ktcUxKeTJmZ3JLZEhYMTdMckVOZGpoUmIxTldjdC1SWFRVbmM5VnU3Vnp1NzBjS0RoZ2pPd1Y0TEJHeUxQUWdqeGlwZE44R2M0RGprYUNHUjA5bDIzeGZtcXd2WVlLanljNm5JRzFXcjZOUTBVTlVxbUFmUV9iZw?oc=5"
+        },
+        {
+          "title": "Afrique du Sud : le réchauffement climatique augmente les risques de prématurité des naissances",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZTBEaC1UOXZ2aHZGLWxQbGRIcXpFWktIWnI0ZlE2QTVCWENoUlpLa0dGNWUwZWF4V19lQldKcTl0NXdIY1Bxc3RxcUc4ZUh2bk1jd0JnYW02TnQ3cnBpVExEZElfTFFnN1FxNGNHTFctazFsYWNPZUp5UVZoOXk2MHBnbkhEOGZhVVQwcDZnTVBtVG5TdFQwOFFYNFZqcWRoaFRKdjV5OVNBWElVYzd5OUxMeVROcVBXblpDTUIyVnduSEd5Qnc2SWdGTTRZelA3b1FaTG5VcjFmMWVsM1VmaFRB?oc=5"
+        },
+        {
+          "title": "Afrique du Sud : le leader d'un petit parti élu maire de Johannesburg",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEFEbG5jR0dKX0tuMF9aNUpxV01vajJMd0t1R0VYMXZDbS1pa0xuY3ZKUm1mTm43Q29LbVludmUteElPY2pFNjR6aWVuVTNaOUcyNV9ESG5YclZjb180RzkzdldJeVNoZjFac0NEQ1hsT0IzQTV2RjNPc3g2Q2xmZGE0WnM2b01GdDV1aGk3MTc3bFl1SnVDcmZHaGFyVTBSMHdSUDUwWmRaMFNRTVRVblFsRXNMdw?oc=5"
+        },
+        {
+          "title": "Championnat des nations: avec Ramos, retour de la charnière à trois contre l'Afrique du Sud",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXJCXzVjUFVTbTRDVjhQeUs1STNKZG1EaE5YdUh5Y3ItRDR6UlM2R1hSQ3ZyX1lOMk5rX2I1XzdlWU83VU0tZ1ZNZzBNYWdFaFBGdWpkS1o2cXBoOGtrU04wMC1pMWNrS2tyNEFMOHVfLWY0dmlEOFItYUVDaWk5RVkzLTZBTnVvR3huak5RMml5bnlyMFJuaW1sZjB6OWkzU2tWWlZoX2F1UmwtR3g2ajRRU2pKemJqT2xobE5sd3c5RF9Td01GQVY5RlVPdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "count": 4,
+      "relevant_before_cap": 4,
+      "filtered_out": 96,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Africa Edges Closer to Investment Grade After S&P Upgrade",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHQySzluWGJPY0VjSlRBcFhqVDV0RFY2LWRYRzJYeUFscHBQdjFwdDFDYUV2TF9tZlFzMkxJTjl5cHpIMnFJNXFWQkVoNTJ4VWQ4RzRINUlpNFVWNUx1RDNtU3VRSzJ2QjZha2tjeUNoSXJkeWVVWlY2QUgtSl9WZ2JaY0VVU2F3SFpmRmhRQTNUVHI4czhzTHJob2pBVDQxMEdmRFpWUEx4WUlRWTF0cjFFMVI?oc=5"
+        },
+        {
+          "title": "South Africa Open to Talks to Reset Relations With a Hostile US",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNzBVX21OUHl1MVNrUFp5UXYtUERrS3JzU040Vi1zZkhIaDhicnRoMjc1ZFp4WVZtcENKS053c1RjbXpiV25QRzJqV2hZNkV4b0hfQmNqQjZiekpLaElPRmh6U0pIRXhLcUNFQ2Frb1g4bnlzUWplT1VKUDVQZGwwSVNKeV9OQVNiVXNxQl9rdV9nTUpnem1ITGFQdEJnbFVGa0l1ZmJ1YnliYkpnU21MU2JNMnM?oc=5"
+        },
+        {
+          "title": "South Africa Sentences Russia Army Recruit as Ukraine Urges Action",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalM5NXZTUHplVHZuc0dFaXpyZ0FrZ1hrTjhqUTN5SDNRcEhmLUw0UlVGSVpnWVZvSmtMT2ZDMl9yck5Ya0VPOC1falNxOFc3dWdjM3I0Tzd0U1dnR3ZvTk9hYV93Vk1rQUp1NkMxQmU0REZQUFN2UWZ2aFc4SEVGQjMxME9zM3lpWGtqUFAtd3NjdnkxaUlveTZLRXJrbjVycHMwZF9UdmNSMnZ5YUs2Y3l6cUdyTVVM?oc=5"
+        },
+        {
+          "title": "South Africa’s Woolworths, Momentum Face Pay Challenges",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYkx3VlZ6Q09JWE5UYnJ2NWlDTlJjc3FlbkhpM1NoblM3cV9iX2NiNlpva28xM29WeDd2NHJRRHZtNi1vVnVGM0NtMnNCQmtXS0pXcFVnVjJqRUNxZHdMZUxhOWZVVjlkSzZObjBvQ0hBMk1wTDJQcEpEcENydFdjNzVTTXhSME1GM3ZfaEVlQUkxRGE2YjN4MGRPQThMeU1uVnNZTlNkME9Sak1IUXNjaTR4YjU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "wsj",
+      "name": "Wall Street Journal",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 8,
+      "out_of_window": 0,
+      "items": []
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "count": 6,
+      "relevant_before_cap": 6,
+      "filtered_out": 24,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Haircare tycoon Herman Mashaba named Johannesburg mayor",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGxHWnhXdVZrLUFyX3htaV8yLTdkME1HRklsSkFHWnBKTEV6cnBGRjF1RXYzd1UzREFFYnFIenE1VnlGWG4tM2pINE5hVTdDMlU1MHZFSDBraDJjWkRZSDNrZWhmTGlpeGZUR1VNM0lDOWp3N3VDNnlQakdzOF9oV0lqRU8?oc=5"
+        },
+        {
+          "title": "South Africa’s credit rating upgraded after years of economic stagnation",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObGtNWlUyNEIzMWV1Q3RXbXJOQzlBVEd5NVFNeEI0bHA5dk9DMHR2T0xJbzZZcVhUQmVvdUxzT1llV3RlVVJSY1lMWXNOMWFoOGFUaC0yTWlhZzZ3S3dSQ2JXMnZSekNWQ1ltczB5TWtGNmZfN2FFb1E1NHpsRl83UldEUnY?oc=5"
+        },
+        {
+          "title": "Scatec JV Lyra Energy starts construction of 126 MW solar in South Africa – Company Announcement",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUdDU1Y3YktLcHVCS0tGcG1GRGlxcnJ5SHRsaVJxcmxiX2x0Q1pyZ1ZQeGNRd2tsZHFQQXlUUUo2M05WazlwcTlLR2RQY3hLUnRnMHNab2tIVWFEWm4xSVZEcE9aSEp5cHI5Q05LSGg3V3VmWmFodW5tYThBcU1pSm83SDZycXl5UVBxSFFZWFNZQVBrNzFyRWdGOUV0UHpGaVU2ZEJzTEp5VDJrWDg2dDR2c3JtRDhPMG9j?oc=5"
+        },
+        {
+          "title": "South Africa’s Cyril Ramaphosa wins battle to halt impeachment push",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjltU29jMnhBWldteUQ1QnJxNkVIQXhpdWRFSlRqcnc0c0Z2YzV0OU9ZLTBIOWJkdUJWZndsWVpoeVhtaXZ5TFJQZUFyRnRCT09kalZySFRmRDU4V0psUzhzdDlrUVA3dTZpQ0RFVHc0SllSaENOOFNiYThYTFIzNjVqOUU?oc=5"
+        },
+        {
+          "title": "‘South Africa cannot continue this way’: the unravelling of the ANC",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmtWbHdJX29mLWhyS2EtVVBfYm9XeXFyRlZuR3FUc1lXc19vUlN0bkx5akdRaGFZd2JEaDNQWTlwV045VVBzV1hsMk16REthR0t3UXZlSlpkNlpkVE4wVmlHbnZuNFRfQWh5Zk9YTW1OMzBMaVNPaTQ2ZENBN2U0UVkxX2c?oc=5"
+        },
+        {
+          "title": "South Africa takes the low road after the ANC’s humiliation",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaE94b1k1VWtkRk5jMWM4NkJTZTkwa3JiT3BaSDV0Rm44bzF4UXZYcWpfd3Z0STdfN0stTTlpZXhib1JLVWw3NkFuT056aFAwTXNiTlljTVNwNEFTdHh5STNuV1hPX3U2UVhSanREWjJzQlNhN1RCblNtVU5FVzZxaUpZRTI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 0,
+      "out_of_window": 0,
+      "items": []
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "count": 4,
+      "relevant_before_cap": 4,
+      "filtered_out": 36,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2k3V1lsYjVRSmsycGRHN25JOVRFX1B4QWhiMWhzZFhta1JRY0Z3czlzeEJwWUdNc3BZS2VLdjV6WTJ3bFh0UlZQdVV5eV9lNml2Z0tlOFFrc3ZOblBjSWxpTFl1Q0gtYkd1X1dNT3lyUVFNXzVCYXptckFxbGZ1c09rcnR2RzNIcDA1MDlYM1VTZjVlSHhSMnVacEJQMzVvZTVYc19xb01VbnNYRTdfTmJ0MErSAboBQVVfeXFMTjJCUHlQSUQxY2NJVGI0R1dfNEFFdWxlM1RSbFozOVVfNVRjdDNOMHZVOTU5M1dVVnRodFlFQXZvWDcwcW1IcXJVYW1iUHZQdDM4SVdNSk4yVzJIYkdSeHFVY01zaGI4VDg0UEtad3VtbHYzS3N3Z3NqVEY4WGEyQllaZW5VQmg5dDNnWnZQS1lIMDN5VHh0VVpuWVNYeDVOYkQ5MEk0VnAzUXRxTlMtOW81TmEwYzZLdVF3?oc=5"
+        },
+        {
+          "title": "South Africa court repeals 'farmgate' impeachment threat against Ramaphosa - Al Jazeera",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjVrUVU3QjItVjlUdlhXbldoaE5JcDFSc0FtTkUwV2ZRbldUNGY5amt2cU1Ick81c0FVMEpoZjhuWFpJM0R5RVZYUHhFUVdJaFVYZjI5d1AtWjJJdzd0eG4wU1VOVnF3ZWI1RmRRQW5VeDM1cGQ4T3N6eWtiSjVuQ0FsaUl4cmh6Y3ppUWhBVTlQZUpZaGxiSnpkRWdEOEUyV0d3aktDVG53ak1RTEVKVkU3Tk41OXpjUGNudG5weG51a0VnVjVQTllQSEY1Zw?oc=5"
+        },
+        {
+          "title": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjRIX1hfc0FlOVhNNmM2YVJsLTRPeTlhX19HZE9tOC1PTm5Od25ISWN6cHNtMnAtekdKWkJ3X1lqRnA5bEZLQ0I4a3dmLUhOVlpNbU02RUNSQ1ItaGFVWkZELUJDVURlY04tcDVBQjB4dVNmbk1BdDRNTjdYcHhfWlduY0Z4NzhCV0pZbUdNQ3AtbWxQcXFNM2laR1V6Y1pHbFl3RG5ydDNtMVlnakFENWRR0gG3AUFVX3lxTE9Jc21TTUcwVloxZkwzZ09EZ1FuY0VkQmRkc2xFd1JDZVAwWUxvYURZbk9DdzBCajRsenVHcTAxLVh5dWxSQ1N3aG9kcjhvM0FzWlFyeVVSWnktMnZHdjZXNnlZMnpwUkZfb0E0c3FhOWV2T3ZCbHFacUlCbktYMEdZUUdVa283UnpEeEpRYWg4UHZ6WGEtaDktQjJ6UGJha09Cb3prQUJlb19QdXM5MmV5THZnN1dwNA?oc=5"
+        },
+        {
+          "title": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia - Al Jazeera",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWpxby1Sc1FiWko3N2NQZWR6S3lxdzZJamZoYW5UcUZ2QlRKN1FFOThEQndtYUxnTzFKRk1fUTZOVm52WmV2NG9rYXFjZ2lWYlFhT21LNDlNUDhGcEhwZFRCd1JRdkJBLUw1djF1bkRLdXFWZDNRSmM5Y0lmOGw2MDhDQmNfTGpKNTJDc2xEcFJvUGxqc1F0dHdUalVtLXRNU2w0UTJUNGY0aW5uNVhIaVRmYXk3dEpERnQ3Y1B4WUY5UWRHUlAwaHVQUQ?oc=5"
+        }
+      ]
+    }
+  ]
+}

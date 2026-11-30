@@ -1,0 +1,1407 @@
+{
+  "schema_version": 1,
+  "round": "2026-11-28",
+  "code": "RU",
+  "name": "Russia",
+  "window_start": "2026-11-21",
+  "window_end": "2026-11-28",
+  "fetched_at": "2026-11-28T23:27:54+02:00",
+  "total_items": 255,
+  "sources": [
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "count": 40,
+      "relevant_before_cap": 59,
+      "filtered_out": 41,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Russia says it downed 1,246 Ukrainian drones overnight",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5"
+        },
+        {
+          "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5"
+        },
+        {
+          "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+        },
+        {
+          "title": "Gazprom plans to turn idle Russian gas facilities into power plants to help meet data centre demand",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZNV3dYVmVrOTJDaWN3bnBIS3FMTWdneTFjdFdWVFZQT0Q3T09OblA3VEpCTjIzT283WW14aVhud0tnLXBFNEhZOW55Nll3Vl9zRGxkZDMwSWl4S21KemxtaXVxZjBrVkxZd3hwX2ZVVHJQX2l1QmxRQ3paUjh3a0gydG5vMmowaU9WLVdnVDNHWWRjUXI0VW9xNG96RmNIM0tMQmczdGhzUjFtUGRxNlJXcHZEN0pLclNnQkp3X1h3VzB5OGhBZXJnaw?oc=5"
+        },
+        {
+          "title": "Ukraine's Zelenskiy compares Trump's friendship with Putin to friendship with Hitler",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdlQxUGhabVYyVmUzX1pETXRCY0phbFYyREd6bHU3anhaZHhhV1k3em85Y2JmaUNNMy1yMUdwM1hSNHNiaFZJSnJ3UzJIbUJTTWxWOWdaUmk3SmFJQ1g0dG9KU2dtVnVCNnkwd0NYc3VobUVJUUlMcC0xMHZoZy1JSjdURUhZSDlQZjZjMDlCUGJhczByU0lNU3pOclVFOVhQTUJWcFJ0M0ZSY1RsM2Q2dVY1SHJhR2RnYVgzczZia25iaFlvcGlVdDJDX1lTbWtmT1JpVg?oc=5"
+        },
+        {
+          "title": "Poland's Russia-friendly party creates conundrum for conservatives ahead of 2027 vote",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDc2S1dpMVlLemM0Qnlkbzl1ZGgtS3NkZGpiVWVVQ1J1QW1MWHFjNG5OYkEzdnhLM0lKRFJSbDBpR1ByWVRRMWFZRmFxWmkyWERXVGhlNnpMTzc1ZUx3ZnJMSTRvdk9vOEpZVTJkNWVyYzA5XzhlMUdPUkttUjFwZzRGYWJBNUNiXzdXVnZBVEc3ZDRrNkRyZTRpMEx3OVJWYWdYMTRJd1BzTlkwVWpRSU1aS05VbmY1d1ZJ?oc=5"
+        },
+        {
+          "title": "Russia says Novatek signs deal with Turkey on LNG supply from January 1",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDdKV1ZkSngtVmdCbENDWjhqMTcybzFLNDFDcWZNX3RWdWtkeWt1TDhNYzVXOGR6aUdwQmtQVHRUckg3ZC1OdHMtX3RiX2tLX2ZlR0dDaHluNFhyYWpOLXgwY0hsbzRSdVpod2FTX3ZVY2JyZWtuYlhXay1zUWszYy1pR0RYRmswUTlQUkdiMFZTb0ZQR2sxTXF2VDZHbENNVUhrRjZGOFVQT3o3Ny1JN1pNWFYtUQ?oc=5"
+        },
+        {
+          "title": "Russia is in contact with US on diesel supply, Novak says",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejY1RlpWWUNJQ1pHQWZfUkxfU3FybGZPNExUWDB0THc2clVWOU5feklBT3ZFeTFyRm1GQzZRTDdkaVVRVW9id1gtelpiQXJXdXlibjRVZVBYeHJiQVhtbW5aUzlkWl9ZUUdfMlBFTWtqS1NqZ1hYVkZTZ2JQeUVNUnVEaEliOGEtVzAzS08yajNtM3ROQ2I2dXhuTFVQRExZZ2dCVQ?oc=5"
+        },
+        {
+          "title": "IAEA working with Russia, Ukraine on ceasefire to repair power link at Zaporizhzhia nuclear plant",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXlld0FmMFoxdUVjNlhmNURVMmZwLXJNcXZrVkhEQWxOLS14ajJFb2VQZzBOOUZKM1Z1VGwzLURERG9lUWdGczh0bTZGTGJqdC00Nk9tYjZLR21iN1ZRbEtmTHhnRFAzV3lYRzVRN2txb3h0TUxoeENQbmNTeHlmN1AtNnBnTE1rYTRnYmxxTXNBUkh1WTdZVHpBN3h2XzNYMXlUaWVLRmlOR051bTIwbE9BWVhJRjRHSWxVd0pXQy1tdnc?oc=5"
+        },
+        {
+          "title": "Trump says Putin can come to G20 if he wants",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjY3Sm9MUkZXUEQyNDc3MFdwRlFBaWcyWkpxbDRYT21RVFYySkgtUm9WeFNFb1lZUU9lM1BqbDBWLW5VLW9PR1ZvMjFxVHZNX2Q2b01rNXdVQUJIYmZ5ZHd4eEI1RkI3dlctelgwODgwczQta2ZWZEpDU2Jwa29MT21ZMlJ1clVNMkM0?oc=5"
+        },
+        {
+          "title": "Russian domestic natural gas price may complicate talks with China, analyst says",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5"
+        },
+        {
+          "title": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVE1ZllSR0xRNHFVUjR0WWJjQXF2MllxbUV3WUQ2Vno2WFFCbzkyODBvWjE1WmtscC1rdkVLdVJXUDhUUXFiMDZQbS01akV2UjhQQUFwMWp2aWdrdm5ZQy11b0tvX3BkSVU1WmdUV2J4N2l0UF9tcHVqRzBuWkxhRUVsU1FtMTl1aEhRWkx3RFI2VDlraEhKemFOV0ZEX0todDFpTTBsTndhZk0zclNaWk5lNA?oc=5"
+        },
+        {
+          "title": "Four Jehovah's Witnesses convicted of 'extremism' in Russian-annexed Crimea",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYU5YQVdzaHpXYmVSRG9uaWNkNVB4UTl5blFhczE3aTk1ZXV4N3FDOHE1Y0ludElpV0dyVE54eXR6TjZsR3Mxd2p2RmVwMUhpenBqNl9MVy00djNYd0RHSm04ZEZXQzg5R0JHcWw4bEZUZ0ppRkxwUkxkbDFvY3hUMDZBSzE4Q3RwRTZCdmZvMUZBTThhTklOWVF0TldZZ2hUc29tSXRBQmJPNmJC?oc=5"
+        },
+        {
+          "title": "Russian sabotage attacks in Europe up 16%, IISS says",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDlfWnppQVVFampWVVNJc25wbDRpS0VxOUJtV1g4TDY0T3RuMmZfS1JQX2pOT2N1NnBVLWRfbHJVdWVKb29JVXNMNFc2X2I5dE9tcXRjZTA5ZHJ3aG9HemhOWEpqMURiZGg4cmlBRExqUTFQNlNESU1hOVd2RkFFY01Sd1RCb1VzRnV6LXJtRmpxc25GdWZXRmY0ZW56dFR5Sm5oZUFfSlptQk5NWUNz?oc=5"
+        },
+        {
+          "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW1ZT25rWmU5YkRYRnRfWWsycFpOU0xXcnFMYUtJeGFxOHJPRElLTmx3VERYNUNOT0dRVXAzN3J4VkVEVFRwQXVfUHRCZ3Q0bWc3a2ZJWkZCcWlKSUJLRzZWWVBPT01VSmxmakNNaFN3eHNwVzgteWM4UlJBclg3YzF6cVItQzR3bThEbTJCTUNFcTAweG1RbnZRbnM1SE9HYVhDdWtGSmEtYjE4b0FkT3Y5RlNqaW5PSnVB?oc=5"
+        },
+        {
+          "title": "Ukraine says North Korea temporarily halted missile shipments to ally Russia",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh1aXJHRXBESmZFWlZxOVZaYzNjR2JFVkVOc3NzV0pjbks2NE9HclFKS1ZzeUR4ODJOMEl5MnRIZFRRQjhfanVCazN5OGszYnNnMXZCOXJNQ2t6c0RlMk9ycVNLa2Z6UUF1aWRoU3pxbHRhQW9WaHRDUUszZF9YSjdxb3Rhc2x3T0ZpdERfQ3A1a2FaZjRqQmZSYjVpREkxM28teHF1SG53NU5LUXI2Z1NNRlpDclBYNEFPdlVqR3E0dHFrS0FXaDBzb0FqZUF2YWc?oc=5"
+        },
+        {
+          "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5"
+        },
+        {
+          "title": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmRrMnRZNThoLUtNVGFhaXJMeG1NaWZ1YXVxS1l2UkczbFZJcUxUWFJSQkF0RlJiczJwQkFPNlV2RDFRaV9DdlVXbFRKb0ZQSFQyODNTZ3Btdy1nOGFfVzJCdzI1cHk4dm12ZDdLYmZOeDVLQ0VlUnNucm1JNHdsdnFZS3liQTVxTVg4MUlaOEJGSG13d2gyV2ZiaUdFWkF2QWdhSEhuZ08yRktJTC1pZDJMbTQ3TmhmLVZwUkZrSVJUenhjMTVrM0tSNA?oc=5"
+        },
+        {
+          "title": "Zelenskiy says Russia preparing new mass strike in coming days",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDhjR3Rhcm4tZDBldjFGZV9PMm1aV0pWZF9RdFhwdVA0anhFWHdkN212SFBUZTN6V2RxbGhzMHI0cFdXa3VMY3hVb3BXcEZVWEVydzQyYnkwN2t0WjRnZmpFbXhYVHMyWHpRUFRlNTVyOGZSSWFKd21qcng5QTNRZUgyb294a3NJWUNQaUhWMDVYT0E2bGlsYXJjTU9IZzd0Vm8w?oc=5"
+        },
+        {
+          "title": "Co-leader of Germany's AfD criticises planned talks with Russian envoy",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG9BQjhLblpESUc5bkhXQVkyMjhQUVNJeTVSZHFZbE42Mi1NdGI4Q0o3US1mVlFNQzQ1Z244bGVhTkgtX0o3dDk1OTQwbFpLX0VIZGVnR2JpUHVmWENIQXEyTGZEemhzVGNNdFl0eEpvN0dYQ1oySm9aUHJMVDkyalBwOEdJdi1IbzFtSV9ZSmdOekZDcXFLaXl4SFd0ZFUzNk4wOVlxbVZXQnBhbjRjdjBLX1lIaGdOb0E?oc=5"
+        },
+        {
+          "title": "Mural near Dutch embassy in Moscow depicts missile supplies for Ukraine",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRFQ2E5TGktOUVrZlJQQmwtNjFXVnpkbmFUSUhOcExIZEIzNTJRcWFSOURzYkpONlJIQkhBN1NaemtMQi1oYmhWdTJkYUhIRmIyYjE5bjdSSXRpeUJWU2NhSFN6WTZybFJiQS1QSXpyLXdpekxlZ3VMem10R0dtbWs1alpndTRCMTVpOVVoZnFOdkFhb3owcXJYeXBQU01lUmhUQi1oa3ptTGFkUVFlUnRWSWZGVkNjOWRoSVN2elNHZ1dUSFM5WHdJQVRPRjJvVWtz?oc=5"
+        },
+        {
+          "title": "Ukraine says Russia hits two grain ships near Odesa ports",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlR6OVYzNjI0N0hVQ2FsMVFSWU13djRFWmZDLUFQSUNoOFdWZ2RSdlZuLVZvbjc3bDlwWGlrN3NLMnktVFQtTndObHZZQVBFTjRGSkY0SmJVSkVteFYyY2RXRDNfRkdlQ1VNVWtkbjBQZmgtbXhpYTFXOElWeDYxNVlHdUlwVnhDV28xZlJoSC1GQ0tjcGRvXzZjNnpvZ2l4SHNqS1pLaFpaUQ?oc=5"
+        },
+        {
+          "title": "Kremlin accuses Ukraine of trying to widen conflict zone to Mediterranean and Baltic seas",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkZDUllJVFY3eXN6WHo2ckVKVlc0QUlMdUpITVdwSnR3aVVMY3J1Qm44dDNSczF0M0FETnpkcjdFUGlhaHFkY3F4YzZQdkZHa041UzItOTZwa2VHWXc4TWx3RE1tTGdLdkZxNHRiUEtLSG1hUkdKbFd2aV8xSlh4ZFNweWxNN1VSaEVNMERhcVcyY202WXVFWGdxS2w1a0l5TkVTcDFQSGc4ZkxvaEF1ZzN4NDA0ano0V014YWJPRFdvV1E?oc=5"
+        },
+        {
+          "title": "Russian oil refinery in Krasnodar region on fire after drone attack",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU84NEdvMUNJQm9PS05hNjB2UXkzLWRBRXU2ZnoyQmFlS1dhaVh6NGQ3NWU0bzN6NUp4ZnBieFphSXBYSEl3Z1hVaWphTDhodmp0YjU4bmcya1pSODYtVjBIOE9KNXlTckhaREZaOFhlUGZad21sM3M2bUhvdG8xWU5UeEd5RmNCYVMzRzVDMnZFQ3haWElzTEZXcW9iZzV2QXhkMG1CUFlXdVhFRjVZMEJnaw?oc=5"
+        },
+        {
+          "title": "Russia arrests deputy aerospace commander in reported corruption case",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzFOeDFjM0VPTXBIZkxlelN0ZFAtQ25fOUZkTVVheGM0cURoX1RqVXUzTGttUDlLTmhuczVlelh1eGJUYkVWQllDQ1ZzTlB3OUdQMjloczZsRGR4WGwzbF9XWURoSk9Tb2FybGNlbExBc243elBHTGxtNnpacDR3Y1pSaDctcFZqdUs5UkJiZ1R1Q09lTWxkUmN2TnNSZUdaQlpPNUl1N0tZVDJGd0xOT0lTU0tGUzA?oc=5"
+        },
+        {
+          "title": "Wife of Japanese journalist detained in Russia pleads for his release",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN2JsNUo2WDkwM2FhQkF0c2xyUVE1SzdkNHZ5ZWg4WFdMb00tazNMamd1SG9ESElkSno0RVRieE1sYVZCX0p5T0dxT2JsTmxMVjU1ZHZqa1pFYXg2S2pGZWRBLWVjc1BYb0VPeGVsT1V0TmlobmJCMGRlTkRsUDQzUThSZ3RBT3hGUWZXZ0VpYXp4aHBTemh5SzJZN1FXUDVsaUZrU05RYThrU1VPekJRbEFoQmxaelYyMHc?oc=5"
+        },
+        {
+          "title": "Russian forces hit Kyiv with ballistic missiles, seven wounded, mayor says",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUhrdXc0NFhybXpCcmF1VjM2RlFseVBqOW0xdXJBQlZWT0w5TmZRTjFTbEpjWTVlZHBmMHZMQ0tVcm5OMnk5RjhKWklxQlFfY1hDQTB4dmZNQWwwd2tLb0xLNGRNbUpNXzNCZGw0Sm1fNlhkSEUzNUZvQ2hkVHNOMGhOOFJlSnZJcXQ4UldFb01FY2J2YmpLUW1NTi1rWnRBb3c?oc=5"
+        },
+        {
+          "title": "Dozens of countries call on Russia to halt alleged use of riot agent in Ukraine war",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVFLRmpLV05rVWloZTZ2X1V3M3dsRVE2U1ZhZHloWElnNkpMN1hSanhjV0RzMnU2QnNqcmxpZmphVjhobS1PMG05NUx1cWh6MUVsbkdCd05OWE45MFhzS2gwRWYxNWVFLWZRdGNpdTdLbHN1YVNWSU5ITVlqVEt1RmpSOVpFZkk2dFRHRjkxa1pRQ1RIQkRrVjh3aVdmcFNEajJhYk96QnJaV1lWRk13?oc=5"
+        },
+        {
+          "title": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUI5R19MZFluOFUyQWRCLTJnRVpNYnZfemhIT0g5bEZqblpJYXNxSVBFNk4xSjFYWGFIcldBUEZvM0xrWDlya3hrVzNRbWQxdFpXOEdXR2g0bmRDZ1FOS2t5TnlKNkE2WGhOVXp5MU9YZkRHM1hQSUhRT0hzMEx5MlU4a1dMS2lEMDZ2MVdrQ3dBeE5wZGhwTmFoLUJ2QjV0ZzEzMXJ3eVpsaGVKM2ZmYlJrNi02MWl3Q1I0UFN4VQ?oc=5"
+        },
+        {
+          "title": "Ukraine says it struck a major Russian air base, damaging five planes",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZm1PXzlrNXY0LXdObV93VWg5QnMzNk1rby1CSHNiMHYtcVpvYUpteDBGWi1GQS1tNjU4VTV6MmVBTXpxY3I2NTdfbzVvVTdBWS1LeVBMeGpCMkdUTDVpWE1nNzRld3NBbUtYRlRoTlhPLWp4ZjdsMmRCRUdycERtcVRDNGk5UjNxR3RRUTN3V2QyU1VDT29acWEtc096cjVkS0xtN0V2dURHTmUyM0ZIbnRvcndIRUZrRnBBWmlDNDRRSng1OHdFWg?oc=5"
+        },
+        {
+          "title": "More Ukrainian children are reunited with their families, White House and Russia say",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHpUZ2pNSFJUY200ZEw2ZVNGeTBzM1BCVGI4QzNvdUlFWFM4YXFWeEl5ODVDUDgtWFNxc1hHYXBBY2dJUEZJTE1uN0pWT2RaZVUtV0VBdmFwaS1JU0RBSGU4dDVodG5DbWFGRm0ycmNUYjJucWVsU3lQdnRuaWRlRW9GTmRpYW0xQ29oUGR0MXRZRlQybzN5amRiNDZmSE9QZllrcU5zTVV0X3JmZFFRVjVfMEI4WVlxaFhSVzJEVFBISDl1OVFr?oc=5"
+        },
+        {
+          "title": "Kremlin rejects ex-UK PM Johnson's call for a token Western force in Ukraine as unacceptable",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmFWemFoRm1velN4TUw2c1BVOFZQcW9QNmRwMXVOQzcyWklQd2pqV0tfMDlUbEFISGRlZ2ZKaUh6T01QNVIyUVhqWTROMmttWjZWU2FZU1FGYzVFTllEWWNxaF9sVFdfRENhQ2tMWFY5YW9adkpCbkV1NE9xUDJEeWVmcmNudGN3T1RmZXhKbDJZekJOZXVNU21pM2xjUWs4Rm1XLVJ1a2JQU1lOelducXRXMjlWRW83WUUzZEt0MHhlVGkxalBF?oc=5"
+        },
+        {
+          "title": "US shelves plans for business deals with Russia to end Ukraine war, FT says",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZFZhN2w2ckJtVC03TWJPb2FwbDlrZzdDd0tRUWRmeGh0WXJBeWZjelhNMFNlMjNPTzJZVjB2MVhtZzhqSE9rdzZkbE5kZW5HbDdxeVVhd1g0aUExaHZGMm5oVy1YTkcyMmdaN0s5aG9kNERVZWl0OHpVaFRNVkFaNVQwTnFKMjAwWFMtenFJU002WlBIbWVqRVZHTWlWa19BXzNDaDJVVmUyRExDUXBHZnVmTHMwV01iSHRPallncHNkT09hNnc?oc=5"
+        },
+        {
+          "title": "Ukrainian drones attacked industrial facilities in Russia's Syzran, authorities say",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbTlITFFXWWRkdlF3THc1WXhJTWxOWEJBSWhLdFZIWnN5WkR3UmRiVC1WX19hUk9FRG9BaFp0WmdpNEEtVlM2TG5NUDFRSGlyWldZSmF2MWstbDZiUS1ROGMydkdoRUV6UVBGMGFHVm9TSndYajcyejVIdW54VktMcVZ4YWNINXM1aHU1cmR4VFVUM3NxSFh5NnNrSFZuNWpCMHZSYkRvckFnMXRVME9BZGpCcjJIaDl2bjA4Q1NfN1VtNnF4Uk00Tk5sMHVxX1E?oc=5"
+        },
+        {
+          "title": "Russian government official warns of Ukrainian drone attacks on utility infrastructure this winter",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjNMRXE5WTZCS3ZELXItUXNCbjVVTU5NeVFxNHNZdG1kYnRNSGs1dzRYVlY1TWE0UTBYem8yRTBoNEtoS21uQ1NTSjhJejNDYW5PUHQ3RDVaV2tRZTM0Q2FmY3JZZkhpYXRzUXdqUTc0WHZJNGhncUltbGpPcEFoOUdxNk1LeEtOV0xqT0ZvTnJGLUQzVURmekZneEdkcG1DLXlIWEh6ZGF3blpGVmlvNkN1LUI2QzB1X2xQeXdNaw?oc=5"
+        },
+        {
+          "title": "Russia may offer Brunei floating nuclear plants, Rosatom says",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEtjWU1NMFI0aG95UkwxYlJGbE83UUQwdlI3V1VjblBRcDl0NjQzUXUwSlhzMXQ2VjhHSnNZVWZqelkyRFB3VWx6RWNLcGVoMG56eGRoVjA5TnAzQm5VYThxZG02MlloQUpUME54WW5OSEt2WlFHSHcwZUNJbTlCSEVnbTluVXFwaEM1dXJMU1BZRHAtUDllYm5GVTBES1hzRXVmNjduU3ZzbmxrcVJSNlZR?oc=5"
+        },
+        {
+          "title": "Russia says OPEC+ to complete production capacity review by year-end",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ0IxclpHN1hmaHhKSk1TQmpLeHhYNjJPMHlNVl9LN3RUaGc3d0NjSmV6OC01Q2hfdmR4eVZkZUtkbFNOZGljRmFrM3Z5RVZwa1VDQy1paVNCM042ODg3d3poTWRnSy1QMUYyWjVnbVg1SVo5QnpLZ1lBRTAtRkZNb1g4OEVxbE9QVUQ3eDU5dXRiQkZfc3U3aklUWGtlSm1zTUVLMjVVb1hUWnRqVVBETUMxRWZuTFE?oc=5"
+        },
+        {
+          "title": "Ukraine battles to keep lights on in Odesa as Russia strikes grid",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUGJvOF9wRjhlNk1Kd1FkTTR0U0NOdVdIU2RJUVV3NG5KbEtraC1IcVNQUU1DWmlrZ1dxM0MxS1kzS3FvNGNPU3VmNGRBVERlYlNBbEJhbThVTmowZG04b3RYa20xcFRZa2hJU0c0X2Z4Vy1CRGJlOUs1enFNRUllNXJKdmFDNlhndVd4VEhmUzhBTjJoenFmN2R1RjhqUGhmN1hPTzBGYTA?oc=5"
+        },
+        {
+          "title": "Russia sends home Chinese suspected of illegally raising $2.3 billion in deposits",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnZkRzN6LS1BVWpiaGRocklGcmJDdmlXMHQycEZmeTlqVTBNX3BadHNGUlpBTW81NzlaTHNMVzdzT2NmMW02YXBuamZROFBHM0dZQVYyZk1qZTl4cktNWU5nUEZwOHItX1JRZFR1QjdJSDZ5TnFoejV6SXpfemlxYzJseVJ0V08xNHdLMFJpR2xFRjBzaTU4TFVERUMtZ2MtQXRUMC1OWl9LVXhQdlR1ekFhU0tPVzBMd01Pb3JB?oc=5"
+        },
+        {
+          "title": "Head of Russia's Murmansk region placed in pre-trial detention on corruption charges",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFZhSHM5SFhydmdJMU1KYnUxU05yMm1VOElwb1FXcnU1ZmJZWXZuaTZfbTdZTkU1TkFsZ3JLYWlPYkEwNzkzWFlVRmdDQkNNdmoyUEc5ZDMyRFZqclk1eGJDbHgxQVQ1RDFNbEN6dm5DRkVfSzhJcXBXUmJ2aHlLN2NMbVBqYUlXNDRtaF9EZC12b1JyaGMzVkZvYUppUlNXS1RnNDFQbFhnbERCbTYtUG1rTU0yMjhY?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "count": 24,
+      "relevant_before_cap": 24,
+      "filtered_out": 76,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5"
+        },
+        {
+          "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5"
+        },
+        {
+          "title": "Russia",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45R0JYQ0dqdWxiMFhWUjVGbTlsRDVOUlNEU1p3aXNZQXVuaHVka1BRV1pxV1VwTVg3WFpjYWtQUlhPekU?oc=5"
+        },
+        {
+          "title": "Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHZncjd6TjJOQy1tZVlWUVowZ0hBY2NWMjN2d1k3WXdzUlB4VUdlbl9kMDdLTnZ2bzY5eGlZUGFNSEQxYVNCaVNRYWlBTkZneUxoZm5ub1Q2MVd3QjFza1BJWWhiWEQ2Tk1aUE1jVlByV0h6NldmUC1NOUQ5WW5ka3pqdUFwaXI1SEd4VzNzUGNoZ2c5WG5Yd3dFeWpyY0taN3c?oc=5"
+        },
+        {
+          "title": "Estonia prepares to close its border crossings with Russia",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzR5YjMxX2pNVG9adXNqeWZGYXhrdzU2N0x5U24wdFBVTGUwc3p0bGo4eTBEb1hzUFdsXzdOSFppeVNoSFVGOTEwZlg4TlBqbDBaRDJic1ZMQV9MYlo1eTQ2QmNLQkREOUROdUF0NEtvVHpNWlY2WUhQQW5QR1hIV3N5QWhLQjVUOTdjUElMVXlxbnI5NVBpOWhxR3M3QkRYc3BMc1hUWEljbGlzdk5ZNGVoUkhzbjg?oc=5"
+        },
+        {
+          "title": "Ukrainian children return from Russia in an operation mediated by Melania Trump",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUVhHcEJrYzJGRVdiWmtFMDczVV9oMnFENHJ5M2hsVWlSXzNrOXFwYlNLSjhIcDVUZFdKZjM1cjg2MHBpYWVyNHB4RVhna3ltQVp6MUJlQWh1dUtUSm5mN0RQNHdITWxXaDZ4blVKdUI5OVFhWkU1TlpSV2hJQTRLSUxMQ1M0MzZwWkVhaXdQWkdfczBxUG1MUXZENWFuT195WjBzX3drYVZ4WWU0WUh6TTRHUVQwWDJfb2ktMVBNeDZGUHF2NkpudE91a2lsN09YMUJj?oc=5"
+        },
+        {
+          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dNRHNDWkJtLWk2U1poUUJkTjNwb2lHcXZweUN1d3ZNRDRkZ0FsRU5adXNVRzcxWVVvbGE2ZTBYRzZDUlhPa3IwT3JlMlpzS055Z0Rqb3R0RTdHQkwwVXlzSXhXamVNU2c4cS1iQTZoREZicHZKUmVGRHNKQlQ1QjNGMnNWdm1lcWk1Nk9MZ1FJNmRtRjNmZEJB?oc=5"
+        },
+        {
+          "title": "US-led consortium agrees to acquire assets from Russian oil company Lukoil",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVlVRi1aTHJHaEhQZkh0QmdYSk1IVkQ3bGc4Z21ZdUFhUFROZWE2QnYxVFM5OFd6WEZTMDlsNkViemFlSzRoU2RVRmdTUGZCbnZqTWhWZHg4M1JlWWtQN1JQNDhqa2prbWkzQ25sMjBNa2paR1cteEkxa1NreHZkRElfR2JFZTdYajR0QlFfcnZYNi0yTW5sb0ZDcEljR1pUaGVJMg?oc=5"
+        },
+        {
+          "title": "World ice hockey body to challenge Russia ruling by CAS at Switzerland’s supreme court",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEVqd18tMEJ4X05KLWllM0luZmxQYTZ3bW5BMEFFZ3d2ZUZtNmMyTHVINFJQWjhuZ0pUOUEwMWNVNnhiek5YV09jYUNQU0I0ZXJhbkJoWlZPck1uRC16ZUl2elNJZG9ieE1CNnI4cVlqdUJReklqUFllYmFfWmtQMjlvRVZsc2pmRHRiZ3oySUJRT18tZjM3Uk1UUnFBRnVNZWk0UWd6MFR4T2c?oc=5"
+        },
+        {
+          "title": "Melania Trump reunites her seventh group of Ukrainian and Russian children with their families",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2otYTdBeEw1b1ZDU3FSVzdfYzdzMlY4elJPOHM2ZFVVY2c1eklWQnBIVDN5UXZxdGVNVEo3dGY0QjdIRWZDdGFEV2xtUXFQdTh4X1BVM2Y2NEFZQ1Nsb21HQ0RKZGRheVpFNWk2VVNRS0VCSmZjUDlfSWZGdGVOX0tXdV9KWUlIMVVwN05yUDk3bEM4M2Q2OUpDaE8yZw?oc=5"
+        },
+        {
+          "title": "Russia backs tax rises as 2027 budget sees military spending soar",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmdZWEVxcnVibXZJbXBEX01OM2M1dGpSNjJhVDlSRWtMSkxqYVNYTUpUVjF0dDRHdVVhOVhGNFhMemxXSWl6VUpIdVRmMTNFXzA4eVd4QzB6UFo4WkFCYW9fbUV6aXJ2bW1BZFpQdWkwZFVnMEhlSFpUQUxEYThNVXRrWGJLd1V0UlZ5ODVtVWNaYWxMOGlOVVllbFlsbUFUY1pEamRCaWFuSXpL?oc=5"
+        },
+        {
+          "title": "North Korea reviews Switzerland relations after sanctions on youth camp linked to Russia-Ukraine war",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXh0a2lJSFJOWHd5RkNUUkphdy1RaXk4RHBwSUQxN2xHUktCTmNFYTVyOEp3Vjg4WFlvcm9EQUVGWWJRR3NrUm9IeXV3a2xMeHdEeUFCeVFCbkpHc09PbW9wc2xLSGVxajNkM2Z5MXBCLU5aS0ZHVFQycFNpNmRFZDZUTnAyUm5vdVZibEJLTF91VkVhOTJQS1k1c2NlYnY1ZXZDNlhvellLZzNYQnVSQS1VRQ?oc=5"
+        },
+        {
+          "title": "British officials warn UK firms aiding Ukraine to brace for Russian sabotage attempts",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjlhMGNhc2xSNHhZdFRiSmZOaXhPZE50S2hxczJ4U1IwNWV0dmZyeTNkM0IyMmFMcHFJNDhjZnVUcHV6dG5vU2ZqUjRwS09yYTVqRm1ob2tZQktGZkM1NmktTVJKbVZUMWtHX0MwcFRYeUhmSGFTRm1KM3dDTFpLUTVGaVZ2YWdiMjR4QkNrZGtZbFV1V0VJRFpDSGZ2Zw?oc=5"
+        },
+        {
+          "title": "A Russian strike on Ukraine kills 2 and wounds 48 as Kyiv explains its attack in Libya",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnR2aXdGN1dOTnJ1QmhWQWhjWnEwOHQ3QzJ2VExKcHRVZEE3TlloVi11NnJRajdKaThMRGIxeElNM2ZvWWJ5c2dmT2xLbzA1ZHRra0JHTGdteC03dXA5RWFXWTMxejFtSC1odHJiem9QOTY1eWN6OXVEQjV4eUtXX1duQTFLellMcjBCb0NzLUIwT0c1S1FFZEU5N2ZLc3M?oc=5"
+        },
+        {
+          "title": "South Africa convicts Zimbabwean who tried to travel to Russia to fight against Ukraine",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclNrdUlnYW1obXBWbjMxR0FsT0lVYWJBY3U4SnhEMHNNY2xQM1lLX0dtU0txdmdBSHVfZlpqaGNNMWl5Qkd0ZGw2QVZTX196Q1FzdkI4bHQ5OVlESDJHcnB1UGM1WkpmSDNSS3RDenA4TVZ0WmFkaG5XY29pbmJrdHZ3RWlTV2RvMUpCTnNMY3FUT1pCV29wclpKNklrSFQwaF9Z?oc=5"
+        },
+        {
+          "title": "South Korea says several Russian aircraft flew into its air defense zone",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSS12cWZyNHNoNWpmOTNnVWhuWWQwSmY1SDU5SjR5YXdxOWJtakJSVGl1RlZlZ09tbDdEUWVXTVc4dHhmN3RnVzFVRDVQSnR5UnBoTjNMOXJqLWxPUWJpSGdTZDQ2VldRVGd2LWN5bEZuYmoxQVdPcnNxemZGQXNya2p3RkpBVlFhWDlvYzJSWmtuZXFXSWxLYkRxSGpRSTJINjlCRFNpR3BDU1lpTVpJ?oc=5"
+        },
+        {
+          "title": "Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5"
+        },
+        {
+          "title": "Ukraine’s attack on Russian vessel in Libya opens new theater in broader confrontation",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGJMRW1Walh4UFRXQldMQUlQU3l2XzZUOFZSZS1sZUxRM0syc2MwR0ZDZkMtdXN5cVlYSnhmamo3NXJRdXQ2aVEtVVRGbk9rNUxSTWdBUWVtTmNoOUtObl8xajZGSGV5S01OOTV2ZjRYaXZrVHgweWJ4U1k4eUQ1QmQ1VkNfRlF4QnpTMnBmeDA4M1NCVVExRG1XMXJ6ekFXNEpPTlNobw?oc=5"
+        },
+        {
+          "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1FWT0FKN3NFS3JoRG0zYnZvTkpjNEZqR240QzdMQVJDM1lmUklKeHpLeUl4bmFNUnlSa29kaU13WmhBdkNmVkt1WVZDUkdycVl3elQ1c1BwelFsLWVJeDhNNVBORWZBLWlhd0VqQ1QzLXFaNEZjRHEydWY1MGJYcDlYeWc5RjE4UEVEekJDYURuTWJfbk1WMGo1dWR3Zl84TUs1NEFJemZPZHVOVEE?oc=5"
+        },
+        {
+          "title": "Russian attack near Ukraine’s capital strikes apartment building, killing 3 and burying others",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0dYbG15VGlQaUxBOGJXQkhMem1ZTEJVSWE3QkJHT0FaaVo3Tk5iai1LcHd0NEVPRm1EYldUR1pHNENaa3dYTmpfOUpsVHJnTGtXa2VvRXNLaHc0bjNBZWNXTVowT3FWRTk0MzgtNXktN2hUNFhnUlVYSjFXRVBNNUt5bDcyNXMyb3pQV2pCbWphUGItclFzeDVKV1pTT0xUQzVZQ2xrVUZ0UWtoZEo0?oc=5"
+        },
+        {
+          "title": "Ukrainian naval drones strike a new Russian warship in Libya, and other Mideast news",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkttSjlveXdrMHJKLVNYMWNTMFh3YlJtLXRtTXcwUnI2Z3VMOWJPajRpelJzRDk0ZG0xekVqSlpoM1dac1RwU045bjdjREd3NENUYTdHcHFiMEt3WWdVcDA4S3JMOVBfR2hNdV9YLXpiNTd6OC01QzctQmxaX2I4TmNmLXd4MVJxZkZ5T09NT01uZHhpYVNKQ052YVUybll3SHl1MTBNMGx2Um1vekdPTVptQU1XUQ?oc=5"
+        },
+        {
+          "title": "Poland says Russia allegedly twice tried to kill a Ukrainian American rapper",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWwydXZfZ2E2bGFlVUhFWEx4NEYyTzdyQWVUSHZkd0NvQU9iUHRsMHNCSlZZRFFNaEZwaEo1WmowdllhRnhvcTY2a0E1eFNiYmlUeDcwZUxzQVp5dnhlNklwYnlVaW1CVjFudDhVWDFvaUx1WlluM2VfU1lqWnlWelIxSkk0TElFRUlnQjZEVjI2S3o4bFlIMDM2YkRXQnRERlJDVg?oc=5"
+        },
+        {
+          "title": "Suspected Ukrainian sea drones hit Russian warship at Benghazi naval base, Libyan officials say",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEJrLWtkTl9ZY1lGN3JPaUNjSjVabFVGcnlERXpyYVdRNGN4OEtMOTVkczkzVDlhaWQxQ2xQdXdEak5oNkhBOWdrd01QV2hBYXlOZXV4Zl8weXpVNmxuMUlMM21sT2YwQjFqcjZIRlk4UmxQMUxPcTFRVjRQNFpqdzl4NjNodnZicldRLWRlV2R1allIR1BpM2x3?oc=5"
+        },
+        {
+          "title": "Russia grasps US offer on European security to revive old demands",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFI0ZEE1N3lJU01rZXFMRlR2MzlWcmV6dTRiV3ZmRDV1LURSQWgtcExZUlhyRmF2bG1wcFU4bVk3S1FxN01GYzZCbllBcmZlWmNpYUNfZFVkQ0RTSVBGa1FLeUo0SU9CQm9WSVh6dUplQm53RjIzM0xOWFNQcG5rZVp2czVxbXhOSEtWUFZiX3R3T1pYZDhSVUNqMVJDcVNLQjhEcmkwTXNKQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "afp",
+      "name": "AFP",
+      "count": 13,
+      "relevant_before_cap": 13,
+      "filtered_out": 25,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "In C.Africa, Russia's Wagner Group muscles in on daily life",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FOGJ4Y1ZEeW9WTGdGRlh1UXdkUk5MenRHSkFNMjk4Vk1Od195azZYZEREQ1BMNXlQTDUyMXNpX0N5cWgtZ3RFeWl6Zkp1NkpHY3JxNElSVU05S1NJN0RWS2ZMY0czdzNUZUlZYUcxa3JFOVFENUZWckVn?oc=5"
+        },
+        {
+          "title": "Trump urges Putin to end 'military aggression' in Europe",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEV1ZzNUpSX3pDSS1qT1RQMWZRVlJ4V1dUQzVZRHR5dnREcmRmMTIyYmpKLTJ6U3lHby1fN21KTTNCclFDejdjejl4clhiNk1PajV5MEptZW0xejRzQzBqaEF0a2VxZ1pLcDZyTDVtck5LVnFzTFBWUjBCdw?oc=5"
+        },
+        {
+          "title": "Image of Putin dining apart from Trump, Xi is AI fake",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15d3I4LWxFQ2VUY2ZhRnRteW9qbmluYnpFS2d1SHhfOFR5azNwd1NyVFJBZVNoRHJGWTU1U0lNdW1Bd0JvTVE2aEYwek5wQy1rREI4RTdzaGs?oc=5"
+        },
+        {
+          "title": "Russian oligarch gives evidence in blockbuster UK divorce trial",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelNQZ2xzQWpjZ19xSDZDTjR5VFAydlY4cWhVX0xLZko2QjNyS1RJeF9KbXV2YXJTV25KQWpaaDVtZHlhcGNPbDBZdkRBSlJadDlCaFAtdkp4akhWUklDNy1TbFFLTFBGaHFCUlAtZkNxNGRzMXlFYWVLQ0kwYjlhYUtZeHZDeVE3LWdF?oc=5"
+        },
+        {
+          "title": "Ukraine says hit Russian ships off Libya: what we know",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01YUs5UWo1WFNSMEE4a1g5ZzNTbDgwYUV6MnJpTHEyNUNPVXBlakR3OThYSmp6Yk5VU3ZfUllJZE5aNEh2aUtXRHVubHB4MjlMMl9WOVREeXBLbHl4MDRQLWN3bjBFX2p3OXpuQ3JGUzVkMWdUd0JxLS1kUUI?oc=5"
+        },
+        {
+          "title": "Ukraine says Russian strikes kill 15 in Kyiv region",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tSkhxZEdKN29SV0NHamNaS2dEVzUyRWZGVkw5S1QydDl0QVpfb0pSQUZkVWdJenN0STd6ODhYSkt5V3R4Y1M1OHpKTm1hNnZOWDV6N1RxR29HNVdSeUM1anlQZVoxT21ZTVdEU3JpXzRocmpYMF83T1pLUQ?oc=5"
+        },
+        {
+          "title": "AI-manipulated clip of Xi snubbing Putin at APEC misleads online",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMTVmb3c3TFJOYll1RmJEbjVLZFo4MHFvdXVuTC1NWGZRY0QwWEdTX0NSRkhSZE51b2ZCWDFLTUFvN1dZRkhLNVNtbFgzWVRZbWUzNUtKRXQ?oc=5"
+        },
+        {
+          "title": "UN urges probe after Russian ship attacked off Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EWTAxRDBWSFhOU1lBZTZZRGJHRWVmVUdzeGtuNzVfcTBsX2VCM2REUnpmMk42b25ySXlaSVVYNUIzQmVHUDlFT2oxNkhoT2dSMTVPLXZVdVA0UF84VVVqVFN3VGM1RHVNaUpkcGxqdWV2ZUxzY2VLaExtdw?oc=5"
+        },
+        {
+          "title": "Russian cargo ship hit by Ukrainian drone towed to home waters",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWRlUmNrV3lfRTgzWk05eHVXNERoMmJKZm5QQWozcFdnYTFqREdBNjFXTGVuZG54bmJTVG52clJoR3VlLUsxSkJ3SnEzNzk2Zy1ERk5aSldMSHBETlBQUmhiNmxpUFRuY3AyQjk0T2RKNkVaTk1sdW5ab1I5LS1JdHpseGE5dw?oc=5"
+        },
+        {
+          "title": "Russia plunges UN killer robot talks into 'procedural impasse'",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ta2huY2NpYzNzYTM1MlFmSjNrM3E0Ymt0NHlxTHo4RFQtdmNmMkhaSTY0bzh1R2FUZHpfM0drOHpBS1duem9CbkJicw?oc=5"
+        },
+        {
+          "title": "Trump, Xi, Putin to hold historic meeting in China: White House",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oTGV2NFlvNm1DU2dGYll3QXdrNTRBMm1HSm4xb0MyTmVieVFVSHhLRDBMZ1dHS1MxUk5TOG5FQ053MlV0dzBNX0FaRQ?oc=5"
+        },
+        {
+          "title": "Russian cargo ship catches fire after Ukrainian strike in Baltic",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSW91djhVTE9hNmdtUWp4LUFma1A5VU8xdXZWckRkcDAtUmkwci1fY0FWUkdLQnU5TnV1dFplZWJzMjhQV0FYV1VMUUwzLXpSMGRoWnU4NHdEVnlxTUdja1lfQjdCR1FUdC1ES2RJV1VEczgzRGgycmI5UkZqbUdpVXdWOTFnQnQ3and2Mg?oc=5"
+        },
+        {
+          "title": "Xi-Trump-Putin summit expected to be more symbol than substance",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jMHdBbDN4Wl8ySGxHdzl6UDFIWV8yUHNIbExzSElXdTdMN1RSdnY2SnNzSzY2UGRWVHlDTy1JOVBFeE9ObTZycHJWOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "count": 25,
+      "relevant_before_cap": 25,
+      "filtered_out": 73,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Zelensky tells BBC US too focused on Middle East and not pushing Russia hard enough",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yT0hCRWtIQ0V5LUJBTTNOSV8zZUY5X3FrRDFKWWRmYTJPVVdGOUZGV0xLREZDamtPWURqSndUVmVqY1NJUG4tNDBKeTdkbW9wdTBJVV9uLS16OUk?oc=5"
+        },
+        {
+          "title": "Vladimir Putin",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhWENwRk85Zk5ncnd4Wk54UnF6RnI2RXE1WlJiUW9VV3Y3cnB6UjZRTHAtdjFoZ2ZOYWVUNWFYU2xSR2xYRjIwYjlYdmRHUHl1V0thNlo4QQ?oc=5"
+        },
+        {
+          "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PdzZBUkdXX1k4d2pDXzhhRXd0Qnd5YWo4Sml0TmNLTU1RYVlaWUdSUkdkM01xbUFSR2NpT0lrQ0xRallpZEpRN08wUkJXY2pNaHdSU2NtUWI?oc=5"
+        },
+        {
+          "title": "The Briefing Room | Is the Russia-Ukraine war escalating?",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZVDUxVFpKQ3dQem1QNDlUWmM4cERRUkd4eXBGSk1hejh1U2FkbURBWVR0bGFvOFhtYjhHdnlaZFl1YVRFSEtrdkhMZTRERmtS?oc=5"
+        },
+        {
+          "title": "Five Russian military jets hit in airfield strike, says Ukraine",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vbjRXZHVvMFBra2FoR20zdnY0MUlXdTZMNy11dGpJeEtNdUM1dXkwMllYa1RvbWdZelg1WlNMbC1XWjZoanNGbml1aXJxV1Z5MTBHUDNCWF9kaGs?oc=5"
+        },
+        {
+          "title": "Russia's own figures show it has lost nearly 500,000 people in Ukraine war",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52ekxuU3VuendQQVpId1BlX21DeXpnMW9teFNfV1A3Nng0ODhEblNKSmRVd0dHcjFpY2xfVjh5cVg2bnd5LTRaaWNQQlF3bGVDbE9rUGw5My1lSE0?oc=5"
+        },
+        {
+          "title": "Ice hockey: IIHF appeals against Cas ruling on Russia ban",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VQy1RNFo3eFVTNkFHVDczNUZRcjgtQk9ZRFMycEZWVVZucXEwV2RJX0E2OWVnU2Y5ZVVycVdYalZQUUkzcTAwcjlYbjNRN3QtVEtLQnRyQ01SMEJvZmtDUkpjYTRrWDlKdzBJ?oc=5"
+        },
+        {
+          "title": "Watch: How the Russia-Ukraine war tore my family apart",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11SUp4aWdiU3pqSGtQQzFENGZLamgwdlVTSXlLemJDczlDdkdjZnVkTF9IWnBKQS1ZcWtRdWIyVVFwSGJrYkdjTWpPaG9qelNHLVN2aEx2a00?oc=5"
+        },
+        {
+          "title": "How the Russia-Ukraine war tore my family apart",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IX0NQMU1XUnpqM2JjMnQ0bmt3WXRLVjZBQ3ZjWGZ6RFdpM210QWE3ZHVIalZuZjJwRXZwVFcwNDVYa3JMRkszUjNPTHFob0d0aVdXUmdobFg?oc=5"
+        },
+        {
+          "title": "Russia: Abasirikare hafi 500.000 bamaze kugwa mu ntambara yo muri Ukraine",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TN0tzbENDaS1vX2VZNGd1c29oUTBXbk8xNEpvUG45c0dReGt0RDdaX3czT1hFNFVrREQ3TzhEdGQtaFJPTXJwNkZqdk5MVW9oQ0pQYlZ1cGI4YXdMOVHSAWNBVV95cUxQTWpYQURONW1vaEVoMDI2WDNmTWJKRHdxT0tQc3A1aW1QNk5hdmxrbWxJeW0tNFVUMk9HTW5oR2VrOUR6YWJZNE1ENXlnazZNYWlROVBfQ0Fyc2Q3UkppRXlreUU?oc=5"
+        },
+        {
+          "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xampkdUlKOThsOWVKdzRnQWVORURqT1VYb2ZkMlBkUkFBNldUWGNWcXd0bU1rZE82MktIMUhITWVCcU9kakplb2NQcUlDaEg0X0pTQ054a0JkeGc?oc=5"
+        },
+        {
+          "title": "South African court convicts Zimbabwean of trying to fight in Russia-Ukraine war",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMX0xsTzVtcGdvTV9nWTlqVVVhV2RIZUd3ZmlqcmxqVnBsQUxwNGk2a2Y0T0lsMXFTWkJXSmE2djE5X0FrVXdvUTV6Z2N0b2JRQTlmWVVjVFR3RVk?oc=5"
+        },
+        {
+          "title": "Businesses supporting Ukraine told to 'act now' to protect against Russian sabotage",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qbHhRaVRPVzFQWmtWbS1Dc1RHSE9hSmJxVnhaR0tKREtLYXdicDBmTjZqU0lpUElRTnNjSFZGUmZhY1hVdFF2QzMxVFdJV0d6Y2xyZFdnbl8wUWs?oc=5"
+        },
+        {
+          "title": "Russian governor detained in rare criminal case against regional leader",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RX1Bod2tad3YxZFhfU2hfQWtUbFRsdEtCcldfei1Gb1Z1WkhYT0tYMkdYTjl1NGlJTXNHSXhHT2pzUzlZdkdGYnRka1RRbklma0lIVGRkQzg4N00?oc=5"
+        },
+        {
+          "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RYTdJa3FLUUotRjRtWmFYcWsyT29UT0FCVDUycVp4MmlCMUkzUVR3cVJUVTJWNDlQX0JLbk01S29SZEtLM0lXZHdzX2U4N2JBVDdhVjN2TEdlczg?oc=5"
+        },
+        {
+          "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Nkh0dF9ndTRBVjktYnQtQWh4clVUZVlwcmtIdjFLa0dfeW5Wb3NFVlhuYXJ4d0Y0c2ZLZG5zaTd0TEdnNHFFVzhUV3VYS1lXWnYyZHFzSjUzdTg?oc=5"
+        },
+        {
+          "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wVkg2NVRIYUt4SUZXMnZVZDRCWTlmSDBJLVZMdFV0UjloTVJVbkJpSHNiZm5SUlh3d1oyRGdqeV9jUDh2YTQzNkx4QnYteFNPMGdkNndyTWVHV0k?oc=5"
+        },
+        {
+          "title": "Ukraine shares video of strikes on Russian ships off Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PTFRBblZqQlZpMi1HSXNHd0JQc0hKZGp5MnlVYUZxekllZmRGclZ2YV9IVHJ6bjF2emx4V041NzVGUEJzTEtYUjR2dVVEMkZpX3RPQklzSEw?oc=5"
+        },
+        {
+          "title": "How Ukraine drone attacks on Russian ships unfolded",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tSU1HN19rSUJoSi1qV0FsMnlmVC0wX0p2cklMYTJDZlFFRV8tSm1xejRlMWFpYXRQdU9DTmpjOGNNeE9pUWN6X0c4MVdZOXh4WjRyR3NxZlk?oc=5"
+        },
+        {
+          "title": "'They were all asleep': Ukrainians describe deadly overnight Russian apartment strike",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMZ3M2TWJhWXNmdEZiNGpPTndncTd0aXRBLW5yNDVXN1E1R09kMnQ1QkxDSWdtTlM5TFBNVGNfTFd6cnJSa19SYkFDbVBydk04akFJOG9lNFdwdnM?oc=5"
+        },
+        {
+          "title": "Russia-bound ship towed away after it was attacked in Gulf of Finland",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFODE1OHY1cFcwSGdUUGhHdVVsdVc2NU1YVHk0eEVRT2xyLUUyR2phMkpMYmR5ZC1uTk5PSnJKTDVtUkRaU0xzdUFlVGRXRmhkUU53UnM2czBrVGc?oc=5"
+        },
+        {
+          "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Iam5qNS1BbndYckdzVmNMaTdIeVE5YlNZWVUxd3NkWFZGSERXNTRoMkFTS3JVekc5WE5ReGtEd2NCbzZyT3lxUjF1Umo1U0lsX2RCcnMxeDY?oc=5"
+        },
+        {
+          "title": "Zelensky says Putin is a 'killer' after Trump calls Russian leader a friend",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDLWthSTJrLTBqRmhiM2p2b1lXYlpwUHFYbEladmozZnZYZ0dfMnphQjJSUFdFYUxsdFhackxnTVlpXzVWLUZwWUo3Y0YwY29la3A0SjRhVVBXb1k?oc=5"
+        },
+        {
+          "title": "Ukraine: Wes Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81UWpHeDcyWGM2ZXVKMl9ZR2tFOWVZM2dzb0JGVjZHM080akpYU3QwOGNEUVdSbVIzdlk5LTdvVm9Kb1ZhQ1F1NFpRcmZ6NTdUeWpGRHpxdkE?oc=5"
+        },
+        {
+          "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbnIyUlpxR1R1VFNjajlVZGk1Sl9NTTRPMGVWZ09DVFBPT2lzNTBQcGo5enhIazZ3cG5SUTgyV1hVUEtqYjh5bjJ2MzVBb3E4TDQ4c2gyV2VsbFk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "count": 9,
+      "relevant_before_cap": 9,
+      "filtered_out": 91,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Putin’s biggest ally questions a key claim Russia uses to justify invasion of Ukraine",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcF9SRmlaWWFyaFgwWms1NTQ5UkVLdUxidVFzQms1Z09xMkRVRVVDNWhlVUVDQWhOd0Z4M3kyUUlob3IydGxEZWpJMU9uUnppZTl0RzdOQU9SSFVaM3RwemxtMFhGcWNJWjBDUnhjYWhPWmt5VW9jR3JIWjlBME83MG9sY3JjejFCQ1E?oc=5"
+        },
+        {
+          "title": "Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFJvYmFza1JfRk9CbGpTSmc5cXg1VnNMeXBCb2JIeVhEc1Bvbkk5ZnV5RmhVMlgwbFd4R0g3YVRRZERfVzJ0Tjh1dDE5N28tVFd4V2tuWndjSVdJMEhKTlhIQkdwdFlKM3FnUGhsbk1oTnZkT3ViVUtBdlRzNXBJWVNvdUJDckx5XzFfVA?oc=5"
+        },
+        {
+          "title": "Putin showed ‘restraint’ by not using nuclear weapons, Kushner says",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmxHNG8yMUYwNjBTRjdFV3ROOWdqaWgzWDQwNER5YXVUSW9VYjIwM2lmMld0U045S1NodU53OE9rb085dzVYR2ZPYlZ5TGhScXFUajE3VVpJY2hpcWF3empNMTl2ZnNGbm9YX3FxalJCbHdjaEFXQUdfRkl1NkFkZy1Ca3I0aHdP?oc=5"
+        },
+        {
+          "title": "Russian oil firm Lukoil’s overseas assets sold to investors led by US billionaire Todd Boehly",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aN0dJdjVwenUzU1ZaV0l0cGVyeTRQUEZuOHlEdGpHVGFKc0xGcXVIWkJDbWRyc2R2X015X283NmViZmZBLUt6OGNQZDBUdkhKYldOYnV2RENtZThoVnhTRUxqQVZpR0dZb1ZnYWQ0VEtNMTU5TGow?oc=5"
+        },
+        {
+          "title": "It is important for the US, China and Russia to discuss security issues as ‘big nuclear powers\", says NATO head",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0ZBMGxwLTBmVGlkUlpwaGxXY2FiVUtMaWZSRjlLUnN0S2F4RGE5VVluUmdMci1mUUxQWmRmQXlpLTFzdTZRSGNneG5KZnlkVVlBZVIybGRZalFIeXlkS0duMnZTMUd2LTljQU1kSG5jVDZZLTk1WmxCQ3ZCdGRObFJvVXRKTk9wVzBGbXFURml5MUhGQmpKWlBGeEY?oc=5"
+        },
+        {
+          "title": "720,000 Russian soldiers killed since start of Ukraine war, new data suggests",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVBjNlZFWUJMUVpTQVp6cWFja3JQckhuYzZFaGpxODl5U2hzRG9SSV9vQ2VJdHVuak4zSHZWYXpIeHhOMXZRb0JpWmQ0c3FhNDJKTnNkOFBKNlFWRzB3dXpBbmI0UnlVcXlRVVg0aW9GNHBSSWdXNC02RjdDaV9VNEkxLUg?oc=5"
+        },
+        {
+          "title": "The Ukraine-Russia war is seeping out across Europe and there are two reasons it will get worse",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXIzTEt6SnNNSmRBWHdaUTBTSDRKRDhBdk5vTTBmSl9Rc0RWYnJFNkZIWTRNVEJVNjZxa2xPWTNPdTJqeGlpTDdRV21XbDI2S2NvLUJNQmdNS2dDUDZWaG1USWtqaW5wb0doUzNNSVg1enJhMl9CdUlPZjAwQ3BMdklmeWIxaTFoNG1j?oc=5"
+        },
+        {
+          "title": "7-year-old boy rescued after 14 hours trapped in debris of Russian strike",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmpGOW9na0FrbmU3NWN5SjExdXRoc1N0OXdWMl9kVHQxOWExaUNXbVpFcV9NS1MxUFdFUUxtY3NJM0JNMjVpOE8zTmNOcW5faWw1ZENHNmdRem01cXRDLURfSV9RQTFoeDRyUzdyelBmcUdPS2RISUNPZy1EdW55clpxa2c4WmZkVjBzV3Bmd0I5VHZ3R2FfLWZ0MUdRN00?oc=5"
+        },
+        {
+          "title": "Ukrainian drones sink Russian warship in North Africa",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1RURjNCWjdvTnVLVm1GS3N5ZUk2TFpUc3JSdWxEd29wclprOV9mR1kwcHZIUDdjOWE5czlSRW9aTXBjSHdQeHYwdklScHNOd3dBVlRldXpHQzM3TWliSTVDZnBUcENwTk4zdWNPV2dMLXZVY0NaakVxY29IeWUxaEV0Y0Q5cnYtUTFHWUMyUW9QVUEw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "count": 17,
+      "relevant_before_cap": 17,
+      "filtered_out": 83,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Estonia set to close Russia border crossings",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDhpb3RHMlhXa19xTXNEaEtPWFAydmJGdGE5d1ZXXzlTTUNWSDFveU5LOG1hR0hEZUt2TjUtaENfZ1hYYldsakwyRFhGcy05MFJ6TWZJRGlGdXJYMUQyVFB3X29BRGRFVUw1ejJ4X3VlMnFNazNuY1BSalgtM2tCSTZ4WmktM29Q?oc=5"
+        },
+        {
+          "title": "'We are not living in a bubble' — Ukrainian Olympian challenges IOC over Russia's sporting return",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVno0MENLdmhjS1FmbFIycEQ4WHlLbGpHMURfMU1LRmU1MFVoemNHcGh3XzRTRG5meFZ0TDd5UFJSQTNCaUtTb3pkc2hrX1AwTVlFUVFiZDBoRm9qVEtBVFlQZm9QTjdFRnAyX3BwTS1CQUlUbjVuZGptbjZVcWdBZUNsZmpTNjE5czRfSzNwRkpKbUnSAZMBQVVfeXFMTVNjenBIVzVQTVYzUVI5YmItaUt5X0I2UzdsZ3VKOEg1VUhPT3J1eW9hQ2JFNWlibjFSdmsydzhzeHJiQ29DUFFCM25QeW0wYjR3a3ZVV3dEc0h1bUJoQ0hwYmV4b3FKNjNqZ1IyNzVZN0NBRUlVY01nLXM0U1VPTFhvcUxKdmQ2UnRJaERLMUhfQ2Rz?oc=5"
+        },
+        {
+          "title": "EU budget summit ends abruptly in Brussels",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWVXOVY0VDdvcFY0bDVROG81bEdsVWxiVTlzODhDYm5ILWtFMjlpMFVseWZQb0t2WnE2Q20xQTlPVlVoS09Cd2xRRGZiZTYxcGdWRmFkRUU1X294UHJHYkVUSklCLU43d3pjTlh6OWJPNDFjNmNCT05EeEw4QXBabzhFRG9jVjlxR0hnVUU5RlhLZU5IVjRmN205TXo4ZnNyOXfSAaIBQVVfeXFMT0tqZlRIeF9HNXZmM0NqOEFHenJYTWlqSGp1Z3ZxbElEUjYzRXBCOFR5MU44NTdQd0p0ZEZmQlBQN0Q5STlLWFdCNUhDNV9wem1FUWxoS0E0ODB3cmRoNEd1QkNhaEFqNTdZeDBoeUdHR1hZOFoxRG5oMGdfWFV0X09reTRUS2p6d3dtNXMwVFJLUEVLZHZ2N01Za0FXdmNZMUpB?oc=5"
+        },
+        {
+          "title": "Ships in Baltic and Mediterranean targeted by Ukraine and Russia",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkZhY0dtanNtTG1HMTc4TTRDS2R1MzJDS2t2S2M0SjlwS2ZRcDVxcWdqZ3A1VEtHSGpZYkxtNV9CS0tvWnF6d1hWUnMzeDFBdm5MOWZ0c0ZLZ0Z6ZzdId1kxRDFqc19lXzdyWFdHN0tCR2JSYlU3Nmw4cW80WGR3bUN1cGg0VDFjOW9zaDFvM0kzZExjWXBaOVhZb9IBmwFBVV95cUxQd0FxbkRYMkRzQ3hzSFNiTnROaHRlTE9jYzg4ZWNnU3NRRjZzU1lvX1Z3cUtSbFQwNnlYV1JoMFB0VjQxLXZ3M1RuVUQxY2RUYlJxaHA3ZnJZTzM3M2JPUmF4aURWYkVtNHhDMWFfOWNhNnViMF9BUkdSOWh3TW5QVUFIRjhjWTdnVkRvREVTdWg2U0IyMFVUWUtVRQ?oc=5"
+        },
+        {
+          "title": "Rassvet, Russia's answer to Starlink, already being used in Ukraine",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1pjcHJKRnNnbHdNbUtBZlBNNXJiTG9sYmdsMndGeWxQQ25ZSGoxdVo4MS1rN1J1ekRjMkxYQ1lmQjZjX2l2Q0llRDYwVGlyVmRLSkJpQXZBNmRHdC02NGNEZUZwTGpLdlhKekdscGVpYi05M0hCcGdmQ0t2VTJxVFIxUnVqXzZyOW5kM3ZmcUNqcTMxMURiQ2JmU1YySlFlTUpj0gGjAUFVX3lxTE9BQ19vQTJMUExQOHFKb19YT1pXZjVONkM2XzlMSWIxRk8xSFdjZlpGYVQ5R2pkRHZQUWU4Rko0QUdqc1RZRzRHM1F3dVZRZWdSRjliVkp0OXdmdkNQOUwyRVg3TWp3RDdrRlNZdTlYYTBvYThsTzZMVlgwZmRqVklpSUdENUd1M1NaMXd1NjRlR2hFdTNQUnNIckFZc2k0OWhwRk0?oc=5"
+        },
+        {
+          "title": "Novaya Gazeta Europe continues critical Russia reporting from abroad",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmVWRDFWM3ZBd2FOVUhrTHVfU1lWN040eng2SW1HRVVPWUNQcHFLRXotQlcyOG1MOEtJSW5rdEdhZWpQNGx4c3RHWXd5MURoUEt6WXgydEFqbDFMbHR2YWVjSEJEWnEwSDlMNExSem1OSkpja3VPWWRidDNNZ0tYU2NKZXB1MzZGeXg0cjBjOUY5c0MtSEY0Q3JPLVBJX3NVVmN4SGNzRWY?oc=5"
+        },
+        {
+          "title": "Trial of Berlin businesswoman accused of spying for Russia starts after delay",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS21YclVhX3FuTkRjVEFIMXRYVnY5TDhSaFZYcGJfTVQ0X1I0dVVxMGZHTHJqckJLV2lkMnh3el9sWGEwUnloN0N6amlaR0I0VWVtTkpTX2tWLUNhNDVIUGZ4akV4bUZxSldnZlZ5M0ljdHpuS1N0SmhuUVZzVVNrYUNnVW9iRUhCZFQ5dGh5Y0VFekZKNmtmd2xPMGZhalpRR1JWT9IBpAFBVV95cUxQdFVkM3JQaEtILWQ1R2pUTDBwRWdEWlF5enV2N2hZZ2VqaEdBaXJEOVZQRXJ2QTdzS1hzU1ZHOVA4b1h1ZzJIc1RIZ0lib2ZvaGVTSlVDUjNmZXBhWmVOTjFUNUFWdU90UkJmaGUxd2pZVjZlemdJQ3J5aHFKcHlvbjV4TFV2WVcwSktqN1FfcWp4MEpweVRTNExqWFRRZ3MyQ1Jscg?oc=5"
+        },
+        {
+          "title": "Trump says he urged Putin to 'pull back' military aggression in Europe",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVVscU9NZEpkNlNpamxDSjVUVWJ2eUV4WG9HZXJtcWh2VmxpWE5rNC1OR09kR2piX2g4SVlXWjg3WS1zZGNxZlZmTm9lUUZIOVRZWVZ4QjZQTXUwU0VXLWtZUUhjZU5jUG9MaGJaSUI1b0diRVdYUHVjTFlxaWdqYmZQWmh5QVAtcmxJYmg3OHlzeWRDcnZ1ZFRaWHRFamx5dUZV0gGjAUFVX3lxTE5kSl9EYUNTdGNPVVh2NkZYYzBHV2E5MDlYX2tBRXNpWjdraTZ1QTJXMjdBYUNQcHVtSTdUZHhFVXl1ZWVxMHZNLVptUnF0c1QxQVVrWjV4X2lrTnBiXzI1cHVXQmVHaTV4MW1zaEl5UnNraFJmdTlMU0d1c3YycUllSlVYRzJjNi1mTk12MXBoSFBGT3B4MkJpRnowcThpMlB2NVU?oc=5"
+        },
+        {
+          "title": "US tries to restrict Chinese offshore computing capacity",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDItUGs1MHYxMjl6MUNVVEdqRWNEUlBZbW5GdDRaU2tUWHlITUhVeVdDTTF6RXYwYnJFU2JvcmNuOVZJc0swZ1NLcXJicjJaRUFfbkdYVC1aT0Y4Z0Y2RkpfcUhPSmQ2LVkxME0za2hqWmxyUmVVRjhVUHZVSHpzajhhMXRwcWc5UWFKNWxCYnUzVnRCdU54QTBfaGZNM0Fh0gGgAUFVX3lxTFBOZEczY1BEcktVRHU3bHVtYXFQeGlhTGVsSV94TERod3FFamRrU0V5WmRRQ0lXNjZjSUlEWGFNaXVSeUdxLUk0a3o1TXJ0NW94bmlmZUNDQ2dsU0p6Nzd2QjZQUUlJYnVKVHVmNXA5T1MxYXNROEEyU0RzVnlIT3RmeEdENGtEWVBkeHQ5X3lJS21JTlhkZHlBQURNUjJCMFU?oc=5"
+        },
+        {
+          "title": "Why Indian nationals are still being drawn into Russia's war on Ukraine",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzJoWVZrUU1ZaWV4MmhnaUVGM0JZb1huNE5JdDhDeE5QOGRCY0tFUHBPNjVPZlFxRndzVE9WdFVGdnhIazM0TFZyLVE5em1XUHh0YnRYSlRjUHN5eUlsMUo3cGRlRUozYUhNMlhyRDJKRmVpQTZBbmRjVEVLVExGeFd2YzZxNW12QnNVN2FzckpWdzhGb2VBQXZrSUJndExf0gGgAUFVX3lxTFBVNTEzNk4wZkVwT2RvRFF4X0l5bWFQZ0pWNjVRMk5taGNfSFZJYU5ta2tSeDd3ZXUwMEltcWlJaUJUaHlRTnpUckV6VXZodGMyY2swZXNRMlpsWnRWbVRqU3BLVE9aSmM0aXhpbml5LUt0b05ZckdBa1NRYmh6M0Z0dklDbzhzblhxMk93YUtiVjEzS2laaHNURERFQ3BuYkI?oc=5"
+        },
+        {
+          "title": "Libya: 2 dead after Ukrainian attack on Russian warship in Benghazi",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uZzI4ZWN4anJaYTctNGhWS2lzQnR6bHU0Sk1LWjBpeDVIekhIZDZTRmQ5a09DYl9OWl9jS3g4RzFDY1FEV2psVmVoQVpFWlNQbDNHUDVXOU5OalFuYTJhTUhvZ0RNZ25BZHJrNHlzc3lOT01XLVNqVFI5MNIBe0FVX3lxTE1nS3p5SkUxa1NoWWVoX3o2M0Q2X0JZTjl1TmhCeks4enhQVEJiX3hGSmU3OW1ZRTJSYmxSQWJGSXNVOFB4Q2VDNnZPMjBUalVfNlQyMktIS1RWVW1iQ3ptSDVvR2ozaEhOcS02Mm1SSWQxOFY3ajVSaXpwMA?oc=5"
+        },
+        {
+          "title": "Is North Korea holding back on sending Russia more troops?",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkFZWXl6R2tGVmJ0SThhVTR6dTJMbXR2YjNuMDc3MzY0S09wcWNPSjYwUVp1cjdyQnktSTlPcVI5ZENQTC1NMUY5ZVJpMS04eHpwTXhnU1lDT3llMi1GbXY4WkVmX2QzdmRxTDNYeHo0aEo3blBKcWdHVGw2WW9rYzNKSjFITXlDSTFZclFVODJDQXhI0gGUAUFVX3lxTE0yaktaRWZfYmdGMkwyUllCZm1EMTBYWkZmRHNBd2ZYSzRXN0d4SmU5ZGtYU2xacHNFRFBSbWZhWllqaW9HSUVTRkdnYnplQXF5RlZGb0RxWHdRLXVyakdjMEtwTW13Q0NINDQ1WEp6Y2V4UWtiOHR4SWl2cGdYNHd1am1lVmlUTnBkaXotbFlCc244ci0?oc=5"
+        },
+        {
+          "title": "Ukraine updates: Kyiv claims strike that sank Russian ship off Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhrMTltOFVXcFo3ZXhzNjZLeThPT3ZreFlXYjN1cmN3S3VNa01iOE5DMlNVM2IwQk00dEdaaDk2V01SRmJJZTA5RHlYUVBva3R3NkRfMXpid2JveDg1SFRjVlpTaklIVXA3OFVxd2ktZVJSMHQ0cUpGV2FwRmlwWGp6SXNwS0hQNjY2S2xFaHVGR0FlNTlPbFY2RDMxVVNBeHVPZ0t3?oc=5"
+        },
+        {
+          "title": "Is Germany's army ready for a war with Russia?",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWFjdkQ1SlQ1MGg4bnpKRTQxUWplM1RyanU5YXB6NkxhNXVaTk96bnhyTmJwekhyekNZYTVyNlRZM3VXNTdWbzBRUXJTR1NENC1BTHQxREM3T29vXzJrZEdBZmMyQmRDdTZoSXVEMmdrRUtuOTVYa0k4UC1RMUVxSFZQMVhKUHVS?oc=5"
+        },
+        {
+          "title": "NATO Parliamentary Assembly convenes amid Russian airspace violations",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmR4a2xSWVJlVXFfTy1vR2JoMTV4VWlLQTBFaktoT3p6S3hMWWdUamxtQWNoNmtZVG9sT1Y4MTlpUGtkQ1ByZnNXbFY1Y1pvaXJyUnNFWE4ycmx4ZEhqNG1QZEJCcy1hcVFQT0F4SDVuM0hMUVNTMmswT0hjQ29ES1pCdXlJQ1JyaXBhYVU1ZHNIRWJsUUVNQzFEeFBkQXhUOTZCZ3drX2Y?oc=5"
+        },
+        {
+          "title": "Tajikistan follows US calls, withdraws from ICC after Putin visit",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTjZDWFdNN2I2SWU1VkhNWG1MTXVVajlsdFZwWXkteHR2ems5SGVPLWhqTEljSHdrb1huQ2lNdnZoUE1FQTVFLVNHSnR4Zk8tLTJ2dTIwUm9saUpxR1VSMGlyckktcmt2OFBSX0tIS1k5MVFLR2gzb0ExdW4zN1ltN2lraWHSAYQBQVVfeXFMTXN2TjBFY3FUbW5HZzRRWVAzSGNKUzVPOWtnVU0zdDJNankwWjhfLTFkc2JOODJMRlI4MHpVODM0VktVTmhHX2dnY0ZsSHNJSHZ3MGNlQUE0bEpyRlRPNWJiMHdseXdEVlJhVTBLOXBMc2FWRjJHVUhSSVl0NE85djlNVUVG?oc=5"
+        },
+        {
+          "title": "Libya: Suspected drone attack hits Russian ship in Benghazi",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Cc0JRSzFKT2dJZlgwcWtvZHl6dzd0Y0wwMUpsMVduakpKbHFpTjJlOHl6NWNaRjB5WFBJbzVUQWlCSU43eS1ib1F2d1QybFVCVmZnV1hnZGYybWN2Y0FWVk45OVVnRmRxZDZpaWNkWEN6MDNW0gF0QVVfeXFMTlA2eU9QVWdacHN6UUEzNWJYX2l0d3NxdTlpZVdVVTdhWTQ1bEhxWTh2VS1LdGExZUFDb21xWUV3Z0JUcGY0SXZVYmN6ZlJZRzVKOGhtenFnZHBZMTZvdFplV3dadTRmT0I1NGZTbDdjcDJNc1c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tv5monde",
+      "name": "TV5Monde",
+      "count": 24,
+      "relevant_before_cap": 24,
+      "filtered_out": 75,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "VIDÉO. Russie-Ukraine : Vers l'internationalisation du conflit",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWRUcXRXU1d5WkxOX2czV2F5bE5BVmw2eXFDckQzbXpvYVhyX3dSRkRwNkdOc0lpNm9nelNBUWxyZThvNFE1THYxdUNmODZDdWo0MmVhSGkzVWp5SHd2WW1ESDhFLWYxVjhXMFF3a055cUVMcEcyN2pvS1ZxNjVtcTRBa01tYTZfbVl0aXgtU3E3LW5NaFdvZ3BQakFXRXFyQmRVMmNiYWFlVXdDekFFaHNXOA?oc=5"
+        },
+        {
+          "title": "Explosifs, incendies criminels... Les sabotages russes en Europe augmentent et pourraient faire de 'nombreuses victimes'",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMk5qdXczZkQ2N1FqekpLVmEza2J4STNlQUpGdFhsR2QzV0U2U1F1dVFtRlFQTm15MlByaWZmUGloZGFpYWxoakNKWFZqNEtZSWxrZ0ZEMjNpZTBDMVFISTUyZlRwXzFpcXRLblkwcmgtdjh1WThlWHlQLW96M0N5VEVXRHNTS1VNcTdTd0J6WFJrOEl3c1JXUkt6RUNUS2tUaGRJN3NQVkZqMjRiUW9pMXB1OERrZml2TFN5ZnhtcG8zdGlQeHJ3c2pSemN3dlpwY2lVR0hfMnZ3WEppMWJIeWdpaFRDT1JsRVdyQmo5MHdlNS1hWl9EUWtpaEdkZw?oc=5"
+        },
+        {
+          "title": "VIDÉO. Tunisie : des familles sans nouvelles de leurs proches partis en Russie",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd21ja0Rid0lxcmJhQ24tbUxHSmJldGFCWW8tdHR3NW04cllUYzJpakVwdHJidTUxa3dwOFh1UHBBbHFBT25yekoyeTNlNTBEVFllM3ZkOTBEdWNzT2xBbXRiV0R4TTlkd0dKZDlIcWl5TlBaakFTZmlVZk93aVduYnF1V1pBZDAxVzRSeFE0b1RsQUd1dkl6UjI1bFN2QmExX1RrN0VyLTRIanBwUm1Ka1kxU0NrWW1qdXc5TTNRZ2d0Zw?oc=5"
+        },
+        {
+          "title": "La Centrafrique, dernier bastion du groupe russe Wagner",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjlWbzlpdnV2OEY3NVNSMVFnSTBUMWxIZkxBLU5ONGZtYkw2QXlrbzFvaHlYSzRVSWI1ODRUaU1RMGgxQkZfWXZmT2VuRHZ5RTdfNFhWMHE5aUFnZXNTRXhaaHQ1S2RnYkhtWEd3SFZlZUpHTnNacjI2QUU3el90ZExhbTdWa2NIZ2o1VDJqd0F4ZzdpYTZYamxkZjJOSTJZSUpYTXN3?oc=5"
+        },
+        {
+          "title": "Une espionne présumée pour le compte de la Russie devant la justice allemande",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWlMYWtjS2FCRXE3MTFZeG9pMFFiWjhHeGR0OW5hOC1yY3YyMkV2WjNIOU0xZ19HUVY5dHg5OFFWVU1LVTFkMHFBRVdqV3pmUEZ6OUhMTVZrTnFxa3dCUjFLNWo1VERKUGY2dE9uN09SUldXMm5NYW9oQUJBZEo2TmpHZkhlQ25ERXhjRDNIeDFTTG1ONEJPS1hYNUdDVDR1RFhiMkJmeVpuVzVSbkdjX3ZQMm9rZXgwdFBvaElzczJOUlNiUFprUFNDVEk?oc=5"
+        },
+        {
+          "title": "Une Germano-Ukrainienne, accusée d'espionner pour la Russie, jugée à Berlin",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWwyTXRtM21kOXp1cFB6RnVNSU9oMWlvWFh1Q2xMaFFzTDhBYU9mS2prbjlxTWR1NndYczBNR3BZUk9mYWlqUEZ6T0lTeVdNWjBxcmZYX3kxZV9kM1NGb3R6c0pHSzI2Uk1TbUU1VUZTTzRWNzlrMWJIVnlMcTFCZ2UzeU11dDc4em1MZFl6S2tFWTZrZFBlX0RyV1QxdlR5aFZOMl9FWUxjLUMxcUNib1BIRmZsUnRLT0dtQ3J1NkN3cDRDeDlLdQ?oc=5"
+        },
+        {
+          "title": "Guerre en Ukraine: cette fuite de données qui pourrait révéler la mort de 700.000 soldats russes depuis le début du conflit",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNU3phNjNkUmd1RXFlMkpjUVItcnZwam5xMGVjSkVvcWcyYVlQNlFKTzlfZDZFZjJ5ejJ4QnVySDB0UjJOQ3VXNkltWEFtY0VJZmZPOHhmOWVGcEd2bFlkbW1EUGpienVJbGxpbjJOVzd5ajFCZE03YXdiRTBUbTJKMUhZaDlRSWg1MFd3VG1JM252NkdwMXhlR3ZSNmYwUWVCbnE5N192WnJrdWJScWprTXBCZ0dtVzE2ZjNRTWNsS0VzeDhLZzEzM01wemJidF83alNxR3lXeFRfX0tsWFpOU09yRGUtNi13MEJ3TjYtOGl6OHNVZU1VVkE5a2R3UjRLTS1LMFExSQ?oc=5"
+        },
+        {
+          "title": "Une Germano-Ukrainienne, suspectée d'espionner pour la Russie, jugée à Berlin",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2toMjNrQWF6TXdCSVEyX045S1Q2dXVleVZITWNSNk9zUzNGM2VockRoR0pCMUthU1pBS21DbFlZaEhBa2Mwd3JWM3lLbHo0VE9ZSE14d3NzN3dwa240ZV94djFqM2REQ24wd2lfM2IwaVZGMGpUMWFwdEw4dzdYLVRHY29idU1nbXp5UGp4anZzRmpfWkZUS091Wnc2SDl4OWVUZjdtc3Z2NkZfUzhlbFRuQklOZTZDSlQ4QVNFdnI0RFRNZjQtQjA0RQ?oc=5"
+        },
+        {
+          "title": "Guerre en Ukraine: comment expliquer la présence de militaires ukrainiens en Libye après les frappes sur des navires russes?",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWENuQ3lHVGs2WXlhYlJoOHg0RFV1M1NERGVPbGJ0eERINm9QOFI4dzBOUnQyczJzQ3ZkSUxiZEZzanVQZ3lnZTBJZUpTSFc3RmtnMUdabHdjSVJpdjhyRWg3SjRacEZMQ3Y4bU53dTF4cXQwTEdOdzBvSUtVaXFEak53SnBEV1pmcy1RZFhoSV9zcEZZcW9HeWFWa1JhZGt5M2FLd2pUNVNFUjJ5cHJQU3ZlOW0tNUtnckllRDROYzNaZ3liZFJZXzA1dzJIQU5UNXpOdGo1ZnF2dW11aEw1amNTSzdZdnBiRTF5TTZ3TGw0UkNVcVZldVFBNmh2MnQ3LWE2dnZuZE4?oc=5"
+        },
+        {
+          "title": "Satellite nucléaire 'Sputnik-S': la Russie s'apprête-t-elle à placer une arme atomique en orbite",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEt5QW5PcExORHJ2Wk5xLS12UzRud3NuUzFWMHlMRUpYNHFwSnVmZk1KNmVhOERjRTM5RkdLVWhSbC13ZGV4UXFSNFJzc1hHRGlUY2dOUmw1THhCUHpxdTNfWmZCUUtkdkJWWXpEVFF6YVFudy11WU9vMHE5aWNybkpTQnlWRWJzUXotRTUtbWw4SWNNSjc2QndTSTQwRExWOFduRUpHV1lpaUQxbF9WZmwzeENpSThQTGhRbEJpTzNQQjJ6Y2tJZXJJdVA3MmdRN0tXNWxyR0k2VXU0VVE?oc=5"
+        },
+        {
+          "title": "VIDÉO. Guerre en Ukraine: Kiev revendique des attaques contre des naviress russes en Libye",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdXk5ckRoYW1jMmMyNW9uUTU5Uk00UzBmU3JUU3pNZHlUUXlfanJxWmVBV01meEJoQm1JaHEyQzFzaml6V1Q5VTd6cXF4UXpKY3Raa3BPUkxTY2t3YnIyVWhwNllBbmg0T0JwcG1PT2VmTmQ4YmlkWnBqUWlzbmtwMzdBeWNPWWVHVmt3VDJjYVVVOFQ1VmhEcm1HdzNIOHhMcWlJTWJWRjJKN0VoYUUxS2VKSy1tTjlPbjdua1dRemxTS2tmOGhETFFYeC0zVlJNa0xnR05wRlplYlk?oc=5"
+        },
+        {
+          "title": "Des bombardiers russes mettent la Corée du Sud en alerte",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWtjMjRZMk04OTZBQUZkNjFoTDFndzJ6elBoSF9TWF9CWmRfRTVJOFdISVM2ak9HSk9lU1ZJRTJTYmtuZHRVSmJBNTM0S1NVYXhxbEVPR0tpSmlNSUFvR3RzMnBxOVZsSmNYV1ZGV0w3RFhVYWlCaWpyLUM0SkJQeWs2T3FFbDNlX0pxRmVGd1FOMG1DZFNnaGs5aHRPUV9XM2xTTnRVYWw5VE9rSFNfRA?oc=5"
+        },
+        {
+          "title": "VIDÉO. Intrusion d'avions russes : faut-il craindre l'escalade entre Séoul et Moscou",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT3dpTGZUc0JPUkcyWGdFR2ltZmpDblpfUEpRUlE1Y3dreVQ3TnN0WTVTRkptX2p3RzVtRUlYeE5CYkpMOFV6YUpYU2dlX0pJMkFXYllNTmhUcEhQZkJ0SlJ1REhNSkVxczFPZkd4enZwZUFYM1Z0NTJzTE1aM1ZrODVJVndrU2N2MVFZdVo0YW93dHIzNl9CZnNONVB5bFZPbW1KRWJMZ1llNGlVZVRHZ3ZUa0tzakZQbEJ4ajBuWUNHWW9DdHM1Q092MFhaUGM?oc=5"
+        },
+        {
+          "title": "'Une escalade des tensions': après les attaques de navires russes revendiquées par l'Ukraine, le Kremlin s'inquiète",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOFVfdHcxTFpSZlFNZ184UTZwbHo0emowVVI5TjlSU1RXRWtNV2VqaTZJVUpMdWhwSWdidGEybXUyeVYxd256QjZ3V2hHQkxWOTJtNVloMHJvaVRaTk1VbVd5NzdFOE02a1VncnZsVHJpcjJyTm80WU52c29UQm5OWlpkWjBDNktyeHhRS1JLcEtrUjZNNFlxYXNLTmFnVDFoOURTbUxjOVFOaU5wMUtqY2VtR05pM3YwYi1PTkRFeVVhNDVqRzRJaGdtS3QzU3BuWS1kZzZYZUZrVWExcWhaNWlnSUR4WWdOajFTdXJwRmszN0RmbC0w?oc=5"
+        },
+        {
+          "title": "VIDÉO. Guerre en Ukraine: Kiev attaque deux navires russes au large de la Libye",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzZqdlAtUkZDWG9ic1Z1b216cTZyT3dnZWc3NmtscnV6MHVsX1pwV3Brd2F2bGFwb3FmNUtaY1JoRmhzaUo5LVBwX3E4VDU5R2tCS04tdi1YcE1oWmREMk9VanR6Q1VsdHpFTDE4VzBDVjFhSUN0ZEUzRnVvR0ZWNTlZNE9Na0kxTGt0aTFhVzlaeE0taks0TS1kVHlBdjJVdWlNMWkzWFBzV2Fsd3Y3eTFqdXdObmFlZGRGMnBsZGhCUFY4dWQ0UjNhZ20?oc=5"
+        },
+        {
+          "title": "Ukraine : au moins 15 morts lors de frappes russes dans la région de Kiev",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVGRHM0JsbzQtTi1JUHluSzJsQmFXQzRIX3FPUWt0eE5MWWdJUk1WdGttNTlYRVgxdUowbmxwV2dNZ0ktbW5lUV9NVWlaYnpXalpzX0JTR01IREV5alVucUU4Q0NObzVMeHFyZnhUdVdFVzYwZmVIektuUG8wTEhwN3k3RFFWenFyaU5PTmRUREhfQktVWUlFN2NEa2lCclE3UTBUcl9ndXNNcWlSWUJOLUJOQm9zVklqcndJZkRkMVBENm1N?oc=5"
+        },
+        {
+          "title": "Libye : deux navires, dont un russe, attaqués près de Benghazi, l'ONU demande une enquête",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFlzMmlnckxJRi1MVGZWemZJeXBiaWM5S3ByU3hhNl84S0JyY0RNZ053R1ZwR1NRRVM3U29Kb196YUVseVZhaXgtTnNwSVpOS3VSdHoxRDNsSTBLVTdDY2c5Zl9QSUUwdVgzcGt4Um9oaEpYRE9QNERtYl84YXVyM2V3ay03cXJXMHlKRWtYdzVyZ3BTcFpwMVpxMmdTelBhbWdoRGdQaWFXUERxZU4zN2RaLUV5R2JLQWlBbzF6a1poOFFXdGRVNEZqMWw?oc=5"
+        },
+        {
+          "title": "Cargo russe frappé par Kiev samedi en mer Baltique: le Kremlin met en garde contre une escalade",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTWkzSTVCblllYnlmYzlMcHlTM1c2MVpJSFpVdDVxR3VGMm1qWmFtYU4xLVlWOElUTUNsbk41UEZqVmtNQWNOUlFZRnY2NmhYTmpaMmFrQTRKQVptaW05WmRiOGxwaXRvYTVLN1llVUM3eXhTcWtGaV8tb21kZjF2cnhqWjNnblJNZFFzaWFjZ25ta3JIMXNHZ1lBSVZJRW50cUVwYS1kZ1ZZSzh2MTVvdGlWVXFJTkliRDBxbllUR3hyTkd3cnVMaEhiamhrYVVyWlNybDNIVGxGTklWdWw0NUx5TQ?oc=5"
+        },
+        {
+          "title": "Mer Baltique : le cargo russe en feu après une attaque de drone remorqué vers la Russie",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzdhUV9WRzZTUkJ2QVk3OC0zcDJNYXZEUTJLZ3dxejFBRmt3ZGpLMURaNnYzX1BVcVo2eW5wdE1mU1g5dHpYNVpOUFRiSG9CYmd6bWRNSmxaZkN5a3hNeXBfUW54ZzRYZGhWQWlWRVVyODlDMGpHWG8xc0RYMUticzB5SV9HSGxMMmUzMl85c2VILUd2Z2JiMzM0UElQYmgtNnpVaVFNOUxSdnJ3QzdXTzhSbXNQN25HTFVVVTU1clNMZm5BMWJxS1pIeE5iVEJPODBGb2w3bw?oc=5"
+        },
+        {
+          "title": "Libye: les services secrets ukrainiens derrière l'explosion du navire militaire russe à Benghazi?",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaG1EdWk4M3N2OW1uZFdLcjhIQm52aTgzQ2pMX2V5N2ltbUF6NVRjM0RTX3A4aTVpQk1ZSkFKX2hDRHJRSExNeXctZHUyT2lReThBaS1fd3VGMU93YW1yMUI2RGlFelhBWENpeFEwMVJNTEljdmNiY09iTkRlYXhTY3lla2JBbWpob0xtMjREc04zcng0aGU2SlNfdktBYTZ6d29FX2oxT2xBYW9CdTdKN0lfNVU1YXpPV01vRVMzaThTRW53Q0VzUjNjbGhia0hUSEluYlpXZzg?oc=5"
+        },
+        {
+          "title": "Les objets volants tombés en Pologne étaient des missiles de croisière fabriqués en Russie",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb3J4OFc5S0c0c2NRTFM5TmdKWVNNTEt4c0o1ZExjSGxQU2lOeDNHMGlWVUFDZ0NFdjNHc1VVVW5Wck5YczVsSnpJbU9mclBPOVVwMVdBMldzSFhzMVdzZ1JoREpIeGxaSV93X2t6SVIzcVhTWkxyN29oc1lKQnFYMUYwV3k2NXJoM1JrQjFtdnVya19TSGZDeW5DUHpVOVlYODR3M05kbFJVa2k0Q3hsUFBiZV9PMTl4cVp2ZF9vSDQwNVpxT1UyZ1dZUzVOd21HNXJuNi1JeTZ2dllHUEE?oc=5"
+        },
+        {
+          "title": "Ukraine : au moins 10 morts lors de frappes russes dans la région de Kiev",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWVoRi12TExHU0R1ejhpLWN6TkVrb2xOVDhTZ1A4QXBWOHBIeEFrRXE4U0FyLTZxYWtOUlF6Qm03cHQ0SklQdDBSRUlndWRfaEFEdWJxZ0FtUGpwZUI4TktlXzNqbVdkOTZVa25lSVdOX3FYT3N6NWlXNm1zS1RxNEJSbFJYdm8xZko0NVZuWmFiM2xKZ3BPRnIxQmJ4cWV4ekdZVEIyRmMyeElKNmFJajJ1WFFyZVcyOHFFODNPOVhiVlk5?oc=5"
+        },
+        {
+          "title": "VIDÉO. Finlande : un cargo russe ciblé par des drones ukrainiens en mer Baltique",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3BRU25mNlc3aEZVOUVBSXpWNWZsNU0waFJUYXBEYXdHV0YyVzQ0TkhNVnNmY01oYjBnVHZkdkE5S3J6UjcwYmR3UWdlMEI4eWViNEVtRHcxRlNkWnA4NWFlbXRBWU9sOFpWeHJpTHB6TjhkZXpDQXF2UVVzMmVWNWFzNHpSbUhJR0ZaM1VxMERNM3RCUjlaY2tzdG9iV3hHaUNXR3c0TC1UWWpTWGJsd1QxMTZtd2U5N3JxV0dLV241Z3pBakhCbDdaUWY?oc=5"
+        },
+        {
+          "title": "'La guerre en Ukraine s'étend': Kiev derrière l'attaque d'un cargo russe dans le golfe de Finlande?",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZUZmZkJSTDZxV0cxUnlGRW91V3NKZFNIWmFTVDJSdlVwVTUyRGJwSVFVS0J4NjFORjVObEdWZU5pNy0yekxZRGlfcDdKT05Ib1JJYmVtcWpiTzg5M0JFU2F0ZXdFMGQ3YlJ6MndxQ28xMjZXazhEbkZqalpjXzEwdmFwTHRyS05mVDV2SmlROTFicG1CeHBTN19WTVBDWWpqV0NlaGY4ZzNBUi01NUNnSGdzTmRTQU03STFUOGh2d290cjY1NnRCVU94QUllRE9oN253c0hwSkNlT1BvMjk1YQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "count": 27,
+      "relevant_before_cap": 27,
+      "filtered_out": 73,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFZxMnZWeFIyaGVwUzdHUlB5RHRULWhIMVNOOVM3aUlyQ1hKZUpRd3lWekVNY280VGk5bHJIOWpKaWl5Skx1aDJCd2dJbEJQeFhMZWVaTFZxa2hwUG45TFZlQkJ2RmJuWDBWNTVWOTRCaW5MWUxSd0RmTTA0bkJ2emNBLU9TY3d3Nm9MVFdVdW05Q2xHODMwZmJIWWhXclExb21jNFg5V0lGM3FsNEhQTHZXWQ?oc=5"
+        },
+        {
+          "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzgwS1hPVnp1UmV5ak9nWE1KdlRYdjdPZDhTaFBvVHBjSEFScXNwVG9BaEpXb1RoR3FnYUNremRRSG1ncUxCXzBmMXJtZnFXanhfdXN1Y3RQSkpzRVp1eDR6ZmJabHBQLVVZNlFaYXFHLVlFbE1LUHlnOEtXbDB2LU5VaDRiZEJ5TWlrY3BDR2RvUmtGSTdTWWJsVF9TaVl2NFkwNkdPMDlMaGlER1d4Nm0xd2RkZw?oc=5"
+        },
+        {
+          "title": "Russia to Ban Exports of Key Staple Buckwheat to Protect Supply",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT202aVEtdnVQMmNVM3J1bEY4QzhnTWJoMHNMRTBoTEpnbzFQa19memFCQk9Pc1hadUxRMFNtNFhWbEFlbVUxRXBGTmU2S204aW5JdU5SMFB1X0lMVnpwSnRwUnVHWTlZNDd3cTFXQVN5R0hDTTZGNVFQdW9tYTk3NmlFSkFNbnVlUXdacmp6Yk9tYXRWZDBpR19QalFsbnVuYmkyY3Fneko1dDZaOTBycjlXTDk?oc=5"
+        },
+        {
+          "title": "Russia Extends Jet Fuel Export Ban to March on Refinery Attacks",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNVBzYjdYTkZXcENkX2ViMm5DRXNoQnExQlZRNzdRNjhjbzRrZmk2Y1FBMG9iU0VpbjdQUzQ1U0RvOWFWOG83V05QbXg5SlRxOWN2bWlIS0FfLUhrUFhhcVg0LU12aVc1UXV2amVFbmdFQ1J2bFNaWjZ2QmRqLUZfdDV3U2N4V2trY0dfcFpubW1PSlZ3RHhlU1QzOFZmSEUyRU5RclFlSTNial92dWszZUk5eHU?oc=5"
+        },
+        {
+          "title": "Alexander Litvinenko’s Widow on Putin and Her Fight for Justice",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEpGTndxNnZhYTAwanFhOGJiUHZxd0RTck9qY19ic3g3QTY2TnRGQzlOU2tleWVWSXhNc0tfTlUyZG5CMkVOTjlqYmk4MlNQUmNwQzdta0RtRktwWEtPbTViQ19uT09obExRdUlDQlZaMHQwUVAxSVVUaHNsdmpmRE5R?oc=5"
+        },
+        {
+          "title": "Turkey’s Defense Chief to Meet Hegseth to Discuss Russian S-400s",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUtKYVoxdmhvMFRJTDhxakNVUGV0aGxzMkNiZHJfUXlCMFpxUlRpZjhUTUpJaThFazE1NHB0UzY5aXFWckg5SkVCMk5nVUwxNGFMd3dtTjl4N1dPWHhyOHh0alhiQ0UwWWQ2ZXkwY2o5Qm1iNHNsMm52bGliai1VbzBpOGd3Q1dkajdDbzBvc2dDODg2ZVBtZV9VblZwVk5LVVBLY3FnRW5pTVA2QklQejMzM0VHQQ?oc=5"
+        },
+        {
+          "title": "Poland Asks NATO to Shoot Down Russian Missiles Over Ukraine",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHAyQjdxSFM5NzJ2MjljeVFRZlZMZUdFNVR0Sy0taTE5N0V2aXJ2ODRuckdvSENDeVN0ZWRhX3FMMTd4Sm82ZDRCelhQMWl2dU9ZS0FSUXJraWpKbUJ5bXRzUl8xdWlNRmtGYzA4eHVUM3VRUnd4aTNmeUNJTU83Q2laYzlEdEJFcXMtVkc4OWg3b1F3MWZ4V0tZMy1zcjhyeXFnQnpnZlh1N0dCUy16eg?oc=5"
+        },
+        {
+          "title": "Russian Refinery Runs Drop to Lowest in Decades, Rystad Says",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHlTWU0xS3RPTHRPbkZGNk1raWw4UDF0Und2RmdzWVY1VXBCdEVQMzJ5eEVaUkRHWmM0R19rOWVVRzVoTEhLejZlSTlwbnpBbGpqd1hFNUl1TlZHMktqUWFuNkxZbmM5Qm12TGxGSGdIUHpjV2k3VndhUlNidWdiQ0pUbS1VOVRwdmdtT2p5MFZwZVNLWTRMNVlzSUpuejd6Q0FTcy04V2g1Yi1Objd2ZVVR?oc=5"
+        },
+        {
+          "title": "Russia’s Elevated Crude Shipments Stoke Global Supply Surplus",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2hkdGdsRUNWb2xfbVZDMGx4QkZoMl9QeVdJdUNja1NGYV9uY2VVTjhNYURpMkRrOG5iRGtvaG9WTGJuRmhTWnVaSmYtQ1JodzNOSnBRTTFQenl1dE9la0pkdlZTdXM4YjVjTk9ma1RsUm5YQ2VsaEFJWWRmV3BSQ2N6Q2RDQUNmMklfMkJ6bDdxZ2wtazRxcFlaRU85aEpZb0dMckV0NnlDVTUwcVE?oc=5"
+        },
+        {
+          "title": "Russia October Inflation Hits One-Year High as War Escalates",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWE5ybkJCY2o1YlBIUGNDS1BGaG52ajNQWXA0UGNfSUpaWDhhc0VQWEFVTEpPVTJ0TlVrN0JKVS1YeHlmWk03VUYyMy1sTUpzOFRfMTJjSXZudnZVWm5DWjh1NFc4MkZWMlZjUHg0dmRrX1dGTlNQTVJrZGR3QWtQbWpiZ3RkR3o1UWxIbjlDZk1NczBtZTJWTW5EXzR5OUZPcFpCRkhZQkpZY3N1aDBmSlh4bGVmUQ?oc=5"
+        },
+        {
+          "title": "Merz Warns Russia’s War Aims Go Far Beyond Ukraine, Vows Aid",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQelQ1NndRT1FhVmRZTzBKOGJRUDc5X2pCcXBGOFdpSnJGTFVGc2hFSGNhY19MOFgza21Hd25GMHNqeDZfN3dIMENFbVRxWEJiOGhNbW00WUxKZFVpc2h2bmxZc2lSQndYMFN1TGprUldpLW0xUzVCbU0xczh4U1FKTC1TUFVNdTJUaWtfbmhGdEJmREtrZ0xZYWQ3LUxBTXM0YUItNGRSWGFaakNxR2tF?oc=5"
+        },
+        {
+          "title": "Russia Oil Loses Price Edge in India as Middle East Exports Rise",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzdXYmE0NGZzd09KVzNZUF80ejhQSDFrMEcxSENUVzZNdG1HUU8wdXZUVGowVkhhZEJuZHJGb1p3UDliNnBYdmFnWDNBbFFDbnMwWllRa0lMc1Z4clctTVFJazg1Y0lWOERlRmo4SGEtSkw0andCbVlUUmVhdzZ2VGNkQUg4YXFsRVRrRzV4eW5XUzhGWkRXd09Ua01MczlDRFo0c1VDYTlBNmJFWnl1OUY3X3JBUQ?oc=5"
+        },
+        {
+          "title": "South Africa Sentences Russia Army Recruit as Ukraine Urges Action",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalM5NXZTUHplVHZuc0dFaXpyZ0FrZ1hrTjhqUTN5SDNRcEhmLUw0UlVGSVpnWVZvSmtMT2ZDMl9yck5Ya0VPOC1falNxOFc3dWdjM3I0Tzd0U1dnR3ZvTk9hYV93Vk1rQUp1NkMxQmU0REZQUFN2UWZ2aFc4SEVGQjMxME9zM3lpWGtqUFAtd3NjdnkxaUlveTZLRXJrbjVycHMwZF9UdmNSMnZ5YUs2Y3l6cUdyTVVM?oc=5"
+        },
+        {
+          "title": "Zelenskyy Wants Congress to Pressure Putin If Trump Can’t Win Deal",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEpfay12bWNiOWZSZGg5US13dnFDUmZESndKdkwwUktLdG1VQzhfZVRXaVZxMk5BZmRGSUFrTGI1NU10SGVDNTNnNmxILW5PZWM5ejhNSml6RHptUWhKNXNjYnFVMWw2cVVoTWVMN0tXMHlhbGU1NzZrWThBX0RmQXljdHl1ajRHdUFuYVVYSFVTY2JlNkF5RV9OSHNVclJ1XzF5UmcwN0xCbkNVUDg5R3pYRWx2VjFBODJuNw?oc=5"
+        },
+        {
+          "title": "How Russia’s War Machine Traps Asian Workers",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUtkd04zT3l4cUduaXVNVGN4dE5pNmVhVkVMdjBwR1dTWXdYdVVMX3pKbmRHNnBOMUxlMXVFWk1FWXktZ3NOUVgycTZ6MTNtMWczcEs3UUtVZ2o4bGp3cEEwd3V2Tk9MYVdZd2x3ODRxNHJuUi1GbEZFUmpiVWFpU2VPaW1Ib2hwbklnbHQtNkFXMVhucDhqX0Y2ZmpxeWc?oc=5"
+        },
+        {
+          "title": "Russia to Respond to Ukraine’s Attacks on Refineries, Putin Says",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWkwcTJHZWRaQjBXTk82Q01HUE84SGt3TVlJYThXcnBXNDhkRTNzZERNSzFOZE1OODAtd1RWU3BWdENLXzdXdTZiMHdFbUV2RXJDOWNtdEhONGdXVWoxeVdYRHJrWTIyelZqTG1nX0VGS20wTFc0NV9BNDVfMTc2cmZob1g1SktVa18tYWw2XzRLNld6UjQ3b2M2R1IydThmd2FBUmlyX1lEbFl4eklySGNUZks?oc=5"
+        },
+        {
+          "title": "Zelenskyy Confirms Ukraine Hit Russian Ship in Gulf of Finland",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejdOSlVNdXd6R1NicW56RzRlVXplTGlPTkpBUms2V0J5OHY0RWxiMkhVN2FSdUU2cW43Q1VWWlRscU9NUGM3OE1iZ3N4YlpmY3JWMXFDZ2ppeFlZRDVVWHp5djRid0RHaVFLbmZjRGZXci13YVhjamZub1o1VHZ5aEdKd0M0NmZ1QjZPX3dDVzI0MVB4SWlSdWNucDJJUHFkcDEyUWtQVW9zSk14NmVNNlk1NA?oc=5"
+        },
+        {
+          "title": "South Korea Scrambles Jets as Russian Warplanes Near Airspace",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPenFyUGVQejJJUkVBTGFNcjJTZ0Qtb2JGbGpDemhMMXZ2dVk2N0NCWGNaRDRoVHBxSkRRSm5lbFdSbWloMU8xQmdrajE2UU5VRGlnU2tyRVRDS1BBM0EzOXRnOVRPbV84SWNlZGlHbmhmcDlPb1k2UlJGWkdUcUN4TjU3QVZYRi0yVHI1SDE4cVZwcU5pMzVBNHlNMmtOU0tNT1ZNNXRCSVlTWE5PS1R0b2REdw?oc=5"
+        },
+        {
+          "title": "The Pentagon’s ‘NATO 3.0’ Makes Only Russia Happy",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR0FGQy02YkhJd2Y4X1VwT0dNck1lRE5ldi03a2ZLZlMyX2cyaXQ5cG1rY2p6dGdBTTVkMGtZcUtsMmFGOVRXalppYUpGOG82eDlVZ3BIUzNaSVNZZVBqLWR0TlVGdkNVWnpQZFNDUEt6RnhFNmIwSzM1dEVjcWNfakRkaTRRWlpidFB0YmhQdXJDcDJHRk9NY0g4VnN1amJrYi13R2tDWVJfdzFnWlM3NXd3?oc=5"
+        },
+        {
+          "title": "Poland Says Russian Drone Briefly Entered Its Airspace",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNajhlU1FsSGJvQVRRUXhZdjVPSVNSSHA0a0NNS2xUdDR4S0R3ZDJaVUowM3V5LWMxVmcxSmxTN0xIZG5HRmpkcFg4LWFRdDVvUXpPLVhqaXBlM3Y1cktRb3dDWGFfbHhDMzJmY2l0bjBORlZPc0drT3ZES3pIa3RIV201ZEhGWndGc2ZRcE9oaEx6bERvX05HLU9lczY4c2dpZDVDMVRZZXM?oc=5"
+        },
+        {
+          "title": "Ukraine Sinks Russian Warship off Libyan Coast as War Widens",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWTNScnRLbTBmUFlSREM2eE9QZFJnNVVzWDZKTVE2OTNMaHd1VnRqN3pWZnM3bC0zZlMyS3NwLVdqWGwxc3FBXzM4V2hVRWNQNkxnVlZxaXdSVElrRGo1ZjhmdG5aM3I0NlZEc2dUU3NSTkpRcFhrMzhVeEJVWFd0eHl0RTNySGRlWjRtNzVjS25RY0o3aDhsY0pCZl9SUmRIT3NNNi1qel9hX1F1bnBwYUNn?oc=5"
+        },
+        {
+          "title": "Finnish Lawmakers Back Idea of Tank Traps Along Russian Border",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOF9DM0F5ZFBJRUttdnNVN0dVbXFFb1JSMVgyZW5jX2V4SFQ1NEpHRlJVQldSOXlPdEVCZXpaLUlvQmp0WUxFNWxHc0NHOS1PaS1SNXVkcTB1NGs3QlNGMk9nRnV1TGxFa052clFpcUNKem9EREVnUXlmM29ycExrT0VZUzR5SHEtZHNIVzVJYTJuSlYyWWxXREYzSldoS3I4N2JzS2pLWEdyQTNZVExpQV91OXF0Tk1EMUl1RnNsWldfeFNTNEF1WjQxUG9hN05LbFpaanFR?oc=5"
+        },
+        {
+          "title": "Allies Warn Russia May Launch Nuclear Space Weapon Next Month",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU3hKT3NEemc2b21YNWNkY0R1QTlaYmdRUzIwdG5pMS1GNTdNU1VkWHB3bnh0UmRtb0FUY2RNbDVPRVZxRVlLc1NnNEI4Wjl6b3Y3eHhld3pqUEVNVjZRaV92Q1VaMFN3RDBXb0pYNzRQc0FvUnFsaVFYbWxTTE41VGV6REtUWDQ4Uk54a0E4Mm5hY0p6czh5QXQ0MHZCTV9pUnNTYWc4SzJPMWRwR2NtLTRB?oc=5"
+        },
+        {
+          "title": "Small Refinery in Southern Russia Halts Operations After Attack",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejNaeUpJN19YQUZRaWFyQWd1cVdYVGl3TmVpbjg4czdfV09wNjFFR3N4U3VjVmpNOFItZHZ6NDZHOXlMWlM4bV96VHFOeThrN3FmVlhxVzVmR3VCZnZteHBxZk52UmJWS3ZLQmhIUFhVaHBIT0xYaEJYZ0Y4Q2RBUUFnZFNFRHNBRlVfSW5WX3BJZmpFQ1k0WTB1VU1HN1FsYVRlUnpoYk1aSm5NcEg1ZldsNE0?oc=5"
+        },
+        {
+          "title": "New Hacked Data Puts Russian Death Toll in Ukraine Near 500,000",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWx0bk5NQ3d1RUNWU1RGUHdkQzVzRmFfbkx0MXA3ai02SjlWQnFpRzdOV3F4NS1vM3lnVGFRTXhLS0FDTXpndjlUZmMzdUxlTmplY3BqNHV1SURsS051ZFRSZjVreVJMTEZWYUs5UV9yT3VKVWhBZUlfNkxDcFhNLUhlVFVrOFQxY01Sa2IyUHJna1BuazZWbC1PcnR2V2xBYnBuSTd5bUc4WHViQVFySWtiS3k?oc=5"
+        },
+        {
+          "title": "EU Targets Ex-Russian Fighters in New Sanctions Package",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3BOOW80OGE5cU5jdk93ZkdEV1J0eVR5ZXVzRElKUGhjQzl3RGhOcXNfbllSS01raEhQc2FWM3ZFUUNLekFNQk41VkpDaW1LcUZ4dHJrQ3psaHpmUjlZSW55cVJsbUJWT09xcXY4MnR1NzljQU9MLUZ6LWZ5d29sZ2hfTUEwbHB5VHU4MlhPbFlzZkgybjhVcE8tandVLUoyNkZ1R0tlVmxDQQ?oc=5"
+        },
+        {
+          "title": "Russia Says Cargo Ship Attacked By Drones in Gulf of Finland",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnlCOGxaOTZVblY3RTRxSV9Hd1pESWxqZ2hGaC1wdjZLMDhGN001S3pJQ3lpLVZSVTVtRk0tU1pnM3UtMEVZZWZIWFVKekV6T2EzTEpOM2RiMGR3MmVxUk90ZmtBMk5qalNvUjhqMXZOck9SN2tNbFpNREYwNGlWcTAzN28tVkE5OEFsaTU1MmdoSmRCOHNHY1h3NG95R2F4N0RvS2RIYm5xM1J1TjFqXw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "wsj",
+      "name": "Wall Street Journal",
+      "count": 12,
+      "relevant_before_cap": 12,
+      "filtered_out": 88,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Opinion | Russia Escalates Attacks on Europe",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVFKX0NILWxjZ0c5clp1WXE5UW44clpRVzc3MVBlS3dPRTVLMDRNeXc2bS12VVE2WFhyazd0TXI2aXNkanFkbHNtckxYeGtETzI2YVd3NWxwajFJZGpBb3RCWDdiMDl5NEJQdTQwd0tieHdrWUZSdmlKY2dCZjJueW5vMjdSR2Y1?oc=5"
+        },
+        {
+          "title": "Wife of Japanese Reporter Held in Russia Appeals for His Release",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVZMZ2xKdFBCQndaRGlSbTJUWGxCak9nVVBDRUlNckpPOVlBemlYalJ3NWI3UmY2MHZlUGc3QkhxRk1zNXp5QnVJQzA1U0pkWnV5NnN4dE0tQTRDVTd5V0hKbnJnVEZ3UWZ1Yi1KdkJFOEFuWV9LeHpKVlJpbFJNNF9JLWJjaEJ5U0RQNnFrWlNLY20xTzVXYm1INTFscjZJ?oc=5"
+        },
+        {
+          "title": "Opinion | Putin Extends His War to Europe—He’s Not Our ‘Friend’",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVk3dUlhb0l2LWxnMS1KT2lkTzN2Y3VoOEt6c2sxR2J4TlhacWlPeW03OXdsSzUwVlZLR25BSlNSM2U3VjV3d19SeTlobDdQSTVibWRtS2JyQ3kyTEp4ejc2SDV2NXYwOXB5b0FLbnRJYkN3XzZqRmV1dEtkamYyWGdWOXFmVnB1dzZ1bHpYbw?oc=5"
+        },
+        {
+          "title": "Dodgers Owner Todd Boehly Clinches Deal for Overseas Assets of Russia’s Lukoil",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGh0OFRqZkhfUm9zcTV1NkxZdW0zc2hWVENhRC16TF9XdUdlQlROUVpBZXdDeDhFYjRrVlJtcTlVcXRVeFVUMEZDUXVuOTFWLVpBVDliSVZmTlFSWDc3VjNlc19FUW1LX283Y1BWdnVoNjVzSUEwbGtmWnE4TVhCbjZUZ09tSDBEVk80M0hrTFJuTk13WklUQTBKQlNKajVlUEtTNkV6QkhOTEU2dmJGMHRBTTFNbUx3SlREaXZB?oc=5"
+        },
+        {
+          "title": "Exclusive | Inside the Scramble to Avert Conflict With Russia in the Baltic",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXU1WDdhS2huZHA0c0owNzRTTVpyZklia2VLbWNUMk1nWk52TFlieHdwZ2dNSEZ5LUdKTl83WU9iWkhwTHFWVHg4RkpudTM3WjlFa1lzbnY5YThqOTVyNU11cThCWWp0aTJGeU1wTVM5akVzeWRuQzMyaTROaDVXREdTOHRsQ0luM3VKME9DODhRZFVJLWxZSmEyU1VlbWlmME9YbEVBbGY?oc=5"
+        },
+        {
+          "title": "Russian Warplanes Trigger Alarm Among U.S. Partners in Asia",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOThCM0hld0RLVUt5VXhQNmFGeUJfR0NsQVlSdVlFQXFWSzlDYk5YUUZuSDNyYzlyaHN0Yk0wQXJEYTkxaHcxNV9OQXBncDdrbHE3eWhQMk9YSlM2cXpUWGJhaXEzdGxQb3R0amJvalgwY25nT0VqYVBGQXFxNzZFUmEzSVMweXRmczN0bmN4b0lxY0x2b2g1Ug?oc=5"
+        },
+        {
+          "title": "Inside the Ukrainian Attack That Sank Russian Warship Docked in Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2ZRZ0J1X2hWMzkyNUpLWHE2WUFZY01aMGJDdlVFSEN6ZnYtWFRVV09ISE9CT1JoaHowWF9Bc3BUT0tsVzgzaW1mSXhoMXhNTmJVVU5KWUtJTHg3MWlnbWhmWG02ekFKcThKTzZMaG1mYU9PRzJQOWlkdk1GUWlHc0RtcDJ0ektBTjZGWDhibWxycE9nUThiQkFhOWNoRzNsc1hWYjVkdw?oc=5"
+        },
+        {
+          "title": "The Russian Exile Behind the Missiles That Helped Destroy the Crimea Bridge",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2x2YmcxbUxhczFBaXBfV0FObk9oYkJRREJSa0Y2OU5rVF9ES2FlUGVTZzZsd2JwSTBSU3RFLXg2VlRGVDNjRVczcEo1eDdSTGU4XzVPYmFfR1BSejJLS180Rm1CMXRFMjZreU5HUjhlcmxzLU1ocWhSVEtXNFRhN1ZBakg0cHVIdG9oMTctWi1IVk8zRWZBbERCdUZKb21IeVhBNFRXaWVNQmdRQ0U4?oc=5"
+        },
+        {
+          "title": "Ukraine Sinks Russian Warship, Hits Cargo Vessels Far From Warzone",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUVkazV3eVU0VlliLUJtY3hUY3J0djVGelpZTGY4R3dqZ2U5dTB1SXo4Y3JoSEFvRjF3Y2ZwVVZ0elJRTkI5WElHcHlZVFFaSTBzaWEwN1BINjBJQlJSaGpyYnRubkJ3VkVGNF9ZVS1LX2xCczdFZ1BaQ2QwWTBXOURrc1NUOHdvWm9TQ3NlWTRRTUNrLWRGY1BxNXNERjBya3pKUFR0d2xKY1lqNENEQXlGVGE?oc=5"
+        },
+        {
+          "title": "Opinion | The Guatemalan Lawyer Who Beat Putin",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05ZXM3OFdVMUJTMnRkdkNLN2tSNGQ5OW5WVzJBZjM4R25tbllkQTd3b0xlYzJjQVRoSzAyWTJLWnp5YzRwZVdqRjRFbFdYcEhTQU5ETzg3NnRVcm1BWU1hbmNvR0c0N0h0YUNUaERFLWUyeEJWZHpsMVJaMlpBdw?oc=5"
+        },
+        {
+          "title": "Opinion | Vladimir Putin’s Existential Fight for Ukraine",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbi1xRGd2SU5aazJlcnRmcU1NblJ1cU9kdzFPaFVWMG9wZ1R1V3l0QWIwNFJPSEJOSDlWYm1ZeDNvbHVHTDJVRVltN3FIQktfblR4bmJLNUhScVF1R3JwV2lpMzQyQVVxTTZLQjdKN2pRcUMtaXl5RE5hblJmNGtSNU9zM0NaTFc0ZEE?oc=5"
+        },
+        {
+          "title": "The Russian POW Camp Where Sex Abuse Became Part of the System",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUFIWDN5aGMwZVlveC05RHRTc2ZkTExGTHZ6eXpGVWJDeGJXUmR5VlV6d1l4MzE5VGdrVERWUmZzVUU1dWRqaklFRUxvd2xOSHY4SVJydGtsbzJVbVdWNm52d3kzcmMwQ1p0UTNrYnhXSi1uREtNeEZoSndwZWNHUHdGMVdIMmVKaUVxbVliRGNDTl8wT2Z0OGVnR0RlQ29BVGJCVVduQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "count": 17,
+      "relevant_before_cap": 17,
+      "filtered_out": 82,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Russia set to criminalise sharing information about Ukrainian strikes",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmxpeWpWRnlFOE5Bc2RKdTlsNkpPY1daeUViRU9WTjVWM1FueFV3SFdtRjh6SHYyRTlsWG9teTZjOE80UUdubE5PTm1OY1dUdTk3Q0I0dWFwTDY4UzNuZjdFQmdadWVfWVdkLVBuYlZqeWJUbFRfaEpYaFhhYXlzMmhlVzg?oc=5"
+        },
+        {
+          "title": "Letter: Talking to Moscow",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSDdKRjdUR0ctT2VjdVQtdTYtcjJzYkgwYVRWZUpKX0tsYjZmY0k2d0RjbUhWdG1mdGZoRlFqM0ZsQU9XQ0ZzbHB0ekFWQzF0bWtUdGRDTW9YQm9YYXdXUEkyQ01wWnVMUUI2eTlCdGs?oc=5"
+        },
+        {
+          "title": "Italy’s PM rebukes Ukraine for attacks on Russian ships in Mediterranean",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFh0VFRPVEdvSXRZei1ZeFpleEMzUkV4MW1SVlg1OTQwM1AzeElUNVhQM2pqc0s4RWpqbzdaR2lveENCQktTSF9ESUh2UTZQV3dqTkZOeWJKVVRIdjhfM0FXTVdTSnc4b2d3MzVDekUwYUR4VVVyUjdoV3JOOGdkTzVyakQ?oc=5"
+        },
+        {
+          "title": "Minotaur film review — breathtaking portrait of wealthy Russians turning a blind eye to war",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlNVb19GUTRBM1RTeW1IRzJSb2NZRzBkeGFtLVhFS0ROTTRoNW4waEIzakpXa2ZBdWhpc0hvLTlCdDlmRXZPMXJ6N21KOGxVNnA3am9VcjZKcFZ3eUJvNGc3TnU3Z0Q1TVhDc3l4dlcyNmZUcDZxNFlxQnhRVENWSjAwMG8?oc=5"
+        },
+        {
+          "title": "Russia is escalating conflict in Europe and in space, warns Friedrich Merz",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODF6VXp0UThYNDhTT2xTd01qTnY0WVY4MUF3TkVfVVNUMm9BSE12QjFidXpQWmd5MlVhbXRTaDREdi1IR3o1TzVWUU1xZTVFXzRFN0w4ZE9qQUhmekFUVUhoNWdHTHYwWnBqNFFYZHdveGpGLUFaaE9GaEExa3hmMzBpNjM?oc=5"
+        },
+        {
+          "title": "Donald Trump shelves plans for business deals with Russia",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGhVcjBhYW5oQjZTTU56WmMtUHhENS0takVtTmpWMTNvUjNfQkNkSHpBN0FEUGg1U1BqWGROOHVMVWlwZEJ5VGFGSE5zX2dwZ191aUl1STI5T3ktTXp4RW4wbGxJX29TUFRuTmxPMUxrQVNlU1hmWG5IVC1aYUlvR3A4X2g?oc=5"
+        },
+        {
+          "title": "FirstFT: Trump shelves plans for deals with Russia",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSjlKcWg3OEFxRVpGalRCTWhSQUlHYnFOYVRtQy01V2hJeFVBUmtNSmcwQnMwN0dDdHhWck1aU1ROT2o5RU9MdkFWNjFpRDNWR0lONWpIWkp3dHRLNEM5TXFCemN3bC15S0dPUnpxejJERXh0ZlVCb2t3ekFjczVpZWFXLTU?oc=5"
+        },
+        {
+          "title": "Letter: Putin will be incentivised to end his war if Kyiv is fully funded",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40UGc4VnpDMms5MjltM25JVDZlaG0tZFF0TGx1cDJjdFJodTdPXzJjWUNRRlBUNzZtMXNPcEVjaVVsWE5ERFZsNU5TckwzOFpKaXV1SlZJZmhrU1lqSWdIeV9XLV9vWmN3UUF3cVM3WHY?oc=5"
+        },
+        {
+          "title": "China issues list of demands to Brussels over EU trade talks",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmc5T051a1RjaVVFXzVfLXoyWEVleUlvdjlvbVZBdF9BSExmYy1kRUZFUWc2VWdZYVpFY1FFWnpPX1RiNWprMzl0NU9fcU1aRFBtcUItXzVZM1czR0pmTTdwX2VnaHlWNGNCU0RZY3dwalQ1Q3VqSExac21xa3J4T0FSYlo?oc=5"
+        },
+        {
+          "title": "Russia is escalating conflict in Europe and space, warns Friedrich Merz",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMlNEbFZRZWhTQmd4YUtpU2VBa2xLS1FXbzdQVWIxM0hQSDFnQ3d3SUhxNWVBM2tndHBGSld0NjQ5TjBnenNabjlPc01pbHhoYXJXSEc3U0tocEU2NWdvMnR4VGhaNUxzWmVZbGVENTY?oc=5"
+        },
+        {
+          "title": "Inside A7 — the Kremlin’s money laundering empire",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYlB1QUdJZDdJcEZyMURSZjQ1cy1DeVVrVS1PRUhpUWdBcFN5OFhXelI3RHhOeG1WYWNNZ2t5TllkV1ExRC12NFdzVG93aVFUN3dxWXBMdjk1dEZEYVNqN1lFSHVKLThjNkVaRlhJNWVQSm9vcFZhc3VmN1UyZF9MY2JFaGI?oc=5"
+        },
+        {
+          "title": "Russian navy licks its wounds as another warship is sunk",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMVZBeVVQUkZfaHk1TlpBbmZrenNvM2twSE9wcG9IZ3ZOYzZBMU8zY2RyTDZvMHZQUGRkUkhaTTEtaWlLUE85ek41M2RxQ19mc0JOdVNhdlhaZnpoNzZOMU9mOHk0aXBtbWFpSTdWVERHU0dTajhkVTRuTFNFb3RxVkduY3k?oc=5"
+        },
+        {
+          "title": "Russia poised to put nuclear weapon in space within 60 days, Germany warns",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa0gyOWNwT3BmU3hyZURMTHdvUHloTjdnOXhXQ1RLVFdRd3JkWjYzd0JOcEtnYU9XMmZMckFqbl9FYk9tb2ZPdGd1SEtoVVJ1Z2w4VjkzRjR2LXZvZDVMai1vOUNYeFdQcXlOaTFIWk9zblhQQWQxN3V5c3JvRkZyMjl3SGQ?oc=5"
+        },
+        {
+          "title": "Russian soldiers twice as likely to die by suicide as civilians",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVZmbDFiR29kd0kxa3lBenZ6TUpDRjJBaDQ2TEYxNXlYVU9RaG5yMHlRdnMwcGU4VG1lcFBQT2RzRGJmUWxlSWt4UjYxdG4tWmZzcGRTSUZ4VmJCS1RzdktQWXJ3aWVWNFlDYzBZeE9xOFAxVTN5UFRfMW55QWVrUENpOTY?oc=5"
+        },
+        {
+          "title": "Ukraine blows up Russian warship in Libya’s Benghazi naval base",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHJicXdLY1Nhd3J3ZURuYkhJRGdwWjdJMkxwZTAtazd3aHZ0WU1wVkVVZzN1Yl9SRlVqTURrUC1EUk1HSDMyWDhlRTc3cVEtSV9RdkVzV3o5OGFnOFV2QXZ5b0RhZC00R0poZFhGdmhpYUhXSFdna1A4UXUzWEFQMWF4NTY?oc=5"
+        },
+        {
+          "title": "Russian oligarch says ex-wife’s divorce claim far exceeds her lifestyle during marriage",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWkxOHk0TVc1eC05THJuZ2pYTWt0NDRPQlk4TVdfTVZNWW5CUkNiV3hLWlg0dklwM1dmc0dQem9TZG1VY01mRWRrN1czRDlvUnBtYUJJUmlNN0JzeGlZUm5qRHpXbzBvbEtqeUxVdmpzUUxPc2ZhYU9MeGtmNUFqcWJJSU8?oc=5"
+        },
+        {
+          "title": "Sanctioned Russian ship attacked by drones near Finland",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTER0aC05WWd6Yms5V2tJeUQyQTRuVFp0dGVHcERCbERJdmU4WjJqdEVYRVlnSEd0SDFfVm5USnBBZTZiWU1rb0RoWjhlOFZHVktlVktaVG9kbHpaZHIyVlZvRXZtLXlyX2k0QjQ5a0dUaDlON1JiakM1UW1uLXlMUS1pUWg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "count": 8,
+      "relevant_before_cap": 8,
+      "filtered_out": 92,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UYkNOcV9TeElnTHlhSTRvWktGNmtNRS1fWGcxQUtKX3I1b0dhRkkxLUE4VW1XUC01UXVUd1FGVjh0aGdHVTBGVHJvbVdsMjZ3bDR0UC0xSTRVYzRWSU1vbHJoanNBZnhzYkkzQUZYWGNIWDR0bmtEMlluQTjSAYIBQVVfeXFMTVBta3Z1MXJQQ1htZ3AtNExvaW5wTlg5TFRyWDdBdUVjX3o3MjFqOE9pcDVFNm9iQjEwMkpDOGZpWldTX2VhUW5FX3ZTekQ1V0JDbzdtamxsRkpWLUtDSmNySWt3M1N2MmhLcW4xdTJhRnhLNTBXaVJFNm9zR0V4OVNwUQ?oc=5"
+        },
+        {
+          "title": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjNtYzVldk8zT3hELUlveWMwWXB2clBrQXpUY25iczhXaktvQVVXNjRvazhyNElMUmJrU3hqUUZkcGpVVkV4d0FoZ0dIV0t1RUU0TE1PRHRBYWhkWmNiUG9NTjd5YU1pMUFhM3pFdFhwbTc5LV9VZnpoT1ZBQWhGY0pCTmLSAYoBQVVfeXFMTUpFNkV4bVB1WE1qelJJUnNJXzdmUlg3VXdtamdvY1RjMzdrWE8wZnZ5TG8xLWV3eXdBWnF5Z3Q1S0l3TW9jYWVFakx4ekZDNHd1TDRaOXdNRURxWWVBMU1QT2s5Rk9XY1k4TmtMTnc4ZnNncUZ6alR6RF9oNnk5LTV5dWpORjd1Ql9B?oc=5"
+        },
+        {
+          "title": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTGVDdFpCNDhxdEZNVk03eV94ajgyTnYzcF8wYksyWXhpMFVqWkpfaEtnQmE4a3V6bXJ3dF9KNXFaWDM1QmxsbndrbGRNU0VhSDc5dGlCZHZsWFB5VVRCNlJPMXpiNFNTUjlKQjdZeXB3NG11ME43V0xMQXRtT1Z6VFNwdHhQUVJsVUx3c3FRVG5XVHJHS09VeGRQWlZkdVRqODRwOTRGRE1feldONGNRdlJ1MNIBuAFBVV95cUxQQ3QwMEtNVWk5M3IybEI1b0tyd2lhajlvbFNfZm9ldzBRaHducjhkOGY1WTlXS3k4d0plSjJQZDZ3REVxTl9QOVZmMU9kbTlZeGJyMWlYaC1uUm1xWVBYNWJKeGR3RjBabURpZFByMFc1cWFzS2hmVkVVcGk4YmZkMXl3eW5pdWFybVVleWwta2lrU19tWUd2b0dtUjRIYzl1WjJEVVlvdThGeUhkU0hGNFRya29QNjYy?oc=5"
+        },
+        {
+          "title": "Billionaire investor Todd Boehly talks plans to buy Lukoil's oil and gas assets outside Russia",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbV9nSTR6dzBDVVN2VjRhVUFVYW9HbW53VTZUeE9pRkpnV2dXV1pJbG1XR2luQ0VtWTJqQ19kSkZvTGRObERHdklCNzlSZTBET3FxZ0ZKb0twMjdURTc4cXl1SUtKR2Z6RHFnaDF4X3FlRzJoM0xUUDdmVWVSbzVBUWpRNTFFc2ZVcW5fODNMUllLQkZJdWJfZUxjbGh1eWlhaDFXODc3eEo2TjYxdm42Q1hlZTg2cGlBNXFJSmxSV0dOaFZFZmFONEc3NDA5UEVfT1E?oc=5"
+        },
+        {
+          "title": "Russia accuses NATO member Estonia of hostile actions ‘on the verge of unleashing open war’",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFlnM2N0STRqLXdzZUlGVElDUk1sY3dQR2pYRzBNRHowc0p2M05CVHVBcDgyS2g3emFrSUViNUpyb0pwb00yWnhVTml4dkJnQVp2RVppSEZWc1NtVjhNemd2UUVyR2tPTVJCT2RIOFJSeVNnWEFvZU5aQk8tWHNaUXVB0gGHAUFVX3lxTFBwVHRQQTBqdmQwNVdtVVVMcTRwZGNUazQ4V1pwMFRLazBvR3JHR2FCVDF6WHJrSkVuNXlVMnN2YURrYmJzcjNpZl9KYkhxcjJnSEZ4d2M2WnFrbkJMekZfNTBsUnJfV0pLYkVFSWp3alpiZ1VXT1NQNVR6VG5aQXc3cWktakhEdw?oc=5"
+        },
+        {
+          "title": "Zelenskyy praises ‘exemplary’ drone operation that sank Russian warship in a Libyan port",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lc3J5YnQ2WG51eXIzRzBBR1lkWW14ZExHS1JrbUR3b2c2eFNNa19pX0lSemJRZm1XZnBHZHVSUDQ0dVZNR0FIUXRTY2RDMU11RlZ4S2Vzc2hWU2VSdXdaU1JmanZDaDNHR2ttOUZQR0Z2OHPSAXhBVV95cUxPN1JVdVdLWUM3eEhYbU5LQjlNQ1VzTW40SFlNVl9aaF83OXNHSVJDRC1SUDRzbzA5VGhIZTJCbElXZkI2VzlpRkJsaFBlcDlnd1p3dUtaMG5KOTV6RW1mU2d2RzF5SFUwMWhTNkw1X29vRnl0eVlJOEM?oc=5"
+        },
+        {
+          "title": "Russian ship hit by drones in Baltic still smolders as Finland, Estonia help put out blaze",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTNqd2hHZnkteFM3WHh6dzlkc3l6RW10TDJnZWl1ZEphUnI4V2NmQVI3d3lscTZsenBobUdkZTlqSUNwR0R4dmpkbUZpaVFPU2kzOV9wQnVyaUFyS2UyQ1FhUUJwLWQwU29KeXNSdUFSRWlIUko0a3lsS1AyajdsaF9wdEl1VG5VMlFaZjNFQ3BiMFJZZGJFUlJR0gGfAUFVX3lxTE1YbFdZV1Rvb011Rm9sbVlCVndXekpCRG5ONjc1WDQtMEtsZ3BmU212blR3YTdLVmlCY0V3UVZvUk0tQmZEUGcybG54MGxmeEllMHBwbGpSd0VfMnhRc1JLTnAzQklVZ0Z3cEJhNkNXNTBtRi1LODl2b3hqb2RxanZOREpqTkVDVFZNSmg0MFdsN3pTc2M0eWdxTmRsdC1kMA?oc=5"
+        },
+        {
+          "title": "Russian cargo ship ablaze in Baltic Sea after drone strike, crew evacuates",
+          "published": "2026-11-21",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0VZVXR1UlQzMnJkMmlIMWVkTnVPMF9VMGRoajRCWlR0dVhHNWI1R0lSWGJGaVgwbzU4dXJFbkR1NFJLWHZBMXhtT2d5XzRkMEpKbWhPVFN6aDdjWHU2Wkh2ZFhxZUU1VmU4MHoyVHE1VWtFSTVkQmJnN0NtUzltdWpjODhXbkJLUjQ5OXdmbWVNeDNpbzdJYU1VSHB6WE1HeWwwdmpwTVHSAa4BQVVfeXFMTTRwXzk5eXFuNGg2WXFYTGhKX3VsU0xPNmpGMWF0STFFRGNsRkhnT3hHMEZXUjZpM0J6S2JaWUtwX1VmWTZiUklZTmRSU0NvU0hoLVRkY3pjLTNLblpMZm9BTDhaTUU4WDdRYlV1ZExTVWZNZkNRY1RDOEw0akJFMm8za3RTSmpNZFcwdno2YmprcXgyMlgwdy0tdEdjZW41TGdTUjhOcXFNbEJodG5B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "count": 39,
+      "relevant_before_cap": 39,
+      "filtered_out": 61,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5"
+        },
+        {
+          "title": "Putin unveils new nuclear submarine",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2F4NlZNQ2dtdVYxRDc5Z2IzeFpUSXFEZDVxa0YyejBCd2pGa196cVBiUEd3OUMwR2s5TER1blBtam5SSjNuVjRiSW1weFNLcENnVkNuSHNpUnhNVHpWUlM0ZE5oZVgxN0poSkhneVFwd0xYRzFRVmpBODR1QnpSalJCczVwLVEwZHhTR1piQ2fSAZYBQVVfeXFMTjBObS1yX0s1MHVyRGVVZmUyUVpBQTl6dFQ4bkg2ajIzTmh6SDlSMXBrTnJmYVdYaTRwWWFvM0ZodFpwNnprTkxGaFc1MUNidU5HVDVCa2l0OF9wS0tyajFuanBnazEzS0hsc2Z2cGlHeDFZTHNtNjFneDZJSXRrNWlDZlUxSGZoMEpZNkRKYWRtTjdWODd3?oc=5"
+        },
+        {
+          "title": "Russia’s hybrid war on Europe evolving, but failing: IISS",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1EdWxpNDFBQ2NFLWNNZUJjSHloMDd4cXM0QVIxY2dKOVk1SlA4SThmTWVEVGc1SFB3WTQ0WWZBejU0dUZlRE5CblRjbC04UTBJLWlGSzFEX0gxMVVHQkc4X1dhUmJMRHdKdjdlNV8tUkU3WnhfeHlCQ2h0OXoxUzVIdHI2cC1KMEN4cGUzTG9vTHo4MGxhR1lPTnHSAaIBQVVfeXFMT3ZGMERBTzlsUVd0a240SlpPNVhJYjB0akdlMXI1U1RwR2sxSHdpWjhLWVhNcTcxQWg0MVFZRzY0ZTZpZ0FZRHZ4SzFMdHhKYjNxaTY2RWdpNzcxMVZwXzRfVlpNakw2RlV6cXpKOGMySjJxWTl6QUVpQXBJZWJrOWhGNnhROHUtVzJMb196d3N5dVJjTldtZ19CSnFFYkUxMHNn?oc=5"
+        },
+        {
+          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5"
+        },
+        {
+          "title": "Zelenskyy warns of major Russian attack as Trump urges Putin to ‘pull back’",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWhTZEtvSHh2TnVxc2VyZHdvaTFta0F0WGI4TTc3aHhIZzk0dV9iZXJSSGk0VEFDd3JQZ2puU3dERnlzc0h2TEdFcVVSaXhOZXVrTlN3MDBmZmZXUlFrQno0MDNWQ1dCU1hsTnVWYzBFOUlXRjQzd21CX3ExWmR1T1JDNEkyTm9yU2JZeW8waFFCTDI1cHB3cmFWXzNuemkyR3NRZ1hnMDdUZHVTOGpjN3U3MDA1QdIBuwFBVV95cUxOd242M2lqRVpQSGdGdEEyMk4wQWZzZjFPTnJBWXoxaURLaFdhUnZHQUpubzlVVTJzYWp2SUtRTVNKS1FhWG5TMGNLSlltVmdFZXNNdUEyUmx0THZ5aTdhQ1ZzTlFQaFJ1TThZY1B0MHpObS1YeGFxeFk4czg3aVZpRElDcVVnYTJjRDB4SjRXYlY4QzkxZ0V1SWNQZ3hnOXRaNWRLam5HdkxZRTF0NzFkWmxicmNEbWNodkxj?oc=5"
+        },
+        {
+          "title": "‘Bear trap’: Ukraine hails new operation as Russian casualties mount",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1lNRXR3Sk9oRGw0NG1QVG43emhlcWZzZUU3dl91LS1vMEZ6dHdEVUV3QzdoM0NaaXhYQk9EeU9PLXpBWFVicXl0NEhXbE5JUE43V0hlLTJhZXQtQTBIVlF0MlZvd2NMQWlVejA2c3M5ODhhRjZ3cFoxMHFibE8zQ1NwUVJWU2FSaDVmUXNobDByaS1fbDA1aFJDNVdNLUdndkg0dlE5UEZxdHpnUXfSAbMBQVVfeXFMTXpXTnBMeWJmMV9xS3dnbjBJRVZMQ05Pemo3SVJibTNUWVZTcFpheGE2M2dfbTd6dHpURGFndVhrLUYtWW9lVHVVaE1kNW9GN2F1RUZWRmZONmNvMGFZRWhQQUdjT3Eyd3JPQ0Vqa1Y5Qm82czZGb3NXT1BzVjVKcWZEY0RzUk9kc1NzMTN1X1c0X1c1TTVwQnhsbkdMOHMzUE55T09DS2lqMTlrWUJ3QUpobVU?oc=5"
+        },
+        {
+          "title": "Inside Ukraine’s power crisis amid its war with Russia",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmJQQ1B1bjZIY0RkLU96aHluSnhCamhVSWlMZUdsRXQxbThQMFFBNW9YUFZLR0lPaVhfZFo1a2FnQ1duUWFHaGM2R3ZIemw5MmlzYWhYQ1Q2NzBxa1FkaUdpRTdCUU5CVEw3dnp5Q0JsdldyN3JobzNZd3pRaU80WFJMaXB2ME9DY05kbE95UGlPejNFLVBmaVJCdklGaHF0TThsQklDQ0HSAa4BQVVfeXFMT0dSbnlkemlMNkhVTWJscDI0ZjNsMXJ5aWJSTF95bE1FNHluOW5UVU82cWFwVUtacmJFc0pfR0dXaF9GNlVFRjBwb2MzZmVEVEVzNEVldjA3T19FY3JBZmZHT0c0bDduNXdOLTVLYUpGNjZWdnJwYVRHd09ILUVDbThPTVRyRmlkR1JYbVR4cTQ2LW1SaUs0RjR6YTlieFA4TTdxUlE1V3BkcFV3dzhn?oc=5"
+        },
+        {
+          "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+          "published": "2026-11-27",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEFxTF85S2lWaFRwVDdNdm01RDc4bjZHMUxZSC1LNnNReU1QSFV0WkMtbEIxUUQtc0Iwel9WRWhFc2xxVC1rVlJ0X0FaVl8ybTd4Z29rMEpIVzRfOXF5LW5CMmpOSGc0c0NOb2tDcWw4Vm5lc2l3d05QVmhtTnZuc05hbnBRS1ZUaWlBcjg3Z05jeFpBM0VSMTVsQzVXZ1BrbDVHbEoxd2ZaZWJqMm9hLUFpdXdBbmMw0gG-AUFVX3lxTE1Wa2J5VW5zb1pWQWFCOGMtYkV1Rzc0UVloOWhNM1NBVWp5aExXS3hCRHJsUl9iX2pCNFN6MGkzSTByMGloQUxrVnlOTUw4Nk41V3dmT1lDWXVzNG9vV2RwclV4V3VBQmVGcElOSVhXN0lRS0QxdmtZQ3Y0Tlg5UkRvM1RCYzA3Tk1Yd0xWTXBzcGppYTAxUWx4OGtoQi1xVGk2WEo0cE03X1BhM1loa0swamFQdFdIdk16NHZXR3c?oc=5"
+        },
+        {
+          "title": "Ukraine says five jets damaged in attack on Russia’s Savasleyka airbase",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnZLbDdzMzg2dFlMM0c3d2FkbHpsRTB5Uk1QampGSXI4Sk9lZDRxZDA1LWFBVDVtaGlFS0k0ajljeVBDbEhlS0YwZUQ3bkVDalhCREV3RkhoZEcxamNwMTI1c0E0RUhhdzhhX0h3cnFqOXp1UTNYemRUZ1RwUGFYelBnSlZhekZaeXU2WF9oNU1ja0kxV2hXOGd3V3FwN1dleGg5eGZR0gGrAUFVX3lxTE4xZ05BNnZGZ3J0QWtNeFJ0b0hOSXRkZEJDX2RhR3hNRjluNHFRNTQ2YmhaSFFPR3hCd1luNE1WYUhJaE5YWmFZX3hIcEJXQlJJc1JjdjJKTjYzdVdiUWJ1anBpVF9QaTZBNndlRDlNX0hWWDZaLUVuU2phSm9maVFST3lUNUxtTWJ0MTY1SV9fU0pVVVhYYW1UcU01bEd4WEhteURlMXVMQWxwNA?oc=5"
+        },
+        {
+          "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkJGcFdNRHNsLUJweEJkN3dwUmF0YV9zQXNFZFp4OWVfaTRzcVJqdkZSUGFqLUhzdExCNnlIOVJLZ29vNFVSa2hETEdBXy04SnpvampYVE9JR3lQYnZ2RUxuZThQbTNzT2NMcE9FcEg2S1c1czRCbVBoS1lIZzhjVmx1TXBzN0lJeGtjQ3o2eTFWc1h3MVRTTl9kUDJYLVhKQkRsM0dtUdIBrAFBVV95cUxPOE5mb2V4WnlCR2JvSHV1R3dkTXBrdURVU25yekZwZlVrNk5ndDJtN2Qzc0oxM0NwTkRyZDhqZHYtaTFFcXJtUWlZYlJlSkNPVVd6NDFzdHplYVk4b3M3VENrTlpTUkRKMzBGcUpWc0JiNHhVT2JINk1xQmVSRW5uX3k0LU1TT2lrMllIY01tOUw5T1FZQm1WSk1UaDU0aWtlUXVFS0lrRmlYQ2lC?oc=5"
+        },
+        {
+          "title": "Why is Italy angry with Ukraine for striking Russian ships off Libya?",
+          "published": "2026-11-26",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdk1SakpTcUdjdkJJV0R5NzRFTGVHRkhIUEJIMWNzV0o1OU5wUlVMOS1vTWtERGFya3h6WU50dVg2TzRUbUhaRVZoeFVOZXRJRUduVVh5ZzRIMWttZ3FKd19VeC1SNDJuZnlHdThrMFpWcVd4V0R1Wnd2bXdkZXI1SkFNSTNHamFFcFpwZDJHOTBIbWZHRklYc3hKU1hOSzFWajBXdWR2OXBtVTZLdWdF0gG0AUFVX3lxTE10UU1wMlZzQmowbGd1ZUhYSDhpTlFSVnhxZ3EtRUtoMHJDMzJmOXNubGJ2WTNENk1oV2FMWG5URm5OclA2cldhR182VUluVWdXdkZsZGwxbUcxYnNfZWZfc1FORFBFRlA2d0hONlRrNDBkS3FISmpJdFB0LTBsVURqdGE1eWlSbnhwUlFBc0ZPNk1oUElZeEFQVDVOWVhIUE9FZEpHMDR1elE4cGhUNGExVzY5VA?oc=5"
+        },
+        {
+          "title": "Is Russia really aiming for a new European security architecture?",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVZLN2Z1clpBZ1o2VGtIMUgyLXNZcmVWLWpsTUJSYXVad3ZFcE9EU25VbW96cE4xRC02SEExX3ZzdnRHeWFHYzNjbGZtR3VhNTNCblZHWjE2QVFkaFhVM0EyUGRSLTdmN013UUpvTjZlZ2J5NktRbWZ2UDBIVkJvamNOb0kyOWtYb1h3X3N2LTROVVgxWjN2cnJ0ODVnc0Fzb2huaTRTVEZGcDVHX1Z30gG0AUFVX3lxTE9FdG4teDFlQmowSGJmanZXaEVYYXZwd2FMT2RPa2FSUzB1eFpQRWl0RkwyZXprbzNlX1ZBak9JUVMtNTB0cDlKUngyYXZ3NXVaTmRnNkl2SDZjbXBqeUd4cW5abjJHX3dralVUaDZSbElUZ0c0dnMxNjR6Y3hDa1lEYVBMMlI5UEdINjQtSnBTdUlqSWJrM2pCbEFVVExkSjQxallvaFFSQUVRUkowYVQ3UzQ2MA?oc=5"
+        },
+        {
+          "title": "Putin says retaliation ‘inevitable’ after Ukraine hit Russian oil plants",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVlLVzNGdDA4X0FlQVJiZDFvR2RncEpnbThvT3ZhSTVrUzlwaXh6aWtreGRaaV82T1B3WjA5dmpkNldEUHUzRFZaUndnMXQyeF9jTnI3LVZ3NTRSWTBaNkpBT05IVEJDMlFyWVN5eTlHTjRPYmZlWm1JS2VNMGNjb09Da1BieC1WdldIQW5IZzFFUkE1MzRRdFFqWjB5STNFdC1zT1k2ZVRvMFlmRDJYZDhjNC0tZlHSAbwBQVVfeXFMTzlnSnlkOTlWUC1oeEdrU3MybWZuN2g2bmlVcFcwY29mZzRtb3IwamlBMEdjSlp3aEpJaTBiUzB0NXA1NElrWmtwMnZSZWdJWWE4dW9Wb3IyNnFqRU5KODh0eVpyLUZxQXBZSUQzTTQ5RWd5Tlp3UXowMnNBQmxRRW9UVkVad3RFZjRiTDVKYWJ1cGwyM1lubHlBNXI3OG9WaWM2SjhEZHlsNWxEdTF2LURHejZlWE52d3F6dlY?oc=5"
+        },
+        {
+          "title": "UK warns companies of potential Russian sabotage threat",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXBtQzg4dC1XcmdvS29rR3AtZ3BZU1VTaHhIcWtoWGVJdnkwdWVfLVdOczg3X2JUSzdld21iU0RhY0UzWFlXWUVqRVl1Z0l2aDVfajA4Q2F3NFUydlVyVTY0bjQtMS1kUEhRcUx1RGs3OXBRYjhlb0dKSHZpQktfYlFXSS1mRkc0ckRyZGcyajRQdFBMejM2R2phYWtRQdIBowFBVV95cUxOZ3dyNzFjbUk0YlQzLUFDVzZqSC1MdEdjNGtfa3g0LTF1LUhQLWxqeFlUaHdjcXdDLWRCLWpVeS1RMFZ2dm1RQ3FianFXbER2Y1dNb1VOclNDV0JnZU45dEJIY1ROeUZEWmQ3N0NyblNrV2pINVN1VXNuVXJVMmJzTDFBT25EeFo1TzkzaDRyNHdONDZTNjcxSjd1bmUta3Ywc1Z3?oc=5"
+        },
+        {
+          "title": "Two Libyan soldiers die after Ukraine attack on Russian vessel",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGhHeGt2MndaSlZ2Nzd2Wjk1T3BLWG1zUThOcngwLXBKWUlqVE5mTWVJa1FyLVk3U21nUE1hSzQ3dVR1MkFlc1k5Y0czZmUtVkhNU0g5YkhFd2RfdGZaTFFsV0JhRkZSdzgzVi1WTzlSWVZhLURsbTV1RWwxd3d3NFR5Vno1M09ER0tLbDhTbGQ0dlc2SUVreGNtdVVlZHVFQmw2TEJRONIBrAFBVV95cUxOb2hBQWZXRWlVRFd4ZUw0T3hSVVFMMHJmaWhWcUd1TG12QzFIWDBrc1VKOGhFcTRHbUJXbTZONEpTMV84cmY2emctNlJ2dzdvNW9OMmlLRll3czVodElaUkRlT0k0azlFSFlMUnBwU05IN3BYQ3dOaWJCMTJwZlZDWC1MdUpMMnpWSHpJTU90bUd0LUpoMWtKVUVEZ1E2cFg4cWVaTFZOOEZqVjJB?oc=5"
+        },
+        {
+          "title": "Russian strikes on Ukraine kill five, cause power outages in five regions",
+          "published": "2026-11-25",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWZKcV9EeDNvLXdMaUpYUWNGSTdYcHpyeEQwaWZoa3BLUzJ6dUpGZ0JQTFFrTkwyMllObVlaS3pNTUxVRUFLRjVwNmw3MllrU2diVVBSZXBUeTVkel95Mm0xN1BuZlVoMFNueEdlTUtTTlc4bjhCTFdzZm85ZXZyOGVEX3prcHh0NEEyQkRCMVFYUWdzSDV0MFZOV1VKOFhkaHczYWJpc9IBrAFBVV95cUxQUEJMQWpxUXh4SEFkYTlmYlNQSzk0dGZNM21hcHBFUXZ6MzhxQnVCX3V2b2NEX3pPcFNETFBWNlg1eFQtYWRNRzdMWEFXWXdXdU1INlhyQnlKaXBlRHI2OVQ5NXdYYnNfLU5nUU9kanAzQjN2WUNTQkdjZm1iNTgwcERRYmVXTDFtMEc0eVdleTBjdEd3cnNRVDhWTjZLWmdxb3Fxc05lVjhFWW5v?oc=5"
+        },
+        {
+          "title": "South Africa convicts Zimbabwean who tried to fight Ukraine for Russia",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjRIX1hfc0FlOVhNNmM2YVJsLTRPeTlhX19HZE9tOC1PTm5Od25ISWN6cHNtMnAtekdKWkJ3X1lqRnA5bEZLQ0I4a3dmLUhOVlpNbU02RUNSQ1ItaGFVWkZELUJDVURlY04tcDVBQjB4dVNmbk1BdDRNTjdYcHhfWlduY0Z4NzhCV0pZbUdNQ3AtbWxQcXFNM2laR1V6Y1pHbFl3RG5ydDNtMVlnakFENWRR0gG3AUFVX3lxTE9Jc21TTUcwVloxZkwzZ09EZ1FuY0VkQmRkc2xFd1JDZVAwWUxvYURZbk9DdzBCajRsenVHcTAxLVh5dWxSQ1N3aG9kcjhvM0FzWlFyeVVSWnktMnZHdjZXNnlZMnpwUkZfb0E0c3FhOWV2T3ZCbHFacUlCbktYMEdZUUdVa283UnpEeEpRYWg4UHZ6WGEtaDktQjJ6UGJha09Cb3prQUJlb19QdXM5MmV5THZnN1dwNA?oc=5"
+        },
+        {
+          "title": "Could Russia-Ukraine war threaten Libya’s fragile reunification process?",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb3VCbzA2cllMdlZvQU1ZclBLd0ZOV2xCVElUZi1ZaGdPemZYZFhBeW4xYUE4dkhzaW1VOGFxSjhRQ0Y3Q196TmtYeEpWejEyaEtZUUJLODRNMWNsREkxR1Bibmc1eFJibUdEWHJyTmh2NkJwQXBpd0VFZG1xREROTjJhYTdkUHVQSFAxcFpmQUZLWUFmLS1CUWNLM1lFbTZUN19Ga0Y4T0FLVElKSnM4ZGRLVkItWGMyMFJIMEd30gHDAUFVX3lxTFBDM21DMlk1Mnp6MWwyT2plZVlDdWJXQlVuSHdxd01ZNmJPOGs2ZGYxRGVtRmctRFRtbm1rY01Pc0RvWlVKeXFUSlAzeW5fVEVMblQ1TmFkRy01amkwZWlYbGFSbGlEZzVYRko3anNmcDFySkl0Y1FtdWMxOFVzTFdYbTZYZGdKSkoxT1FzbEZsamttX1dtdU9Ia2JIX0pPRlV0cVh5M3JLU0daLTZUeVkyNF9VdmRQb0tLREFZQ3kxZ3YxVQ?oc=5"
+        },
+        {
+          "title": "After Libya, where will Ukraine strike Russia next?",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEhhWlctZS1va2RYUGJvanF2aFJxbnVxMUJzQV93M2xiUTg1cFFwOHlpdm9lS2pxa2Y4YkJzbUVXUWM2S0JFWFMzNkFYYXBSbTRSOWJidE1SQV9XUDg1dmJLWkp5VWRqX0ktSXlyWEVDaUVVUFlFVFJaY0tTNm96YXdyTksyNHpScmZrWXJNUGt3Z3JkM3pRRnFJUTRrbFdXZTh30gGoAUFVX3lxTE5uSjF2dU03Wk1ZYnZDODRBSzRnSzRnN04yQmNPRm5QRUYwQXZZTlFQUnNYdm5FakhZeHhHaVZibVdGLVhGTEpMQmRRbHdOZnBwUVotMzlvRXpjc1hOYTBpUk9iU2xQZExieGlpbmdINC1va3pJeWl4Zl96TElUZXJpX29MQlhNdkx3bFNPbkpXZVRPelNlUHdtYXpseDNYd2o5ajR3eWFvWQ?oc=5"
+        },
+        {
+          "title": "Why are Russian warships off Libya, and will Ukraine’s attack change that?",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSk85RXFLazAzd0N4clEzTXBnaVhFVUF4VG9MRlFfSHVuLW02RFNlaENvQzM5OVF1a0FrUEdQUk1PU0dRbUZEbjhqSHpULUJtdzRBTWlubm9ZTWpFYklDZ2VxdXlBR2lfMVlmZ2xQaGt1aC1Tdlo4RTVXUmFBdzRhLUxvNmY2S3hvSW05SjN1aW9jV1A4SXMxaEpuNU1BcURXbnRHVURJM1c0V1dsQVg5aTZaRdIBuAFBVV95cUxOWnc3X1o3VExtU3dOaTMxb0F4MERlaWhhSVoydVdJM1FoN2xDOFMxSHBPa1MzeEcxN29KSlMtaTI0N3NwSnpGVnZ6WFlZR1JWSEZxUEd4dEpwN0I5bzFLNVhjaWo2ZkhaRkwwcml4RDFLdlp1YWJfeFlWU0p1aE5wVHBvb3dOTEdWRzdIOEVnV0JWY1lYdndzSkpZRlNELU5ORmJiczVPSy10SENrcC10Y0dfRmJtRXBZ?oc=5"
+        },
+        {
+          "title": "Russian strike kills two in Ukraine, days after ship attack off Libya",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXhQTzZUNTFmWlZvRU9kMmJPRXUyYjVlM3V1Y0Q5SU1DbGRMdWJWdS1ZazhfQnNlanI2T3dDbDJhNkltZmNSUF9nSkFHX3JBOXdIYnFhMjdvM2NjTDhZQTVMUktTTVh6ODE1SDJ1b0xGTG1EU0huWnhSYWwwWEhLWnJwMER3ZGhsalE5ajk3WVBCTHhvcERySGFPazhnd0nSAaQBQVVfeXFMTjAyLVJYTzNEWkVPLTctVnk2Znl5TEJQaF9WSUhmNjVvSXg4UUdKS1JZc05RZE1JVlVIVkl4aVJxT0NuY1pFOUIyQ05YVG9zMHNISzd6NWRqeGZmLVg3VkxFNGlBWThZM2hlYmxuTmxTaW1MZGZsNFVZQl9tOTRjLXMwcERzTDBDd2JIdlViRlM5TWpZU1pmUGVJa1RpN25KYVhVQ3k?oc=5"
+        },
+        {
+          "title": "‘We’ll keep sinking Russian ships’: Ukraine challenges Putin’s global reach",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1M4aVFTYm8wQUVFVnZORlp4X0psUWZrTE1NYWdrSkpXSEphSDNBZmw4ZlVRNDJqODdHWXFtRV9manBUeFFIeTB4VVNPbE8wUmRfeXMxclE2dGdwZWgydEhqQV95azhEaWRyU0VqUjgtUzcydU04bmFtQVFDTjVvQ01FMlRDN0RNSDFXZU5QeVRFTHZ10gGaAUFVX3lxTE9GamxQamdqZWQ0T0dUZ1VMOS1tRnBhaDFiMUtWTWNMZVJoeVh2dl83Y1h4amxzNFF3SUZ4WFNxMkdKVlpQeEpDa2RzU1dIZEs4M045d2FHdnZuX0JXdnRhVU5SWlRWWVNOZFJrVExUeXpET1NuUEVXTzhYT2dWdklGWW5jTldVQU9iSkprSTF6anNIQ2FwVTFZamc?oc=5"
+        },
+        {
+          "title": "Why S Korea issued air raid alert after Russian jets flew near its airspace",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDJOVHhlbHlKZkRQcnAtNnZIRlRURGN3Q0VYUzgtQV91NEp0XzRjempDV0ZKYlJKT1pkdk1qX3dqZjlfNk12aVpGenJrcTNzZlVVUjMyS2NkRzJBWjJtSnBjYm9zYU1mcjhvWHVwZ3pxSzRmUEE5WXVzTUNzUXB4bXlMd01iTUhGNDBqaDlENktrQjBzekJOeHdPVjRWREZZQVQ2bG1VWU02cjlmLU9vd0Y2RGFxYTVU0gG-AUFVX3lxTE1SSUNJM1BCU0QyalQwTElyZmdHTmJYVENMVUp3cmw3T1h0UERtY25BbDBGTnlvWFFvNF9ySnJ3MWtVdzdieVM4R2RoWEdOaVdrZ2M4TUhHaVlhT01MbWxBQzViLUVOVlBWU1ZmNFR6cnA0akNFeHVFdFlwbU8yUjk3M3NXZW5VZWRQckdyS01YUE4wMXo5VFo5b1FBcEY3OHlXcFhiTV9fYjRWUFBoNm1WS1dvSVhiWjdUZXJ4Wnc?oc=5"
+        },
+        {
+          "title": "Libya’s Haftar visits Turkiye days after Ukraine hits Russian warship",
+          "published": "2026-11-24",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5PVDdveFlyQW9iQm0tbG1tUWlmeUwwTFE0amJSaTBnNUlLZmZBQVB6RDI5alNyc2xHYktCOVNoY3REOGJXV09wNGFhQWV4TE94dE1uT1U4Qmlfa0lpV2VyWnpmbjI1N0F6VWtIb2tvZWZqd1B5SDU2c0pxRGlSNlhWdk9QQzNFNmVYV2lwbDh6LXo0ZmE2cVZXV0NKQncxQnhJSTVuV2VBLUJyX25z0gG0AUFVX3lxTE1oZEs4SWVfa2NoOTc3aTJzNUhSLUE0TUhfQzZ6QXk4TUJTRkNyeTFzdS1LWktDazljc1ZlZE84MGs5TV9OUDZDRlh2bjZVTlJYV1F3Y1MwMkNsNGFYNnMweWwyYWktVGVjdkFHRDBRYTBEbUNJSVF5eWt1TzAyZ0NyZk1jMUZ5dGpvTG9LUVZ0UW1jOTd4SUVOcURXdkdVTHRFbGlNRVNwY1hGNEg2bU9namx0MQ?oc=5"
+        },
+        {
+          "title": "Russia threatens ‘hostile’ Estonia with ‘open war’",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2tuUzB4em5zWEgwZUpEZ0szQ0R2ajRaWmgtN0JoX0RhOVFtcFUtWm13b2k5a083bjdjRTJnUVlLTEtadUFYRm5HQlh3aXFFWkNhT2JCaUJPWTJIWm1jcmJiUW4wakYyd3EzZHhOenBUX1lud0JvWVN4YmIyQURaVTBQUnRkeG1hd09OT3YzRzlmd9IBlwFBVV95cUxQZ3JmTVA1Q3FTaTBjMUZldjgwTHJpcXRYSHhoTXlUbnNNVTg3UUltZzd1eTNhc3hDYlZCOHdjdFluaUpRTlVuc1E2XzBKMmFwQVBFT2pqNDhPc1BDUG4xLUhhX2VIOHpWTnB0cm9heEthblZmemhjQ2U3WHExWS02WlRCc2JTQVlDVXpiMDBKcE1HTkk0YWVF?oc=5"
+        },
+        {
+          "title": "Ukraine urges US to release Patriot missiles as Russian strikes kill 15",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWDROSjJ4ZmFrSWp4VDNoeS1aRVlHb25QQXJvV0JhQWtrNjdJekNQWHEyQ0VhZUIyNHBpd3l2eEJSYmc4Zk45V2lhcWxwMzJBT09XYk1hRzZwa0FkT2ltdUl2STFtb1lBVHRtVFpDTGtYc2FVZWJqQXYyYlFSVzBhNzhpbE83NlByTGJHQjloNEZvZ9IBlwFBVV95cUxORzQwam00SzMzbWFrZHNQMlAxQU1sTmJ3ZEFQRU51V1B4MGxUb1FFeUo3R05ya0hQMFRVRjRGOTlVZDliV25wbGdnZzI1YlI5N2lpTnltOE5ZYUItZDViTlJvNkRCaGR0M2NxQ19zeEJrSmhVTGVKVGpoRFBNTlFlMFpxUzNKblhkYjlBek91OUJxbmZNdkRr?oc=5"
+        },
+        {
+          "title": "EU plans sports ban in sweeping new Russia sanctions proposal",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFBWaUtNV2pMbGVsbFJlZkF3RU9mczNYSUF2Q1Q0N2JqV2ljOGtxaEVPcDVHeXZUVklUTHAwNXVTQjJjQTZKVlF3eXBaTWZnaVR2M0ZmdWdmRDVmMndYc2lQQjQyNWdIWjBkekR6d3ZSaE9ld0dINmhUX2JGaUJjejNCN2FxanBJbzdDeUlZV1piLWlVd2VzaDVSdHZnOEUtQW0xUFN30gGrAUFVX3lxTE10OG84bk5ZSWoyLUMwemdRWDRCVjUxOXIzeW9YaVdpbGpFWkNxLW9LYnJ4ZjhFRTlNZEtEWHVPVnRDbUw2TTVUVUpET19udXJBX0hrYmtGZEJUbG9UeEZZdmZZVXNLVnM2QjlsSUNWYTVvT1ZWcnlFZFdGTjM2RmxWZWl4cVhzZVkycWx2dzJYMHRPTzNTSTVpcDM5ZGlZWS1lYVhLUDEySXUwMA?oc=5"
+        },
+        {
+          "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2ZoN3BTWDJacEJWa2QzYkMzb2ZOQ0RfNnA3eGpkLXVicHRJN2pwNDNOcWwteV9WN01mSnNncWhGVlBfNjRzbjg0eV93NFVQRlIzNDRIblJsc2Y3ZUk4VVFCUjZZT2xabVZVLXVHQUFIOEx1ZV9YYXBRVzk2TVJUaEd2STJXN2tvSktqRTZGejBLdC1ucUZXRFFFUUpfcm85SENEb1Q4Z182Sm1wc0lNSHl30gG3AUFVX3lxTE1pZ3ZEelQtbEthcl94WWp4dE42Z3c4QjNCczNlX3BLZDF3V1ZOMlgxeERPWE9zM3AyRmdsVXVmRXQ3ZGFsRXJmTTN6eUJNWWh0ZG1jWGNON04yek04NWNWQV9oMWd3elFzODVwVkhXNHE3TmNleU5RWElXZW8tNDluamQyZGtWcDJDSmFQejNHNnJDTUVobzV5aHdzZ2Z4UmF2RTJfTmFGSTI4UEhGYjQ0SDhfZVo4MA?oc=5"
+        },
+        {
+          "title": "How the US, China and Russia are competing for Africa’s mineral wealth",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWZHRGdJOXMzNm5OSDZqYzAtWG5PLU5MZWVGU09CdWJkWnVnVnc5SWZDS2RzNjN6NWNZcHlaamxOdk9na3FwSTVtcW93eHdzQ0VWaVc2QUlkT21wSTR4UHpyakhtQVEyTDkzekxOMUcwSmtkUFlMOGxfR1ZvRkxKQ0JFaUtzMGJvSmxVZ3hQOW5GRFF2elRTRUNmcG1RNnZLdFRwSHNVVl9UTk5MTzNF0gG0AUFVX3lxTE40OG1fOGxOcm1JUUtXU2Q0RTVuT25iaUxlVDhhdER4ZDBGbnNkQXo4dlNtaG9DWDMyWUF5LVFLamhSMm9qbUlyQ1dBdm9HUUdqT24wajcxcFZLOGdSRW1SdWVpVHk5UHNOOGhKdmFfZ2R4bVJKVXpwaUpIdFRYckFDd0dPN2RmMXhSbW9VNjA4Z2c3UUNLVzZPUUxFZ1h3a25aWDd5SHVIVXlFRnNrc2dOeGd0aQ?oc=5"
+        },
+        {
+          "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5"
+        },
+        {
+          "title": "What Russian warship did Ukraine just sink?",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDNXME5sRU9sNlRqZFZleEs1V1ZUTlZmOUJlMEJXTFk2UXBLZUtESWxMeDh2YV93X0wtc3hVek9IRW1iSFRXbUpYRXRSUFZvQTJUcmNuR2E5THFlNUd0YVNsNWxlMTFSSE54OWpaMEtEalJfUjQzcGh5NU1Sa0ZxTlFUdzhLV3NLckkwYU5mcjBrLTdLYkszWHB30gGfAUFVX3lxTE1teE1Kd005d1ZHci00NWhHMXRYem5Rd3VxeGVxRkxzbUNheE4yQ20tbmpzb3V2MUpYdDB0aFZqWVhMVW9WRlNqUjUtMTZreHk2TzBOMVBrQUZHUWR3MWZTblhpYUJlSjJSN1JZRGFFbmZmWTVER04wSUF6X3drVTVHTThYeTRsd1UzUUN2NXoya3NPYk5mTmtubTl0b2ktOA?oc=5"
+        },
+        {
+          "title": "Ukraine claims drone strikes on Russian ships off Libya: What do we know?",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjA5Vkd4bTB6NXROUWJMSjlIM3FVaFhEejlrd0cyUDBJeUtwVTk3YkRGSjMzcHh4RFVBR0xlZm5uMy1vWWVSRUJIb29ZTk00Vl80amk5bHQ0M0ZDOVgwODhZYXByMGp2b3M2bnF4ekV2WGJBSzBHWWJGMnN5Qml6SVNLNWNhV1RKMmZ0NWRJYXIxcUZtTXU3YUx1MWpvU1RtQmlj0gGoAUFVX3lxTE50VUxhLVBnZTZyZHZWZHVaTTV3Qk1fcnJYQlJQMmRqTGxVWFRBbk5VeFpEcVBoREgtVWRZanpaWG5LYm9pRzlPY3NIQnVOX0ZvcWJrNmNmT2JlTmdiNHp6OV93cGVxdGxDeTQ3RGxfakZPc1h2V3hfRkp2TUFnTjNVejh1emVGRi1WZ3Y5ZDlPQlNKc1VrcW1LUURjRGgtWVZZQnpqZHNRYw?oc=5"
+        },
+        {
+          "title": "Zelenskyy says Ukraine was behind drone attacks on Russian ships off Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM1FmOGYwcEh6Rk5MNnNVVjA3eGZ2ZFBIc0VRc0lSNkI2MUE5NTI2WVZnemZZMkRIcmw2UE4zcmJyUGg5ek9VTmhNNXZpeWR1dWtUTE9NTDliaG9LZWNKb2NKdEFVaHE4N0JFMktnVldYWXAtOFBWaE9mZHZxZVE4OWJVV240RmJkOW5aOW9jakdwSzZTeVBLanBxTXh4QmcxWFZhbGJwMndmZTMyN1BHeUh5Z9IBuAFBVV95cUxQVXFtbU85SlhXR3NKMF9Fd1VrelFHOHBzaVRZZVJMcVNlQnFTZkp0bmJKbzRrOWhkWXdFcHROZG5aaGIwempKSGk3R0hmclQ3M2xMMXNKb2VUcG9UNENYOUh6SHh0MWR3UzhNLUpjQ0VnVUE2dGZJUjRLNzZVTUtscFNTbEpLWlpYRGxTeUJveXU4cmJEb0RKYUwwV3M2cVNMclRQd0k0LVZJVm55ZzZLNGNhN1IzREVh?oc=5"
+        },
+        {
+          "title": "Child rescued in Ukraine after Russian drone attack kills 10",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWE2WjNzLUJMRy0yRDhTMGVvakRTUjZiQ0xjMVlqZ1ZMb0lqRlFyVDVtcUFsY240eGZlQnZVRzJoakdvSTQxTTE3Vzhhd3dIS1V2aFZyQTJLMXRncjVNYzk3U283UTl2VjdUcmx6bEs3M0dnSEVobGdNZk1Xc3VOYk9WN015MVY5MUdzOWxVc0w2ZmJkR0xZNGNNdHZLUlJVelpUMTBQSXRpM2IzaF9xMTFR0gG3AUFVX3lxTE8zMTdOSDhiMWhiMlBmek5HemxBU1RmMUdOajNYWVNmUk55NzdrRG95QkRTZkJMRzNaMWo4Q0VERmlaRXpubEZkQnNLVDdiaVhXS19mRnozN0xsYW9PV29iRmp1ZkFrbkJVaWFfRU5fUjF5X0cyN0diazNFb0U5UWJMWXpqQTllUlRWUUU5MEV2cGJzUlBvVUpOZ3JnOE1jbjVRLXE2c044WHhtRjJQaFZCbDhVUEhnRQ?oc=5"
+        },
+        {
+          "title": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3VvbkVaT2lpTFVnTUcxaHBGdHRma1Z0ZFZtU1RUS1lqZFRTMHRqbXVacXNaRld3NW16dmtxdkI2cHZWbmZNSTJialQwRi1ETnE1OWowY29vQkhjelFCQ29hb2ludEMtcThQMkE5MDBtTnpxSzdaWW16Zk1XMDBSRnN2Wkx0ZFRfR0RXOWtaSFBYNTlsSklORERqNUVScmNLb0cyT2E3S1ZWclA3UXlrZS1UUDRxb3Z50gG-AUFVX3lxTFBhRG1GRldGZmVLUFJQclVUbXZLRHFjbFZRSVh4ZTMxakNvYzBBbkdQOHQ4T0lsUV8xMlNsVXI5eVVCWjlIcURxeF9mcFpxV2ozYkc4dGFicWZEVnJ5RHdvNkVwLXpDeTBhazh0WWY1Zk43NzVPODlDc01MeWItcW5fMnZZaWctbEdPN3MtaU96ZlI5cU1ETWFOeTRTTjhNT1BJOGZISkRtWExOOUpDSEtaZkVjaDdYb3ZkTnVJb1E?oc=5"
+        },
+        {
+          "title": "Poland says Russia tried to assassinate Ukrainian rapper twice",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGt3S3pPSmc3REtpQ0NRR3VpbDY0ZDRoNkF0V1pMcmNLUmpab2w3cUx4T2hoa0UyX05YLTh4ckZsTlJ6UnpySGFTUHhMN2Y1MjczZE1wdzd4NDhFbmp2b3VONHBaNk9CY0U5czNHZ09YQnZURkZteXM5bzFnSEdUdmZXU1lRVzdvc3RNRXRTVXV3aFZaREk2Q0ZPa0xUUzJDSnpRUkUwUdIBrAFBVV95cUxPYktDalVTajJJMndDT3MtakhWUGxMZmc0Tmk5bjlTVnNPTzJHbmFha2V0LW1JUk9IcEZEWmMyZUhXUGhHX3RxMnljRDFFUWRVOFdONXRERWo2QjQyd25IUlR5UmNyLVlCZGpBODNGZTNyS3ZvaTBDYmNQbm8wX3AwejI1cDIzUjBuVk1EeXNhQ1lkMW9jazRmRU9Ia2NXZW55WGFqN0xsN2x0QTgt?oc=5"
+        },
+        {
+          "title": "US intelligence chief defends Trump’s comments calling Putin his ‘friend’",
+          "published": "2026-11-23",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWJmUFZCYnNmSkFJV1oydnQ0LWpoTGN0TnpRUU1mTnVIWjNvc0dBM2JjeV9oNEcyQlZjNEdVNU5xalozblNheWJVOEdZRmg0amdySG1VNmRkVF9CNDlqTnJKZlViTFo5ekdkUWJzRWs1bnl0MG1uWkpZbEFpZDBfUWw1dk5JRWQ4VkRKMzRfS3BidjlxX2g4Uk9pWmlTY2ZtM1pvWDlGNnHSAa4BQVVfeXFMTTNCT3BmMFJCbnB6NXh1ZkZfY1ZkVjNLMmlkWUh4bGdySTZ2bUJzT2FXQlVFM2t6anVQYlNOMzkzSDdCZGpad0FQMWVTbFB6U1Qxb2lqV0lIeVVSRk9lLXVRSkFZQnc2ZzEydDAzaEZkM1h5Z3hVMld1UG05bGVNaFhRXy1ZUm5uMDZvQXpVbzJ0X1JOMjJPZGpINTVObTl4SW42UGpYbHRFTGxxQWNn?oc=5"
+        },
+        {
+          "title": "Russian vessel hit by suspected Ukrainian drone at Libya’s Benghazi port",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzU3ZEZYME5lS0ROc3NoTHNrNlpjVlUyd2xjVnRLREpzSWlZWXMyS1E3OTJMZmxZNHZJV1BpbGM1U045c3JTc2p2dlFTYTNTSU9qdnVZamZZN29zR0JBY3ZpYjZ0Z1FpVXc2cDViTFZRMHNwejhPcTBrUHVqdFhZZG5XTTFSYi1Yc3AxaVlLc09VcTdyVzdFaNIBngFBVV95cUxNZlFIcHE3SVRDUFdGeE9CTEgtM3I3T2o3OTBUZWlQaU5IbWhXNVY4NjVqQ2s2eEJLVTRlUXFXakFWdkc0T3ViME1EMUt5US1zejJPSkthWjVaejRkTExNOGJ3LURHWDB3dndjeDBBM0hyRWt6d05ESnE0Ul9BbzlzSXZLSS1MZHM2RUJ4ZjJaMVFZSmlWS3ZSMEgtR2RJdw?oc=5"
+        },
+        {
+          "title": "Russian cargo ship leaves Finland’s territorial waters after drone attack",
+          "published": "2026-11-22",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2NCaGF6MUxSRzUwVFhLTFAxUzR6bnU3TW5PSE9vQzRrRnk4Qnd3d0ZpQ1RMYk1wZEd3eHVla1lNOFhZTHktekYwZWJ2eElMaXRpamVCWWFrSEpUTVQxVjRpdHJ2WG9SSFp1aXVHTTBXUWVCdHFHTFJzc0I3Zks1dzZxNS1zWjhCTFhKR0tCM3RJdy1YLXJsTWhwSGhJUktORXJwaTBaQjHSAa4BQVVfeXFMTjJuTVlYMUFraG1VUWhHUXY5TTJiMF9SajVvX1lqLWNtOTRqaHNsei1OcUVuN1NuVU5ucDNoa2lZZFk3ZGkzRm1ybW50UllFcUZveEhIMDBnaG5pVmdzTktDeWpfejBrVk9kQ0NQV2pWNDBfcTJ0eHNfYTM0cUNaZjNTdVFWV3VWWWFEeS0wWDFMYTZrbHBMeEl5NzItRE1jRE5qZG5mdFJ5VUxoV3lB?oc=5"
+        }
+      ]
+    }
+  ]
+}
