@@ -41,17 +41,38 @@ if ! git pull --rebase; then
 fi
 
 say "Checking the model server..."
-# After a long idle time the 17 GB model must be read from the disk again, which can take 5 to 10 minutes,
-# and Ollama gives up on a single try after 5 minutes. Each try leaves more of the model in memory, so we
-# simply try again, patiently, and say what is happening.
-OK=0
-for TRY in 1 2 3 4 5 6 7 8; do
-  if "$PY" -m pipeline.common --ping; then OK=1; break; fi
-  say "The model is still loading from the disk (try $TRY of 8). This is normal after a long idle time. Trying again..."
-  sleep 5
-done
-if [ "$OK" != "1" ]; then
-  say "The model server did not answer after 8 tries. Is Ollama running? Start it (or Unsloth Studio) and double-click again."
+# After a long idle time the 17 GB model must be read from disk again. On this machine that cold
+# start takes about 7-8 minutes (measured 2026-12-05: 442 seconds), and Ollama's first answer can
+# take the whole time. Until now the icon printed nothing while it waited, so it looked frozen.
+# From now on we show the elapsed time every 15 seconds, so nobody has to guess or close the window.
+wait_for_model() {
+  local tries="${1:-2}" t el last log rcfile rc start
+  for t in $(seq 1 "$tries"); do
+    log="$(mktemp)"; rcfile="$(mktemp)"; rm -f "$rcfile"
+    # Run the real ping in the background and leave its exit code in rcfile when it is done.
+    ( timeout 1500 "$PY" -m pipeline.common --ping >"$log" 2>&1; echo $? >"$rcfile" ) &
+    start=$(date +%s); last=0
+    while [ ! -s "$rcfile" ]; do
+      sleep 5
+      [ -s "$rcfile" ] && break
+      el=$(( $(date +%s) - start ))
+      if [ $(( el - last )) -ge 15 ]; then
+        say "Still loading the model from disk… ${el}s elapsed (a cold start takes about 8 minutes). Please wait and do not close this window."
+        last=$el
+      fi
+    done
+    wait
+    rc="$(cat "$rcfile" 2>/dev/null || echo 1)"
+    if [ "$rc" = "0" ]; then rm -f "$log" "$rcfile"; return 0; fi
+    say "The model did not answer yet (attempt $t of $tries). $(tail -n 1 "$log" 2>/dev/null)"
+    rm -f "$log" "$rcfile"
+    sleep 5
+  done
+  return 1
+}
+
+if ! wait_for_model 2; then
+  say "The model server did not answer. Is Ollama running? Start it and double-click again."
   exit 1
 fi
 say "The model is ready."
