@@ -1,11 +1,11 @@
 {
   "schema_version": 5,
   "method": "text",
-  "crystal": 83,
-  "plain": 39,
-  "even": 38,
-  "judged_country_weeks": 160,
-  "badge": "The judge preferred Crystal Balls in 83 country-weeks, the plain forecast in 39, and called 38 even.",
+  "crystal": 104,
+  "plain": 45,
+  "even": 43,
+  "judged_country_weeks": 192,
+  "badge": "The judge preferred Crystal Balls in 104 country-weeks, the plain forecast in 45, and called 43 even.",
   "sentence": "The judge is a model reading in words, not a score. Every forecast and every verdict is in the repository, timestamped before the week began.",
   "per_round": [
     {
@@ -42,6 +42,13 @@
       "crystal": 15,
       "plain": 5,
       "even": 12
+    },
+    {
+      "graded_round": "2026-11-28",
+      "judged_in_round": "2026-12-05",
+      "crystal": 21,
+      "plain": 6,
+      "even": 5
     }
   ],
   "note": "The first judged country-weeks are a test on stored headlines: the 2026-10-24 forecasts were judged against the week of 2026-11-01."
