@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "round": "2026-12-05",
+  "code": "CA",
+  "name": "Canada",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-05",
+  "fetched_at": "2026-12-05T18:37:07+02:00",
+  "total_items": 100,
+  "sources": [
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "count": 18,
+      "relevant_before_cap": 18,
+      "filtered_out": 82,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Canada's Ivey PMI falls to four-month low in November",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1hHREx4Sjg5OVU4RXZiWm83SWFHSGFnSFZIUUIyUlFPM2F6ejVwbEhBSFNRNHh1MlQ3MkU3OUp4Szk5d2I5dWFrc2Jod2xaX0ZpaTBQWmlyYWZaWHdwem11VnZnc2hkVVRLcWtLX2VfT25RLTlXbnlta09GN2lnWXpmS2JwZVM5UG8xVWFRcTRHTldVTjNvSkNYR0ozUQ?oc=5"
+        },
+        {
+          "title": "Bank of Canada to raise interest rates on December 9 and again next year",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlJaN29UN09TT2hULUFIUnRBTXk1YkRPY0lNbDNEa01iVGRRWXlnMnoxbXM0cWNMckR0SlhrTm80ZTRWWVh1MzFJbTdRY0twVGthRmhqb0doWnBvaEdJcEF3UUM4MWZWekVpY01WcU1NTS1ieHZXZ09VQzFfYXFaRGV6LUstajlKeWxpY3htaXlTYXZ0TzdxbmpRd0ZNX0lfSFZN?oc=5"
+        },
+        {
+          "title": "Canada's economy swings back to job growth after three months of losses",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3NmRmRJOVZjRUxxLTRmZHJBZ2ItOVFFNmd5NWVkWEZEOWJTQVJRa1RpS3NsNHlQUXRWbFc4SlNlTjFjZWNhZVZwUENWVDV2cnhpZTh1VmhhVTMxY1BtcWF6c3VWcnNQRWRIbXJITDg1TGEwUUJUM1Q4ZXV4WG9IckdwRUd3VjF1eS1fNndGVFR0ekYxY0RfdUY1Y0hMRWx4Z2MwQldnM0NyaHZ5YWNhREZvdTQ0QQ?oc=5"
+        },
+        {
+          "title": "Canada's top banks RBC, TD record rare earnings miss",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2pNNXQ4dVliQmJPNDJLYzdNblRqQ2FXN1BrOUtaWjR4V28zaTNtUnY1dVRPNHcySll1andaeGxrVUhCeEo0Q3pUN2RSLXB2RDhrd1MwQ3R6VjhfbU9vMlNtMHpJZ0RmcUkwMjk5dF9WWmREQ0c2bU9DQXdHM19BV3ZxSmRpa1lHRW1FTDVTQl9aYzhJempHQg?oc=5"
+        },
+        {
+          "title": "Carney says Canada will miss environmental goals as climate change worsens",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXZSLVRnUUdiekVyZHRMbjQ5eGpxRExDeFAtQ1JFNk80YVNPN3pkYmNmdWFld0RkWXFNa2tqbDZhZlBsYWYzb2ZkaTRzSFo1c0RZLWQzMUNkUWw2ZkZRY3hVWHRSTEVaU1pRdE5KV0JqUzlrQmtsY1pnTkdjT0NONGZ5TG91UDFQSXc4ekFodF9uSTJ6MmhmNURxZzc3VEloUnE3bmRhUC1MWFJPVjBWUGluUklRRWNUZjJoSGs4V2ltV0ZVNjln?oc=5"
+        },
+        {
+          "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5"
+        },
+        {
+          "title": "Canadian dollar seen rebounding as fiscal spending boosts growth outlook",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmJoZlFmOC1nNmI2NTJJSFQ1S1JQcFZHS0hMRWpmbWJWdXJSQVVHLWxCX0hmRzZQZ3NFaXRBMjdoSEExSUl0VDRnbW1VQWlDWWhOU0VRSWRpVUhPX0NjNUJ6WThMNkloblAyUlpwMmZZNWFycGFRcXRJMUJlYVRJX0VxZEROZDUwaXhkMDZhdzJQUV9NNHNnVnMwNTE4S0k1aXRmN00yRDY2SHdZQjA2alR5eGs?oc=5"
+        },
+        {
+          "title": "Canada eyes G20 summit as window for US tariff deal, Globe and Mail says",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXM4S0ZhN1hWOTRGc1lWWEFGMFNURFFtTndyOGdVZzFMNXBJYkJNY19CNG1ZclhzMTRWLTBWVVVoVDBuaVVaR2pYY0F4anhOOV9Ga1JCMENySnVxeG5maVNvZld2SHZ3SWhVaTFOSEZvTjE5NUZfZGFhMkdjM1h6MWVwRDRra0FYNExKQm5yVW9ZcExWcnZWSlUzMTAzLVY5RGEtQw?oc=5"
+        },
+        {
+          "title": "EXCLUSIVE: Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVh2MTk2Q3lkMzdibTlabDl5al9HVm84b2NTaU9XRUJpTldtdDF6Q0REeEhwckJsaWZxUmxRcXNFYlR2WlNoR3Z2SGNMMEg4eXRBQURqVDhVX2hwa2x1NkQ2NUwxdE13WlBlTk5pQkc3bXlzYmYxU3BlRGtiUWlGdkhhc05odmx2cVNVZFhYRkVtSUNfM0RVWXpCZU9sN1pVZVpwMld4eHRna00zNS1BVkYxYkQ5UndIaGRSUEVaNldETUFUbVFEc1VR?oc=5"
+        },
+        {
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5"
+        },
+        {
+          "title": "Carney says hackers breached some Canadian government data",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0xCRU5MVDFxRDA0MGNxSkFmaW0zUUdMMlhkSDRZY1BrbkZKR3MteDhCVzV0M3Zxa2VUelJnTDQ5aWpqNm5KT05EcU1lTUJXSjU0YXBNYnV0QjgxOFFwcDVhUjVjamlwWEdScVBrZHZ3NTdtSl9pcWJNalZWWE1RZ1BUbm13OHJUYURnejE5ODJuZGlDWlFmek92dWR3TlV5UnFBa3dHZFFObmhwbGxrSw?oc=5"
+        },
+        {
+          "title": "Canada imposes sanctions on Russia's missile programme",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmlGNGtoMnBSRUgzRmVLX2xqdUlxMGtMcWdpbjVzS05laFpfeUZVc1R4MmxOWHRhQjVOSEVvNUctLWpYVEQ3bzJLc2hhaFViSjFjWTEySzJnemIzdERqMjNMM094MElpUE13RHZfODRVcTY4Y05fR21CTVpOQ2o5TlZtUVZsaUpocUh2bEo1Y0JTVUJaamxz?oc=5"
+        },
+        {
+          "title": "Canada's big banks expected to wrap year on soft note amid trade uncertainty, rate challenges",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFl1a3I1aGYwZWVMVVhFTE9oZWRYQjVfUzItb2xqUF9LYkZ2QmFGdy1ZSmRJdlZRVlBTd1BRRGRxaXpGRkk0MkZnbjNTVTJoN1FYc2ZrdUM4ajF2cTZGakc4MUgxSnZfdmVuTFFQMVBDTmFHSnpOa0ZraGpTQXZVNnpEVTJRMWt0QWJZWVpkYlJVbTJ6SF9BU2xVRWw4RVY1OGxkMkpWTDFhLXFEYXdXUDRwaEdqZGxSYkdSdHl3?oc=5"
+        },
+        {
+          "title": "Canadian factory PMI shows sector moving out of contraction in November",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmZOckNDTFk1SDBHUE1pOFlRWXJ6WkJXVkNEbVc3TmUzNWF6N3pITldjQ0lsdU40SXMxWEFwTS1aSWpwdjg2YUN4eWVkTzF3dHNiVHRFemlLenJrMWNRRFRhZjFUNWdFZHkwbDNuTDA5d1lsYTU1MmFnN3g4T3VpWEh0WE43MHlYOVloQzhTN1RqSUdpMWpxLUxUa3FPdFpBcjRMTUMtSnVOMzFsMEdYZmVzb0RzcnM?oc=5"
+        },
+        {
+          "title": "Carney says World Aquatics should be 'ashamed' of pulling 2027 events from Canada",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3ZCdk9tbEFDam5KMzE1cnN5VGNCbWlOSGsyYUJBUW5RdXgyOG1tX1lrSTYwNE40bmJtZnluMW1hMFZ6VVdxSHREMTJPZ1Z4b2ZsVF9SdlhDUVZxY0N0azVhaGdVMDRRNDE5R2xxbGFkTUt3VDM2WkJkblltRURNY1kwbE5tdHNwNVpVSW05VXhEODdTbVJZMVp4cWFMck92MFN6a0NnWExJS2Z5SDZIekhDZ24?oc=5"
+        },
+        {
+          "title": "Canada's third quarter GDP grows 2.2% led by government, business spending",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzEwUjNTWWZPVS0zd3VidlRrbWxjNHBadWRORVh4bzFOeG9zQUNUWG9BdnNFdlV0aE0zaXFLY2ZXdVFLTjZCMjQwQWNfb2YwUF9PR3ZuN0MtSndJeTdYVUZkakp4Mk00SEkwN0duZkdhalNheE9BZnpmb1FPT1RtZXVHTDdoOUlFMW1XQkdISzJIeXhZVnVRUUtTRWE5M3A4R0I0SnN3NnB2RW1CelNUbGVVdldwX1RDMDNpREpB?oc=5"
+        },
+        {
+          "title": "Canadian dollar extends monthly decline despite upbeat GDP data",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjVyNXQwTjNzVDJIcEZYdFQycE9iVlJHeG9jSDcwdEEzM0pGOEhlNXBVcFRnWnlqWjVNUFFsaTNCSml5OEJycHQ5NFMzWm41VnNZYVZXWmhkQzd5dG1DVHZyblFmdjZOSjNsWGljQXNGQ09Ob1gySXNHUTdDVFNaWm9JRHRQRk9DU21temhxNDJpamVaTHdQRFpCZ1VDdUsyNVAyQmV4Vk1oYnVVV3NsQ2NXYms?oc=5"
+        },
+        {
+          "title": "World Aquatics pulls two events from Canada over Russian and Belarusian entry curbs",
+          "published": "2026-11-29",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDl2V1FaeURtalpPQWpsa1d5b3p3Z1g4SHNGX1BnU2JDTG9ydjFGOFZBc3Q2TGhrMzdETUdBR3JrdjdjbzAyT2JSczRxamZPbjZIYlNjc1FrbHFzVHNfREVnaXgxU3FjOFpfNnhnRE01ZTNHQ0dHMnU5XzBwRGVBTTk1bXRSUFFveWNadVRZS3pqckpxVDljQ1hsZVNpcUhWM2piMGZKdS1CVC1ONUNXZVpOMXBHZl96?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "count": 10,
+      "relevant_before_cap": 10,
+      "filtered_out": 90,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Carney concedes Canada will miss its climate target and shifts to investment-led plan",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeERPVUJmZ0t4NWp1d0VycGpZWXIxSDhmTW1MUlV3dnRhWS1tbmZhTHM0MG9jVndWRE1GWXl5TkZ1SEJodnVIRndKSmFwaE9fTDhPNzFVbVhDeXk0c0dkdm5vbGx3TlFYMi00NXN0VzdXNUNFWDJ0MGsyUklkUnFJOE1ZcVJRU3I0ZDVaVTliZEJqUXZ0aEc3TA?oc=5"
+        },
+        {
+          "title": "Tampa Bay brings road win streak into game against Ottawa",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ3BJUW5rVFd1cEl5RHFJOUU3U3VSX0pFa0J0Z0lBdUhOU2NhcG42dzFEdlloRTlGaXFiUGYzV29DcUZqSnFES3A0dlNWV21vV1ZtS3oyYng5dS1IUFJlQ0E1N05mMGUtR243eVJWNEw4dlEwdlN2V0UzY1BUWkwtSGVOTWRaLXJrcFBRVnlqSkVoWjJzUDgzQ0VHTVByV21sRnYwdmUwM2RMT0xqbXdLX3dFS2hwa1VKNmVDTV93R19nVVlodUFZ?oc=5"
+        },
+        {
+          "title": "Olivia Smith scores and Canada heads to the W Championship final with 1-0 win over Mexico",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamF2bnZiQko0clpFczBJdEQ0OU0zbldLa2d5U05XX0Y0dEM2RllCR2cwUk1HRjBiUXRReXp3RzhHdUQySzFRVC1HeHdTYWhzWml1UjFaLWxKeTNHZlRoVjViMHl0NDJZUVo5WG1ReGdBU2xMbHEwYTVRVnItT0wwZzhrMXAyNnBwNEQxVFQ5OXlqZw?oc=5"
+        },
+        {
+          "title": "Trump’s threats have united Canada like never before, former prime ministers say",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQell1dUhrb3Fra1p4cUEyWmtVbm5tQnlOMi12SWJ6Wnhtc01SUTc2NHo2NW9ZUC1iNlBIbVpmXzBrN2wxYm5rVmU4RU5CeW5YZ3Q3Q0JZZEdVV0s4alVGSm9lWi1LODZMaXhVbXRtY3puaW5qc2U1UzU1Z2tybFU4bEVfSjJZTldJbXVNVURhUzVfY2pRekVZNHo4ZE0yZHRPbDdwQ1lTeEJWZ0Mt?oc=5"
+        },
+        {
+          "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnNLZTZxT0pKd3J2T0R1bVMybF9HYWt0RllmMmRsM0lFTi05ZUZqSF92TlhSWkt6dmZTTzFYQThTa2NmczhPRkNPNU14cVdhY0E0NHpCWXVwTDdTb3BJVjFaakhrRmV4YXBuWExYcGZ0ZFE4ck5URU0tRFZLdWZFRnFMczJsdTJJNEU0Y2llcWh5cU01RkRXNV9aRkdLRWJ0WXV0cXVpSEZ4Y21URTNfRWJXa01IYllISXExTzVqTXFzR1dVU0pFcA?oc=5"
+        },
+        {
+          "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5"
+        },
+        {
+          "title": "Anthem singer who got ‘O Canada’ lyrics wrong last week aces her second try",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFR2YzVCQ1hxQi1VdmFkMjNOck5uTy1ZSllsMWM0QWxfZzEwR2lqWGk3dFZ6bEdqTFRYMXJwVHd0cE5TeEx5MjBwNjJjLV9ySjRuN25IR1FRcWtqQzhfX0g4WWZraC13aWtfRG9QTy1nUnZ6YnlMUHZZckNVOGRHekpCTlFuU29SemVReTNlV1Y?oc=5"
+        },
+        {
+          "title": "Carney blasts 'shameful' World Aquatics' move to strip Canada of events over Russian athlete ban",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGtrbkhCc0pvZ1Jmcy1YWVZ1MHpVbkRHOWV2bGQ5aEp6WkFlVmRSZ1V2OTNHeFllLWY0MnFCOHcyblpGdnUyQlNlUzFyYW9nWUJCbjBXdmFKM3JVUEppMUJwdEZqTjNSNFpPcjl3OUJERDF4NGdVVm51UGRIcGVVUXRhRElVVUc4ZnNveHpscXJ3aGwxeDlJQlJNQVd6Zw?oc=5"
+        },
+        {
+          "title": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
+          "published": "2026-11-29",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkZzYmgyczlHMHo1NlhDSHJVU0ZXV3p0b0tkQWJCcEdaMVBDN2VEckN2NXY4N25SVHhLVElCQ2ZKY3BkdF9IM3FCU3ZQaWVnM2doNTRjemtwRHExMjVKZ19OYUpiSk1aaFhMSjZsNlJyUy00ZnlBV3JSRERpOEtwNzRsLWNyd01FZTZJS2FMSy1UZzhoUEZzLWlrQnFtQlZ0?oc=5"
+        },
+        {
+          "title": "Prosecutors ask for 25 years for Canadian man who sold products used by 93 people to kill themselves",
+          "published": "2026-11-28",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFlRemwwVjRCSWxINm9PY0lLdUZiZmFNNHloM0VrQTRSRE9qYjFBWmpRNkxBc01EeEtBMzFQYTRWdkxONFNQaXQ2X2F6aEtHZWxVVnl3VFpOSnBGMEt2T21jRVVjX25wd2RZM2hxWE1CbWNMbGZCMElFVnJQRWYyQThJRDdEMkUxUDQxcGRLdVdJUjBfN3NoMHJtSGJKMHY0SUozZ1JZSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "afp",
+      "name": "AFP",
+      "count": 4,
+      "relevant_before_cap": 4,
+      "filtered_out": 23,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Canada PM brings Trump impersonator on stage during press gala",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wWjc4bm5wZHF5d0NOcUFDN0FucGZtM1VJRnZIWWJBWnpWZU9UTUNrano5YlpwS3Q2MEZQanoxU2xzNHJDTHpJTm1ONA?oc=5"
+        },
+        {
+          "title": "CBC headline on Canadian property tax, migrants is fake",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OMEpaN3ZJVlJrTWtWdl9LaTc4MEwzNldCZlZ6clRZZ18tclRVWU9hRV9STFpmd3RzbldLYUVjdVBtWHVDMkQxRHN1dzlHQTdwRk1vZ0hJelE?oc=5"
+        },
+        {
+          "title": "Canada PM launches new climate plan, revises emissions targets",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcU5aSjdyVFhEb1lHWmlFbmlSekdGQnNKRWNpUjJNY0F6eWtISjNpdV9pR2hVeDRENTB0aUF5SEUxRG03OFIyYlFhdjI4X2dEM3BENnVqUnN5cGYtdTFZLVl4X2VySGhDZm54Y2pIelR2aWhzS2hGSnpGcDBwU1hpWGZrTFk1N1BZcktNOQ?oc=5"
+        },
+        {
+          "title": "Canada Supreme Court decision on Quebec secularism law misrepresented online",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ra1B3cWlQYUNidGU5NDNORnlyc0hwRW5TczFzTkFXUzZ6ODJGWmtKcUZZZGJjeU9ZX2ZLemZmWGdZdnh6d0ZjZWY4QnBzay1FLTlFcEZtbUg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "count": 3,
+      "relevant_before_cap": 3,
+      "filtered_out": 97,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Carney admits Canada will miss climate targets as major projects Bill C-39 passes in the House",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwaElXV3ZvX2wweGhNSlRxcXE2Y051VEtxZGNIaXFnUjdLQldVRm9yc1U0a1RzVHBXQ3VvSUFIck1oTmcwZGlQTnFoS1p6UnFnX2R2OU9MOURiTGs?oc=5"
+        },
+        {
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJYjF5RlVpZUNwTXI0OGQ5bHY3TTdQR3dyLWV4Q3ZIR0J6Z0RMeVFZMTNyd0ZYZGVBa05mQ3Y0SFRnOXZib0Z3WHVFZTBvbFA5UjY4NHdDVVk2MTg?oc=5"
+        },
+        {
+          "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSkdfekZ2RWgtVjBxYmlSZW41cUhRY1pUVF80cVMycE5Nd25fSXdjM1JpZnNYZEFkWkpKVzJ4eWlBRHlCUFZMV1FEaFNyN09rSWZRNFM5Z0lham8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "count": 1,
+      "relevant_before_cap": 1,
+      "filtered_out": 99,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Why a US aerospace company needs Canada to succeed",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOazZWS2ltU2pNVUkyQk50YXo4Uk1jc1k2R0RISDF5QjhkSENFejZNZ2NPVW5uSTBTZE9INVZvb3d3ZlZLT2xJV0I2ZzN2ODloRDNNNVBkUHFxeDVmMWxOMHg5YlUtTzZSUHJOa1VzUEZ1WDdLdVpFaDBlQmU2OWVEaDJUcWVCRHFVTmxpaw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "count": 3,
+      "relevant_before_cap": 3,
+      "filtered_out": 92,
+      "out_of_window": 5,
+      "items": [
+        {
+          "title": "Militants storm Canadian-run gold mine in Pakistan, Australians among hostages",
+          "published": "2026-12-05",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM24xUll6UVlLS2NjZU5JNlpuR0hLeW9RQWpCNXNsM0hvYWo2eThRc0JleTdGanBZdlZOZ2U4YURNdWFUUGdicWxORnVIOHV3YTAwQjM2Nk9LWjBmSENIazRfelJ6TmQ4MGU5X1k0WEswc3ZHSnhQTWk0c1A3ZGF5TjJyaEZDOU9GNGpiVjhvNWg0OFnSAZMBQVVfeXFMUHZtbFFHYlVKUHdhMWptN0tWX01QcHkzNEZjTXJpY01DdjRHUFg2NGhsZEZkSTh5V08yS191NWc1cnllU1pTaW92YUpMMnNFSnI3azE3TVVJcjRRZmlRU3YtV2RIMER3VkxrWE9sWkQzUVZBbGU3WmtlZEF2NnVUZFVKdXB4WHdJMFBobXlIb0dSMjhj?oc=5"
+        },
+        {
+          "title": "Canada: AI-linked cyberattacks target government networks",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSll0alNnaHhweFBuS0VLNWFmNFBRcnFwdl9wWi1jdzZXZTN6dHJZeEVRRzJsMExqMm9FMGRsR3NjbFJtT1RrWEl3V2t4dkc3S3BrOFg4cVFjc2R1cnhwZG91NzBjdE1fSzVJbHpOaGV1QUdxMEtJWXlhVTdtd2h1bnBIZDRicHFsYkZmT2ZQVFZyYVXSAZMBQVVfeXFMTjRFREpEcTBxbUdtVzM1bE9TM3RmbVdadnlxYkVERVVKV2hINE41aGZVaGVXRTAwek84b0RRQ1VnbHZPV2lPLS12eTBFQkdKTGZOV1JpeWlEYWYxMGdqNHVidkphRFdFX0JUVFlDdUs1TlVrT2hBTEdBU2s2cW13aEc3a0dtbGxWam1LLXAwenZBZVdj?oc=5"
+        },
+        {
+          "title": "Canada: AI-linked cyberattacks target government networks - DW.com",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHlHdlBJOUlDcXhpZkhuYTJGV2RhWHU0WnNCRU5kSW1FYjJxZldsTTdoNlBTNjF1blFTR3NETXhoM0cyazJYQ0ZSUEUyUmdtVk5Ld010VnFVbUlsLTNSa1YtQ3hIS0pPbUdybjNXaHBGZnNMQl9mYmlpNVpwOTM2T2FRLUhMcnBGSWhRa2QtN1pCQkI3NWYya0RCQVlvQ0xLY1Z3WUVLNGc5MUJjQjAxaGplRzRlMk9P?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tv5monde",
+      "name": "TV5Monde",
+      "count": 5,
+      "relevant_before_cap": 5,
+      "filtered_out": 93,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Le téléjournal de Radio-Canada",
+          "published": "2026-12-05",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVENXOUw3TkIycmtOdFN6ZEZSaE5GRm9ZN1ctTEpLaGxDdEI0WmozZVZzMDF4aWtUUlpzWG9Jb3F4Nmdnc3NweXE5cV9CcnluMTZ1SGNpSGU1V2l6MU01VS1ySXFsaENMN01qY2JLUERvNHpCV0VDYy0tWldXMmNZSWQ3dy11akRMNjFoQ2ZSaF9xZjBURzMzWlBDZ3dIek1zTTg4SzQwZWdPMkg4NzN0Z0FpT09hNEVkZHlQVF9B?oc=5"
+        },
+        {
+          "title": "Le téléjournal de Radio-Canada - EDITION DU 06/12/2026",
+          "published": "2026-12-05",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEtrTkx2TGt6cTZkZDYwMUsxQXBXSjVQZU9jLTlQb1VhR3kzU3p2aklmUWUwY2IwWWJnUk5Bc1VESmZFc2thc0tGWHdRQnZKMTBMTHp3Q0JCQzdpQlZNaFh4MWp0anI2dWF5cUdPYnBCTEN0NzRLRmxOY3pyaVhlQUVFWTBnRFA1YV9xZlM4X25MU29OUXZBeHRWZUFLZWNvWkI3NXlPd25WNnZSOWQyR096cWZZeFhaV0V1T1F4WUlkUzQ2WkpILQ?oc=5"
+        },
+        {
+          "title": "'On doit aussi être pragmatique': le Canada du Premier ministre Mark Carney revoit à la baisse ses ambitions climatiques",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVmY4WXEzQW95ZHQzZy14Yzl4VEQxaFNoeXpjZ0xmVl9ubEtPbDNBNGRIQUNiejgybWtkM0I0NTNud1hJV215UlRLTTQxbjNVNVlKdVJHdUQ5RHlWYlhWemprV3FWcVFIZUIyV3dybVlTeXpKUURRSlJmUFFRUFU3eG9NOEtyRjhKUlduQjBibjJXVHpESVdoU2haVU9uRngzcklHWEtVUTFXcDlsZWZVQXJHa01keFNIbXpwNUVjS3V1cHF3OGZKU1FTYnFuQklLZXNQM1RkdEVnY196Qng0enkyRkc4SVdBa0RuN2hjODRkMGJLUkppNFFsdw?oc=5"
+        },
+        {
+          "title": "VIDÉO. IA: le gouvernement canadien victime d'une cyberattaque",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS01UcFNWZk90NlJocEttVDRxa0F1THlIaWpEcEJZVlV3TlJSUEJTVE9SRWtFLUVQMHlKc3U3WUgwWUtuODdsRmZrLUFXMjZlRE1FRkZKVEVwZHlnWTBhak04UmFWS1hVblB3Y29HSzE1VU53M2c0QnR1amVjUjFoS1g1bi1BSjQxalMwWnhZZXYtd3VPU3FTVmVaLWJjS2ZfQ1ZKVFBfSUN0V1V5c1lBbGdZUEg?oc=5"
+        },
+        {
+          "title": "Canada: ce que l'on sait de la cyberattaque menée avec l’aide de l’IA contre les réseaux sociaux du gouvernement",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTXNxRzZwR0dOcGxiUGFFZ2xTa2JkUmZoSW9BTzNwNmMxSjRmSUpya3BrR003WGhyZ3BoX0lBbHVESS0xd25pclQtMXlGaTdBNW5nZlFqX0FvVk95c0JrNThoSnRhREU2S0FXWWhZQjU2YjYwR2x3R0JQVk9DTUdSaXE4S3UxTEMxRXB6ckRqTTBsZVA3NGhsalNuM1JFMEVoT3VfaUwzZU5xeGJqdXloU0Nkb180VzRUT1JKeTVCNi1fQTJzTGp4cWh3b2hiaTIwZERZZE5HSG04UnZnSUExQkpYWnZzZUo5ZjNwaTBnZnlhaGdic0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "count": 20,
+      "relevant_before_cap": 20,
+      "filtered_out": 80,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWxlRzU4eFhEa25YZ0dmdExLbEt6Qk42UlI2ZnhJRXpxVUdvSk9aVzFoeUV2aUF3TzctN1kxTDJfWnRwOTJucTRLOTV1YWZyckRRVEV1SkFkcmJObE1Ccng1cXBlUHRLc2N3SEwzUHo2YUw2eWpGeC0zTklRR1JoMVl4dGQ3akoxQXhiMnZwZFpYOTlFWDBQUFVUM2M1UWdiUlc1U1pucnl1LW80cVNoWnBZQQ?oc=5"
+        },
+        {
+          "title": "Canada Employment Up 23,900 in November, Jobless Rate Falls",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTRXYVhHOXd0ZmM1cHVxYkx5WjFMQlViSGM0NnB6dzVLdVlKUW51MnFlX3hRMW5DaFN5Z1dvbHh1NHktdmVYbzhaVldUTDdoQ2xfZ2s3bHFQa0REb3ZJcUtLZXFiWXpxUUttVF9CckVPdjlkX3BlZDlYRE5vb2tzbHNTRHYtNjNEbV9qSjI0eFRjTnBzUng5elQ2YmNGNFhYT2F6ajR6Vm90amcxMWc?oc=5"
+        },
+        {
+          "title": "Banker Bonus Pools Grow 14% as Canadian Firms Expand in US",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDNFTXU3M25NRGVyOUtSY3UtdlJZUUNrTk1zaW84VEVQMkhBcGhMN2N2X2MtZ0pNMzdxSnVhSnluZXdNU0RyTFNqX3k2M25LcjlXOUdqWE55U1FZZU1XX2NnS09peGxfa19CSFhuNHdvMFVzanpYUkpRLWVtZkVhc1Z5YWpvYklMcHBMVVU1LUJaVXpKUEFUX3RDS3VrVThoWGJIRXBSTUhfQ2hN?oc=5"
+        },
+        {
+          "title": "Carney’s Bill to Fast-Track Major Projects Passes House Despite Climate Backlash",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE9DR1BQckJkVGVMbVVVejRLbVNzamNwQ0U1S1BGRzNDZ3huckYwZkExZUE3UEpRSExwandqVW5WSnU2MG9LQ2k1TDBxZmVhOGlNT001Y2E3WG9tV2RIS0hMOWx4MXMyTTA2YVh2YlprMjVzZHRzSC1xckNSTlF3NU5hMnhMNnY4UXNCaGRIUm5NajBjSW9vcWpLcVNxZ1ZGdm8xa1NLTTA0d1BGbVFNMDRHTkI4SFhreTkwdUtIalotQWZjaFdtUmlhUQ?oc=5"
+        },
+        {
+          "title": "Bank of Canada’s New Forecast Model Risks Overstating Inflation, Economists Warn",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUJobGZ2RDlDbElEZkQ5NU1JYVNQOVBqeEZqdFotS3pKTWIwMldXRXhCRlFmb3BFT21JNjJxanJMN0s4RjBHc3pJbWV5N3VWUVhYSE1EUWJmZUNqYzdhNm1NR0xsMEd0dGFVVUdSR0lqSFdWSWxpNGRRNmczenY0akw2UmQtN0RlSy1IMlRnU01hbm9GVkwzdDBSXzhXRVZzc2FXcVMyTkE4UVVTSHVKTC15REdhdXZqMzJRV2FrYUY?oc=5"
+        },
+        {
+          "title": "Carney Drops 2030 Emissions Target in New Canada Climate Plan",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTJkejhFU3I0ZGY5RE9hck41OGFiNVlLYVp3ejYzRmxkSk0xY3lBdjF5TGZxSmdRTnRlbi13R2RnQzl3RUZaWU9POExYeDhWc1AtS1FoeVdHRGtsaDhZRFIyNlRLbUhJSzFVWEx3M0FjWUhDT2doOVRMUy1aRHpiYWkyeHV4VjBBRVFqNlptSGVNdGxYa24zelo4allCSWg5Q2w2R0R2anJZZEVOZEE2N0VkX1FpMGJvRk13MkVBY0Q?oc=5"
+        },
+        {
+          "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzQxZU0wa3VYZTNxNDZoNGxxTVdzTmI3djlWODVKdzNLNjZwdU8zRThMQlQ2ZnFEVjdKM2lFWFZVLVQwUDEzS21xQUt3X3ZoLUtFS3ZwQzhNNDJyNTBpNDlENnE1ODh5SE1jcDM1VGIwRHBqaFZoY2JJbnowVmhGSnBoUjcyeUIxOGRKR203NGxyVVlna2djWUYxZ05McHVVQ3RRZWNoekRtamhibXdxZjZHZw?oc=5"
+        },
+        {
+          "title": "Key Ingredient for Canada Pipelines Climbs to Costly Premium",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3liRUxBS29LZXp1OE0tX2MyNkhzb1E4cl9pcmp3Ym9TOEx0dFc0Tm90OFRiS1N4VlRKZFlDVl9YUmlybGo1Wmlzd2hxa3lqVW1iMThteGR3RzVMMXVZX3R5eURLSFRJTm9ENl92Um1zaWpBVEtCVVMwMkZxNFgtODdJOHI2M205SUdSeFVsNjg2VUd5SWhHOEpsSGo2cUJITjN3eGRQeHNFZGNXM2ZmbQ?oc=5"
+        },
+        {
+          "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYk52bXp3d1pvTGhueEpBZHlWZml4MjloLWwxNlNMZUJsaXhQUG1oWllwN0xSZ1NPT2JCbnM1RUlNcVh2V2w1bnpmVzc4RWV6Mm56ZV9Ud1lhaC1aTHhaY2FzR2xSLVZPYzQxZmRmUHlPTGk3UXQ2X2IxQkJFNHQydUp5ZURhem9WV3pvcVliZzVmNVJGS2tpbVl4ZVAxSmRLV1FER1ZVcGdwWmVSN2J4eGg3QTM2MHV3SXRUSUVB?oc=5"
+        },
+        {
+          "title": "Greer Says G-20 Is a Window for Trade Pacts with Canada, Mexico",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa01VcFhsWDJGRmNLS3VnWEl5RkRMOG5yclhOazR3Q0w1ak5LWHdMNFhTTnhTLWJDOENORGxJSXBLZDJSYURwa0xnSFZQbm4ya0dvT3o4RFoweTg3WUJ5VGRLSG01MmZsMHdzUXRGcFUzOWdZUHZyVmNWWEthRmhFc1A4QUcxaXk1ZG5QM1NPOVJrallvdEF3N2lWbUtrbWRHVHhrX3JBS0dHZUV4QVlGX3hZZw?oc=5"
+        },
+        {
+          "title": "Carney’s Deficit Plan to Boost Investment Wins Praise From Poloz",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlJEUDg1VkwtQjZOSFl1ejVDc0VtSzFFNFhmRjNjajNDa0ZYRmdPUHZVVDRQODV5MVNsRU51WVpJb25tZi1SRWQxM21BSHViRGVyekNRSm54V2U3SEpvVzBEMkN3NmNxQ1FwNTRzU3RaZlpmejNwbW5adDZERmNvTGtXMWUtVWQ0bzVoT1JlbThqbmxMUUM1TVNHVnJDSll2SVVxNkZQazI4YjFRUlBPa2VtcjFFQQ?oc=5"
+        },
+        {
+          "title": "Wall Street Veterans Lean on AI for Canadian Infor’s Global Push",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTS1NcUIwQ29jVnNLMVB2a1QydFljMUFheDR1MkVhajNPN0hBWGRlRy1HZmhPTTJ4am9IcE5wbzZULTFqd2xtZXZGWnI3SVNkeXkwNEZUeFFvTWhxdDhfQWJyV0ZZRGlTMTRybGNXa2RPOGMtQXBPaGZmUkZ0MjQ1aTM4VGxzVE1VdFczQzlJdUdGT1NfQkhFc0V6X2NmWE9jYzFkZnBLbkdZNlNkVkJydjl6OE9yQQ?oc=5"
+        },
+        {
+          "title": "Rushing US Trade Deal Could Hurt Canada, Ex-Trade Chief Warns",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnZGZkt3WEhXZ0xoRGdqTzNXWUNtMTV0NkNld0pUZ2MteVVWRExWVTNFa1MzQnZ2QUNVRDlaYU1OYXkyeS1maUx4TTRSb19CWjY2QWdxTjl1WDFEcGVIbmhxXzhWMW1ZMU5LdGIxdUlvbmxSYkdzODNoZDBfcEVzNzJpclFMOUVUdG1WMEkxeDNIWjFjT1VSSi1lWlAwQm03eGt2ZTZlblNLdkFoelVIaA?oc=5"
+        },
+        {
+          "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjZOZGs4QjVPZGJuTmRUd1V1V08xajBSbUk2SjlQdHZhZDRXdXJYeksxcUhVQk5NeVhUT1N6SC05RklFYVJfRTRoSjJ0ODRSZC1FN0NmTEJSTmdmU1NUMllzOHRNbTN4VDJGa1lSeU1XRFp1RThuaE5oa3NVVlVpbVVrNXBNdExpbE9BWUZBSXp4RkxHR01qSFdnSTRmOFZXOWJvWEFEY0N2NUNYaVpWc2o4czlNUQ?oc=5"
+        },
+        {
+          "title": "Trump’s Keystone XL Oil Pipeline Revival Dream is Up to the US, Canada Says",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSUkzcEV4SmRtWjBLdGNKbjk4Q3VwVzJ2RnJqRFFGX2NmeVAwZE5Pa2RPM2I0QjFrdjd2ay1NXzYzOG1WYWZrejlDNWtMSWJScXAzQTBwYkNObEFZd1prLWxqQUNvcHdUWGVlaUIzRTJHek55VEpYUVBUWTNwcFRmZ0JyUFpRZkVjd01pdkZBWGhFZVhVdVdQNUN2cGN3bHNSLTY1YjBiV2ozalBaZk5LZm5pdVlGbHAxNTlGYTVJNTlvYmc?oc=5"
+        },
+        {
+          "title": "Air Canada Enters Language Pact After Ex-CEO’s French Fiasco",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc1VOOG5vb2s4RUVLMFZPUW1yNmdqQm9vOGdaRk1kOExXdUNIR20xd2lXWlhBSjE0Z2VPQlpaY1Fpc1JMbjlqVzZXMElpTmFsLVl0VFZLRmROR2oyS2xwWnlQUnZLWlFMemUtdUY1dXhnR0U4UGxOYVJtSWg1NElTSXEtN1pyQkd4ZThBZnh0R0pldHZ1RElhMXUyRlhNcWNwQXFvSG5DSzlpRUtVcjdqNQ?oc=5"
+        },
+        {
+          "title": "Canada’s Kepler Raises $430 Million to Build Out Satellite Infrastructure",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3p3aGFUVnBFQ1hfc2E2LUhWdEQ5MDlMZUpHUDJ6YVJHeHFMN1BDaEx3d3dCN3U4U0d5NGZ1akNKcWhxaklkN0pZTHJEZVJhR3UzMXZqbTQ3OWxsV1duck55SDR4UWNrREhCWmtEX29FSElpUTN2Q1NUMG9CcVF6SXdibVAzUFIxekNIRFp6Umx0c09ORUxHb016R0k4bzhkb0tuUGZvNHNiS1RDcjZzS1NqWnhOWTJUS2pMQ3FiZHE?oc=5"
+        },
+        {
+          "title": "Air Canada, Amazon, Walmart Say They Oppose Surveillance Pricing",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWRsa3Y1S29CTm5FWFdPYjQtUmV1THRiZVJQUUEyV0RkMklxb2pacVRNN18tX1F5TV9YSkF1dUdlM2l5UmFHQzBKbmVTYTFiREdERHV6Sk5oZFZOelY4U3ljSVdFMlAzckJzWVRLdWRONzlDYlpkMEVDaDgtb3RsWDVQZXZZeDdnUUJ3S0h5dG54VVFGUktUOTZqbzdMNlkwQk9RUkk2LXQyXzlqY1h3bWRXMA?oc=5"
+        },
+        {
+          "title": "Canada Economy Grew 2.2% in Third Quarter, Beating Expectations",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUtRX3JMWlhZSjF2NjVFd2JUWkpEX2R4OW45WDQ1OUh0Mm8zOC1sbDRJcURWaGc5OENEUkQzSkFwUFR1XzdWcVZTdno2eVZHb1ZOdFJNckxiNS1SZUFXMlNPNkhTM2VqX2xhQm9OSWh0enNFOVMyN0NDNVYzZGVsZU5jaUowOXFEcVBaNGo0VHZqXzV2RVJxREVmZGUtd1huN1NRdEFaZnViMm1LSHZ5c1ln?oc=5"
+        },
+        {
+          "title": "Canada Moves Ahead With Defense Bank Despite Slow Recruitment",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTBkaWNMalJ6QlpxWFBuRWJkTjZXUHJSekdxa01kcl83d0FzVEFXOHZjNDlXTFhjdnpSY2I3U3Z1VU1aclJySmpEMjk0em9CX0VUaVloUFB3aF9TMG4wYU9XRHBUZWoxeGZ1cXBTdUwtZk14a21tTmFMcWFVYkxYWmx5LTlkN3FBS1BZdW5vX0EzMEo3REIyb0VmUGQ2MzJMdUFXTXdaVVpRdlRwMEpNZGFYZWpoaTlyUGpRbEFGeHN1MFp1cHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "wsj",
+      "name": "Wall Street Journal",
+      "count": 12,
+      "relevant_before_cap": 12,
+      "filtered_out": 88,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Canada’s Big Banks Set to Round Out Strong Year",
+          "published": "2026-12-05",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd05NMkV4Y2lJYzBsSGg3RFFOYVhXVFh1LUR6eDM3bkhYVTlIQnJBQzdzajVReEtTelYwNDJOVzNoZzFWYUdZZGhvNkpmZFdFdXpOQk4wRlNOODVuRmNqYThsTWZzdDk2OTVwTmx1NFF4UWJZNElPOXlWb0RXV0xzUTRQbWRKTFhFTTdLU2dDMkF3WkttMWVjRFhIMGpWc3Q1?oc=5"
+        },
+        {
+          "title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2R4UmVha20yV05KRG55N1pLczg1OFVhdDJHMVEzLTFLMmZLZ0ZjeHd0LTJVX2xlVDdSaldvT1hUVVVuWUwyU19paEZSVVNWUF8xMHNnaEQ2SHdTd1F0MXBVRDJQWGhqSHNJS29scjB2SG5OV1hIWVNleFBEZmVzSk9kdWFhMHdCd3dva0NZeDdtdw?oc=5"
+        },
+        {
+          "title": "Canada Unemployment Rate Drops to 6.4% in November",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlNRZUF1dk52MUJFUXQzcl84UEh0QW5NX0dhem9ZR1gyYW5CaXN0S1lMN3NkdmhrRmhTU2Y0SDh4S0ZRbDRWc1pRel9FNjV1dU5HZE5GX1BnR1g0Um04SV9IOU5yZnZPT2g3YkxONnpsRk9VS2MteGZjUEtNbDlLeE80ZS1xNkJzSmQ1X3BGOW1RZC1hbWc?oc=5"
+        },
+        {
+          "title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVdiSFVMOXhBUWExSjBlRk10OXdtVHI5YXZsRkFvdnB0TlJIcmJqa0YyVXR6Mzh4V01xcjZ5a1NCQXQtSDZ0Q005Y20wU05YVk5kLURDVkdkWTBGTXRjOU0zd3ZGd2U2V1pLU25pUWF6OFhRYWVlcmEzWXB5bzBSdzNlalNRQmEtal8zaW5aOHB2T3RmMWxHZ0F4TlJWd1Y3aThITFNzTkZMaGtYLV9TcXlkTDA?oc=5"
+        },
+        {
+          "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1BfSXRtOS1DZEkxdFRYS0o5d1BZQ0lsaTRRdllRaUZPVVhSeHdfYTk0QnFoaGJ5X3NnU1RpbzN3b2taUHdJaUpVLWpaOTZscnNaWThFYVZqUFdaQXFUMmtCSDh1WW42a1hVcFhnS3NPX2xZeGtOaHdBbFVha1I5UG1iV2c3NFRjOUcwRHJYS3pRMktORnNsN3lyaGJLOFZtQnNiVTF3eWc0VW5OTE1HMm1md2lJUUtnYjhVaQ?oc=5"
+        },
+        {
+          "title": "Canada Services PMI Weakens in November, Sixth Month Running in Contraction",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWEJyM3hlaEl3STRSRmljSE9tNFhHUUtQSFRCTkRDcFhYS3dkUG53bHZKd2hwdTY3bllMaXdJNHMtb3UwX0FHaWNhVnJBMTRFYjE5eWxsYW52d3hOVzc5eU9TZkxGSEJLNlF6RXN0UEFOcnJfYkZfOWN6RUVHWnpRakk0cktjekI5V1hBaXRyVHlpcU00NlpMVG0temlMUS05bi1IQWQwLUxlX2UtdXFISlBrNHJTTzBaZ3k4QmRjUWc4Z0hmeVQ3S2NST0FBbXdfOFBv?oc=5"
+        },
+        {
+          "title": "Green Canada Uranium Corp. (GCUC) Stock Price Today",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91eklYeWF5Y1A4MHE4dU1PTzJrLVJmNmhsUXdxak96dmZrM2pUaFlVclVKRmNzaXpQRk42WGFkd2dsLUd0N01UZ0xzd09rVFNtdDJ4RnZiUHEyQQ?oc=5"
+        },
+        {
+          "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUm1jcGNQc1dadE0tMlZVekE5SXVpcGZPaUxtUFI2eUIyUFVvRHI3Uk5XVmFxTlR2aVZNSzNidUh4MlpRQnp4dmc3RGlSWC0zb1FBWWtVSzcxemRqa3dWb1BBQ19EVXBtX3VOWW9OZFJ2Vk92N3lwc3ZDRmVnNDhReExnYk8zd0k4ZzRjcGVIMmNCWUFmWHFIUnlyUmEzMUk5X01YZFVUNnB3ZUlMa21lSjNXSnJ5cEZZVzF2eA?oc=5"
+        },
+        {
+          "title": "Canada Manufacturing PMI Ticks Up in November as Conditions Remain Soft",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblEyc0VVbFhiNzEtOEwwSVhXNjB4bFZZNEF6M3BaNzB1R0VzSGotMGo1aXZCbk14OW9tSjJMQzJhQWJPRmpQdUVrQmdQUzdmelIxdWpPaGxDOENnNGkyMU9STHN0NzExbGJiblhkb1lxekk4Rk8yOXB4UVBfSDhUem1rME9PNlluZ3pBZ1QtV1pmeGh2MUkxWTg3OXpTYmRjNXotR1pDZlFWc0tv?oc=5"
+        },
+        {
+          "title": "A&W Food Services of Canada Inc. (AWFDF) Stock Price Today - The Wall Street Journal",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0SGJsamtuMy1DdlRRUVpZTG5xbXRjdXRTUW5xVjFZS2hkWTJsZlBSQ1lsNXNzVVE0OWswdnM2Mi16bjB5OGJXQmZlcHVONEQ5SUUzNGF3?oc=5"
+        },
+        {
+          "title": "Canada’s Economy Grows Stronger-Than-Expected 2.2%",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWZfcm1iMzBVUi14cjBLSXY0SmdBTU9XVUhaSzF5SHBHUmREdFZrVDYxeWtlck1Xd0Ywc0NIcDJNRkVtSWZkWFc2Tmd6cVU3SUl1RUFFVXhzN2N0c1lmelJnVU43VldKVGpLNU4zMkJqS2VFTnJNRDlEQXEwdjYyWkFJRUNkVGdqQUtUdjRwcTZ5aWFySnl2NmszY1ExeW5BRldN?oc=5"
+        },
+        {
+          "title": "Is Canada Taking Terrorism Seriously?",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemhfRS0yRHBmQ1hjRlA5SUhOZjdjZ2l0ZWJfQzFTekwzY3UzY0pXaEFUbGNCOEtIQ2poTXVNNG5JNUJ2RVZrczRUZV9XQlJoNWN1R20zZ2JjMHBZaW5NMXkycVpsNzU3Y2E2anppRnpfQTJGOFZ3bkp3c3U0TkdaWFhiZGlPOG5hOTVUaFVyMHp5c0xFRUJUcVJwdWtUVEVi?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "count": 20,
+      "relevant_before_cap": 20,
+      "filtered_out": 79,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "HLS Therapeutics Announces Health Canada Approval of NEXLIZET® for the Reduction of LDL-Cholesterol and the Prevention of Cardiovascular Events – Company Announcement - FT.com",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGUtN0xpczM1dUNmRng3Mjl3VjBLVVN5WWl5akMxQUo1OHZtNGFpMFdtbi1PajlpQzBndEtSejJBcm00Y0NCcDZDc0JaaWcxQUlMWGFjRi1BZGVodTZpdDRVUnV5VzcxOTMxSFR0OW9sS2tMR21wYmZFN0F3dHd5V1puN1NQZW5hd3VLSjJIc0FpMmgtSXc?oc=5"
+        },
+        {
+          "title": "Cereno Scientific Strengthens Patent Protection for Drug Candidate CS1 in Canada – Company Announcement",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnFSV2RNOHZwcy0wbFFkam9lS2g4UDBXbEdzaHhzTFN2UXN1Z2VLMG0xQnZscFAxbnFQS0Vud05NQjQ4aHJtRk9Vd3gwb0dyUjYxcGpYcFB2NC1IalFsZGItMzZVUXFwbGlhWExHMFhfRUVwcjYzSXJLN01EVUdwb09SZWtYc3FnY2h3X0tqNzhxQVpwV0xsSnZnWGQzMnhIZGtXckdFTU9EMFF5VzRNeGpoaTZLRXZJc1Fn?oc=5"
+        },
+        {
+          "title": "Klarna Brings Flexible Payments to Nintendo Store in the U.S. and Canada – Company Announcement",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3g2ZjRrX3VfY25QcTczY3BxZHVheGpJY0hmd0RMdDlJSlFoeE1fY3hiRUtYSHZvY3dwUUZoX2prWGxMckp1TVZBV3RqdW5iandvM1QwWUtFaDFHMDBRMVdzRWpPenhPeHZGeDV5WDhKZmFTa01xdTRDSFVBZVlGUzhnRnp6S1hTc21Xal9hMnZsU0hwWXZxTjFpNVpZME85ejZZY3dB?oc=5"
+        },
+        {
+          "title": "National Bank of Canada reports its Fourth Quarter and 2026 Annual Results and raises its quarterly dividend by 11 cents to $1.43 per share – Company Announcement - FT.com",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMy1oTFpZTE50OVNoRktKZDZQd2RCbjNST3Z6VGRSMXpOLWFPYnV0a01YOTBXT3MxOTZhWTVxTk5LMTBEdGFobUlERHJGY0RGeG5OUzFMeWV4c3JRUGFjSjJrb0U5ZnlXbjRKalhwbGQ4eGM2Y2pOSTNaTmY3bzdmcFIwZUdoczdZR1U1bWRWbnJBLWM4Snc?oc=5"
+        },
+        {
+          "title": "ROYAL BANK OF CANADA REPORTS FOURTH QUARTER AND 2026 RESULTS – Company Announcement",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaklob3J4cWNsVVVlV0U3Vl94Rkp6VW1OTExZU093Q2JSVGJtcTlibFkyY29lZFRpYUlqRVBmazhBNzJYbnpNcEtMQ21xQy1BTXFSWnBlYVhYbHhxeldWVWlOSk1pbGcwZ0ZmYVMtcFVNTG9hYWtERFVSbHBRNTFHeWpZRk5JeFNTbjNWY2RRMVh4S2FnU2c?oc=5"
+        },
+        {
+          "title": "Entain: Canada vs. the US: Two sides of the post-World Cup soccer surge – Company Announcement",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlVvN1FwcWlzNGRPd3Y2c2ZibW5rNzh3dzdZYWd3V0laczlNMVhFN1h1OEgtN3l5QWptNEtQTWZGVmhpOTdWQWZWdDFscEVGeVNNdC1KY09udW9ZRzRDZjJLYm93dTdKTTRZMkhySkdKY3lXTzFQemFCSzVwbjBUcXJuNm5uQWUwYndCbDJiWS1pX3RPTzd4VQ?oc=5"
+        },
+        {
+          "title": "Canada's Multifamily Vacancy Expected to Reach 5.3% in 2027 as New Supply Outpaces Demand",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFBjZFhWb2Z1TzBIUDh3VHpSd2QzcEdLdm9tbmFCNTRSeHhhWEUyTkhNYTI2dHR3X2d0Vk1yei05ei1zY2Q2aGdLVjNjdWxxaFJEVGtlNm9GaTA0SExSdWxQUk1OSkhTNkRtVms4eTNDVUVfWld4TV8wUmJjWGtveFZDemZ4ZktfOE9jQkVNTHJjSXJ5VHg4cHZON25GU1d0ZVVDd3h3?oc=5"
+        },
+        {
+          "title": "Royal Bank of Canada declares dividends – Company Announcement",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOVV3ZTc1ZkZfLUNTdUl3ay1HZGVGeXVHZ0pGel81U0JUXzEzWmJPbkw1dURSMzFwWC12LS1SbTBKZWZJZnRuZTE5TkJscDAyVFRvUW1NR3FWZS1Ec3NHRnc1cGpnMVR4OGUtMlBRaUpvSHhwcVdaSWJBTDlDR2F0bG1JdGVQOGZYVFNLUmJSMjJGZ2FNQXc?oc=5"
+        },
+        {
+          "title": "Grande Prairie Police Service Becomes First Agency in Canada to Adopt Axon Records – Company Announcement",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnJ2Q1dRbnlpX3BIUUFaT1A2aURCX1lqbTdYd0xBUmNJMDVPNXhoZ3ZDTmp4NWp4Z2VyQzFCMFI4bk9OT1huUWk3aE1VM01WMW8zeDlLdXlZOGtQbTlGRkpEMXk5aTRuN2JPRlNWS0JkX3JRTENWdWlhaWdBWDRyeEJ5eE1MVmh6THhkc2dqWGx4TEg5SXQwUw?oc=5"
+        },
+        {
+          "title": "OSSIAM IRL ICAV - Ossiam Bloomberg Canada PAB UCITS ETF 1A EUR Acc, OP8E:FRA summary",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrZVdGSGNRMkFwb3A1aS1uMlN4RWZDdmVOWVFOczIwMjItTFFvX0R0OHpQaFZKSjF0Z0FnR3lnYmpkTHAxcFRNQWtFajNZVjFVSDlYNV9vTGRQems4ZFd6R3ZMakd2WjA1UGNrN0dB?oc=5"
+        },
+        {
+          "title": "Pediatric care that travels with you: Manulife becomes first insurer in Canada to bring KixCare to travel insurance",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXdZTzNiTkRYckxudVNBajk1SC1URno1X1piMEstN1hPdGJjaEZVeFNCeE96WlBtZTdYUHFQUDhRd1Rycm5kZHJvNzhUYlF1Wi11eGxBTTFGenhpa2k4X2QxZ1AwSzdnaVlGdTQxelJLM1lkcE5PMzYxcEpncDBlTTQxZnFHMWp4SU1NSnpxZFE4R0F3M1E?oc=5"
+        },
+        {
+          "title": "Canada's Economy Grew 0.5% in Q3 as Bank Results Week Gets Underway – Company Announcement",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjNpRHhMcTUzU1JuWDN4aU0waDR1TUQ2RWJwM3RBNllUbDFTZUgxNXJMVUpLVnJQNExXYzBKRl9YQTVTbGI3bDhjNmRLYTZ0V0kwcFdtU3ptRUNmZVFnTGJGcWNhSTN3Ty1jQ0xZNWFwb01hVkRDeUh5QlhrWllFT2dzTFlzNnEwTThCTW9Nbjk2ZFR3UjRFRg?oc=5"
+        },
+        {
+          "title": "GSK's AREXVY expands RSV protection to Canadian adults aged 18-59 at increased risk of RSV disease",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOXVXbXRjUDZtQThiYkhRWnFqZkFnRjdXNDVGMzU2aG1Ua2NFZ19UOF9xQnNuYVB5TXMxaXA0Q3lTdThmbFNxUExER0NWVUlEQU0yVGZ5ZDBpdHlxVm4zU0g3LWcybDd6bWFYM3drMXNZLWFsTUdOV2x1T1hiZzVEdzFpRGZzRnhrbHhfZ3BlT0R5SFZqdUE?oc=5"
+        },
+        {
+          "title": "Tangerine is reimagining wealth for Canadians, ending the compromise between DIY tools and human advice",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1BHejIzUDVwdVRzNnE0VkktZFFab1FoRF9oSEhoXzB6V2EyeWF2V1RqOTdPRWJiQzVzTWJ6SDdiOGxaeUQ0S0VSOW1VbWNNTHVDLXd1dXdaOE9pUE50U1RvWloxREU1WFoxamo4TE0zNHYwb3VLbkVhRU1BV25yZTE1NFlSS3YzdDNFdEM1TDhPbmRPamc?oc=5"
+        },
+        {
+          "title": "Worthwhile Canadian core inflation initiative",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hVEFPOVVDTjFxckF0cHNPWU54dUp4MGxEMmEzYkFGVWR5Y2pvb2gySklTS29YdG1ReFhWU3hsVWw1cGp5VXk5YlJvRDExVlB5WWl6SFB0WHhsX1RMZXpzSVVnZXV4U3hacnNpWHRhWXY?oc=5"
+        },
+        {
+          "title": "Apotex launches RANVU™, Canada's first ranibizumab biosimilar available in vial and pre-filled syringe formats",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdWFEX1JmOWZHR3ozWW9mblotaGYyUDRlMnBzejU1a1pXUGVyWWJPbmFtNGtGYXZqUWYxMV90VmJmWW82OVpHVWQweGlhc0ViYVpydlg5WmN3N0JiRFdpbW9ITVlTenlwYTFwejlqLVVUbFktMHFTOVFEZ18tUFZwZHF3ZEhsdENiRWRONjd5aXdrZ2ZQeEE?oc=5"
+        },
+        {
+          "title": "Redwire's Ontario Facility Qualifies for Canada's Defence Drone Initiative Marketplace, Bringing Combat Proven UAS Experience from Ukraine – Company Announcement - FT.com",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS2xLRUppZ0YwZ0tjRHRKRWFTbm43T2s2WGJwWGVhRk1vMVpCYXh1c3RMZ1NtMGc4MWN3QV9SbnJaZ2doWDQ4OTlUYmVLMFA0YmQ0X3lEZlZlemhuX245ekdaSHp5Nk5JMmFFdVZYOEMwY21HY3ZBb0FWNno3XzlZTzRrdlNNaW1FblRyUlZ1RjRTb1hSMUFheUZwQ0tJXzNxY1c2SWt3?oc=5"
+        },
+        {
+          "title": "VICI Properties Inc. Closes on Previously Announced Lease Agreement With Highfield Related to Century Mile and Century Downs in Alberta, Canada – Company Announcement - FT.com",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWNxNGY4eXo4ZmQ2MjRZOFcyZUdXaVB4WjlDeE8tNDlMNWJkdnZTdHo3RU82OHUyeDIxdUJVVjRzM3JfeHVULU5Vb3FIcVJLRldvaGRQUm00ZHhWSXI5Z1JDTnVyWXBVS3A4M0pmMmtIQTYzLVdqRGY2TzJBeS1PRG5yWEdxdnctZ180VHV2Zm5hUzZvOExJSk1EZ2hYX3VQbm94OHZB?oc=5"
+        },
+        {
+          "title": "Century Casinos, Inc. Closes Previously Announced Sale of Century Mile and Century Downs Racetracks in Alberta, Canada – Company Announcement - FT.com",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3ltOEwybXMwN3ByeGtsS3NvM1B1Z05CUzFIRy1TQmd2UjV3bl9GaExFZ3dxU0xXRVZDSGE0bEVVYmo3LUFqZzkxVHEzcGE2S2F0akxwZDN5ckRCVEUwYlFoVzI5b3llVDJickVPc2E0MFo2VG12M2JRcnUtSEpXeDR4VThpbGpncXFYdVp0NnZJckVQQUE?oc=5"
+        },
+        {
+          "title": "Canadian Investment Regulatory Organization Trade Resumption - FWTC – Company Announcement",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN0pyRmJ4RFViQWROVmkzSmFpeHJZWWZ2ajAtd0VLbjFUNWZsLUZyNlFXZTBHaXZfV3M4ZWVLQTRpS1JtLVZ1Y0UtelJXc2RhMGI0VGxjaHVOZEp4TDVLYnFHUlh6U1ZFT1oyU1lxU1pmc3UtVXlYYWlHQm1LR290ZXVIMXpXM29kejhYUDl5SmgtWE0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 31,
+      "out_of_window": 0,
+      "items": []
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "count": 4,
+      "relevant_before_cap": 4,
+      "filtered_out": 96,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUFXSWRBT2lINHFUSV9oaWZtY3pmRzJzMGRPNWg2d1VJdTB6SDd4cnBXNnNiV2NocUJUNGNKTUp6cDlJZ1VLR3hzWVpqclFzNTdKVF9vV29ndWU1cENYMjBZRmd1WkVBVDNXNVBidmR0U1otZm1oQVRmOXoySUl0V3JsSVIwbDh5SkNSdElLeC1RbV9sa2Vaam9CWi1kTmM0S01EQVJSRUtEVktJWm02WXRLay3SAboBQVVfeXFMTnY1a1ROYnVRaUJac1phQVM1VTVmSUFlTl9MMWZranBra3NtQ21nUnYtNWNRc0UwMlVaXzRDaG9XQjVuaG5tNHRtb3VuU3pHRDRKbkxaTTJSZjZLYUFSbktvYnNZNVp3Y2k4Z0NvWm42dVJzamVCaHFDV2h2Q1AxTW5HU0xDSno3YWlmeWk1b1ROVy12Y0FyX3M1U2stX01RcFdPSnhpd2lOWXdiMXB0bTNUY0ZGcHBTWl9R?oc=5"
+        },
+        {
+          "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUnA3dUVwWmMwS0hjRXZwQkF4cnlhTzJNZ0Y4dE90WFAxTmNNZ3g0REFEdEZ2Y0pMQlB2ZWk5WE9VNS1PZTNZeXU3bENRcDdhRmo2aGFMM1NrNm95V200QkhBcUM0cG1JcDVNWW53UFItZWx4UU1UTGJ2OFV5MV9oMURNZFhJbHVPTlB5SkpieDFLNHBjTDJIZ2YyTlJVTmo5T0I0dkxNTHlmeGRmRjB2TGNJYkJHMVXSAbwBQVVfeXFMT19mZDYydFBCcUxOc2U5bjc4aHo5ZWhIdDk4MVM2cWxTa2VoaTdLY0szbmhPbnJjM3lhYjNWNDdhb1pPM0ltem9lMmVuU3VIZmhOR2lsNHozRHlhWXhJMkMydFI2WVpqOTRGNHA3ZThILUE1M0F4SXkwdmtoOTF3ZDdpSWJtNThEQ2JmMDJfb3huSkxJbVhBd0ljSTRyUEFxSjhGVzhMWU83eUNnVTA3a05fOVJId0tUSDFPWUc?oc=5"
+        },
+        {
+          "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW5scG9uWjBFZFIwWmRfS0dTX2lxbzRFRFFRcFRMLTQ4cEp4SmU5RFhHVU9FX1NmU1IwZVlwRUNLT003d29UMjRUZUhkaTFVQmdXMkdkSl9EM1BqVEVBR0p0TTZrY1p5cWlqQWc5RV9XUWVkLVYxM0N3WmNTM0RpUkFheXM5ZUtTTmpCYnp6d1hBM1BYeF8zMVU1eUxZdUE5dnNrTS1BbEJfbGc0aGwzOThrSdIBuAFBVV95cUxOMVRFbzF5czhjdllEQ1FObXl0VmViLTZHYW1YbEJtXzdWM2lhVXUtUWJTT0s0d2FzLTlVM3c1d1c2ZjA2NUhQNUdjcTBlSjkzLXpsdnAxRy01Y0RsTHNqZjdtalpnb1dkbmliUFFKRno1SFJCNzdEQVVjSFNRTmFkS0tzNWVmaFRoY0lOWU9BUWlpMzdIN0dta2hVcTdENEttYW9JLUI4Yjl5cFRaNkVOWjdSNkctRjBF?oc=5"
+        },
+        {
+          "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0ZudWJuZFdzazdMek5fVXhyTkhKbFFPOFJGZjVsRGFtbExQU01FYldqVjZNNS1SYkFWMnZ1TENIaFgyd28xdTB4NEw0cjBzTTdQQV9rcGVueWNwSENQUW1yVmE2TzA3NEZaeTZGVGJjNTQ1dnlqY3JTUzR3N3EwNE5TUHE3M2R0TzVGM0VaWDZQLXNoRklzUmRqUDluY3g4QnRGRG9BODRqcEV4d0o2NG1sY9IBuAFBVV95cUxQbXdzTDdESEhtWVVBXzFTczAtbXB4aVdvbmZteFRaUWstV0pnRkQzejM0NS1ST2Q4c2o0U2tfU1pUOExRazFjcDBieUNxc1l4TjBwU0loVHBtdlhEcHF3QUw4dFptb1RDNEs5c2VZeXNnOVM2aWMwYlhpQWxteGxpM0xDZmtoa1VVaHBmTUNlZnpuOVM2cTNWMHZfeFhpUFJzYkhVbzJ5WW9hMkFkS3hGZC1qT3Faa1V5?oc=5"
+        }
+      ]
+    }
+  ]
+}

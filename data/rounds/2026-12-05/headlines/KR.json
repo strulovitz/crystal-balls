@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "round": "2026-12-05",
+  "code": "KR",
+  "name": "South Korea",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-05",
+  "fetched_at": "2026-12-05T18:38:45+02:00",
+  "total_items": 45,
+  "sources": [
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "count": 18,
+      "relevant_before_cap": 18,
+      "filtered_out": 82,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5"
+        },
+        {
+          "title": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRjdCZExUcjJuSS0zMXRkNnNDV194TGlEdmthc0tTY2Uwb3hVdWNTWmRTWVBpbTRIX2FFQ0hHOXhSYXJ5YVFGQlpZQWhCSlRkQmVWSGlFZ1Jac1k0d2k3aDZpYk9kbHQ3SGh5WXBLUUNIUUh4MHduX1Rmb0hta1JDemdBMFBZR0F5NFkwQ05Nb0FhbkJrdGlTLW1QWEpRVDlHTlhWNHVXS0lvQTJnWElFaEpWNFBBcnU3QzhWeVp4d2hIOEtEa29meVUyT0c?oc=5"
+        },
+        {
+          "title": "South Korea court reduces Yoon's jail sentence in North Korea drone case to 23 years",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc01FeDZtNGJrWkc3UENVYUZXcm5JUHFNc3ZpY0UyX1NuNWJodTZzUjFyZlZQUXZJdzIzQ1hTU2thQTBMeGZjUGZmUVNoYjY2Z09pNzlfY2psSkx2U3FNZkhaQW43ajdXdHlndkpTcENDYWtjTGVpQ3YzUGpITUpiWDZqemN5NWtHVmFCYmZnUklzMm43WTVQNzlFcFdtWjNjbDdTZXNqS1Z6Mnkwdm9scEJvVlJOUVdDY2dzOTVaVl8xTzBBdVZyUW5BM08?oc=5"
+        },
+        {
+          "title": "South Korea's Supreme Court upholds 5-year prison term for former first lady Kim",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMl9NVEpRMXJ2ak1ELVk3a2hIV2hMekZZay1lNEFENGw1anNwMUptSWl0U292VF90ZlpKNzRRVEsxd1VrekpoQ1pBQkRkcVhFY2NNNFpZSFJCNkV0YjBXeXBkcDBTaWlwLVRoWVBEMmpwUzFpbXp2WENDdm1IcXlaTlp2SWQ2RWFxazRFODRjcEx4RUx4ME5ia3VFcnhFRExWazV3X1lnZ0VnUFp6a3MtQlp1U1BySWxs?oc=5"
+        },
+        {
+          "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZDcV9jdXAxeU16aElSdHZzbV82LTRjNW5kam1fSDlVSlhhZlNia21IbkozcTRRZHNhZkg5UDhIRTZuNlFFNlUzazZxNDFjN1F4VTdnXzAxZXh6cDNiN0VJLUlJS3lSRnlqbk1CSlpTM0dvaWZBa3M3Z3FRUnh0aXo5Zkh6SXFlUXMzRFQ1T1JxRHFaczYtdjlEYVQxRVluV1QtUXdieXFvTVBkWVF5ZVJHUDVDd2Nydkw4TnhIZ1NIUQ?oc=5"
+        },
+        {
+          "title": "Hyundai Motor opens $2 billion EV factory in South Korea",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXNsYzBkcllyY0REUjE0azljT2dNWWhFa29SZVpUVm5MNjRmMTlzU3c0T2YxcjRuZ0J5MzRwRG5iV2Y3a21nWi1yd2xzZjA4SmNuaW9vZHFnWmpncmVHTHBNZ2JKaWJMTEVyai1Ec3UyeDdzWXhPUkFDX055aERaa2xlbVN5OUJwZXRSS0RSOV80dXpTV2hIQkx1RVlWa0xjMWxqRGtLOWdXamRuZXJj?oc=5"
+        },
+        {
+          "title": "South Korea approves record budget increase for next year",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR19xNDN6R2xLRWw4TFVMVFM1UmtObTZyeUR5cjg1cTVncFY5QkN2eEFleVBiUjR2ZUk1eHdYTWlfUmlBNmlMRXdoQmFXRHFVZW1rUUlZMmI5OS1nVUJ3Q2w0LUx5Y2E0a00yOVRrMVhtMl8weDFVaGRrWHdxa3EzS3kwZ3owdXppb2RPdThCem1iZFJCbnZaQXgwcUlDeVZXU3ZSOE0tWnRFVURQ?oc=5"
+        },
+        {
+          "title": "South Korea to introduce public AI service on December 15, minister says",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzlGVW5uVGxsTDB5ZzlMaFpSOWFGRElXOXRYSmxGZTYzb3lfQ2owS2t1OG4wR0ZnZDVwTHprc3gzUlZkQVVIaFhtT2FTSF9MVWg1TDBUN0xLcFRKQVl5dzFYRUZpU0p3V2RhcUV0WTdQNm1XWkRyTWxSd2FIOFBDNlN4UDJQTVZKb0hxZHVHd1YwOHRIcVpfalNfWGRPU3BfdVhQdDV5VkxaNERpV1h4anlFajJDLUt5Sl8zTg?oc=5"
+        },
+        {
+          "title": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1VXUHR6YmRlem5DMUFyYnZjOW5QU1d3V3JCaWw4anVIZ1BMY2RqVkw1a0F6VXAtTmkzTkNBMzJERmwyYnViYVZrVmp1WVMweVdNbWVITElvNzcweEwtTVR6RFN2cmFWb3dhSENOOFJvSXpsQ3pHM2F2bkl3T0ZCYlpyMThGeEgzb1dwekJuc0tpOTNnOEdRWXliS3dFVld4VUN0YjhoX0tnMEVNWXVxU3FqUXNWbVRnLV9qYnpRLThLcjA?oc=5"
+        },
+        {
+          "title": "South Korea launches package to bolster locally made EVs and autonomous vehicles",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWi1wSEJkc0tyWkZIaU9XZ0NlMjlDUVB2RXJQMmJwaHNhM0xPcjc2VXZEV2lHMW0yM0JaRjNQdHg0eDN6LUhpZVdoZnBjcVFYOUFiVGh1NmRoeGhYMXhFWEd0OVQ5a0RfZkFlTWRvU3g3T0tLS09zWXFTMFpfMlgwYmZGb0ZHR1dUQUx1dERhbUY5YkNQblBzd3dHQXpQcEsxTUFNczA1cnlpOFNqVGZmZFduOHJEVjg0c2NRV3BVNHRMLVNGWXpzaVFTbDh1cFpmMnlwUG1MRlFodw?oc=5"
+        },
+        {
+          "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFBocVVxeDQtNUMwNDMxaG5MelU0cmRWWHdZRktpOW5NaGlQUWxwUGRfMlRTU1hHRWRseThjQ2JvZnk2amtFVEpmem1ibG9DZ3ZrNzFxczRVWUxSUjVlY25LcE52UmtGNVc2c0tqdmRlTEpZcGR3ampqY0hlRWF2bnp5LVI5eWl3TDBYUklyZzdTLUNJaVdRbEJ1RDdBdlhydkNzbnBmaEN0NlhSZEluZk9sQmZ4QWZSM0VldTRTWVB2MlViVXZrQmJQMUlMVUNUVHc?oc=5"
+        },
+        {
+          "title": "South Korea November exports double to record on chip boom",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5"
+        },
+        {
+          "title": "South Korea November inflation softens to 7-month low",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5"
+        },
+        {
+          "title": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2pYS2tHRUJ3R3NlVGVMVkRfcFZfV0JRV2FiSGpRS0FEcF91ekh2QWdxRUR3TmgxRTFNZ0ZhYzBmUnBTQmRWd2FuM2tHMFphc3lvVlhWTEVuTXNvS09NNlFLSXhCbHo3Z2ppb0wzaDIyUzl2NEVMRU1jLTdTZE5PMjZIZ2IydG1zUlBhOTFZaktMeUluTDVoZmpMVjdYQW1aRndqZ25DR3R1TEJtaFpPdHc4d2pSdWJNek9oTXR0cGxsdw?oc=5"
+        },
+        {
+          "title": "South Korea factory activity expands for 12th straight month, PMI shows",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmc5YWt2d1hDNmc1b3p3QnExcmJOeEVpTmpZalM5OWhkZFVEQUUwVGtBcU9yUDI4dXFmYWdsN002VkthWnhOSGplblY1ck1aWmlfUWcwUVgzRktOM2p1cDhjdlV1R1hVc2MwWlV0U1d4Z2ZVZ3VGY1U5WXZtR1I4M2xaS0RZdnpzYTBIamxydVdLM1JScHBDQkVxZkdRLUFyblBENW9nNUtqR2VYOGRXU3YwaTdYRVRkRVUyb1ZB?oc=5"
+        },
+        {
+          "title": "South Korean Mounjaro rush strains parcel services on Japan's remote island",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVUNLRG04bUtqMUZCb3RkRE1zVUdKVUhfaUR6N3R1Y3VNWDdkOVpEUFBJemdzLWZuZTlHOENyQVN0c1ZGQzlrUWtiY19lN2NDSGhvWEE1ckVtMExYVEhEZ1o0d3dhcG15VG9rM1J2ME5kbjFXYlY4MmZpMl9jYUlDZkJ3dzBKZ3pndzF1NU5sOWh2dWF2enNVUlNuczROTEhoZzNmazFzR2VQVTR2Yk5FYXJEWlZ4V3ZNT0g0RlZuNDhuVVE4NU5Gdnc4TkRlNng2NnVCeVRDS2NJOHc?oc=5"
+        },
+        {
+          "title": "South Korea to increase size of stock stabilisation fund after market slump",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5"
+        },
+        {
+          "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+          "published": "2026-11-29",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "count": 2,
+      "relevant_before_cap": 2,
+      "filtered_out": 36,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGdNdkpFbzRQb3R5Tkt0QjQzRGJLVzlPazQ0c3NKcFpxLUhlV0FIb3RqU3dwV1daZ3RrUmNwRk52VnFpaWNXY2JNc29CZk0wR3I5MFo4cFhVOFRjQWNRZ3R2M2VCbW1ld1FoUVliX0ZUa2Z4bVFBemdOMzh2ZEVYVng1YldaUVpiWHh4WVY0LU1HSXl0c2gyRHlVX0ZOUQ?oc=5"
+        },
+        {
+          "title": "Former Spain soccer coach Robert Moreno has contract extended in South Korea",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0ZHNFNRbVB6dkhqT2xScFp2d1E3VHhEQVVoNEFIUnB3a2V6QTdFRUZPY2VVNkFlcWNpZ2Z6aGttdE9PN3F2c2VnYTlWaWgzVGZycGdRTVpybzZtV1lwTmNEVzBiVi0wZmtZTkp2V2lEaENxc2tvc1dsX1JaMk0zdjN2MlZEVm90amRoag?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "afp",
+      "name": "AFP",
+      "count": 6,
+      "relevant_before_cap": 6,
+      "filtered_out": 49,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Korea says Russian jets entered air defence zone",
+          "published": "2026-12-05",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53cTVFMlZrZUs1Qkt0MGJwUFVpaGhfN3pBclJSdjcyQmx1NzlHaEdaRU5QcllzcnJaZ1lFRk9FbzlXMnFNWGNDWGszVQ?oc=5"
+        },
+        {
+          "title": "Son Heung-min says divisions at heart of South Korea team resolved",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYalItTTNoc1BPRTVNUmNpeEV4b2tSLWRIbEpWaWFXVTl5ZzM5X2hkdlFpTHljaFZzRUF3YzJtUkFLT0VjSGRDa0pqTQ?oc=5"
+        },
+        {
+          "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFdjU3R6SHJfbmJfemt5NnhpeVp0dE9oV1I3VlFZbUl2STFDWFJFdXhFN1BjYlVZOU1aRll6RGdCTktOd3JYa2I1OThyQjVRZnJwQlZkcnhhdGVGSzlybzh0dlhRMDBlcU5iZEFteWlHZkxDQ0djZlFXY0Qtb1o3TGJKYVpYWUJTYkVWYjFLWUk?oc=5"
+        },
+        {
+          "title": "Retail therapy? South Koreans embrace imaginary 'dopamine shopping'",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUNaTmNUTzNFQ3k1RzZuMk1NeDRjU21FYXhMSlFJeGE2WGR5TzBFeVU3NW10NzVOcENYLTdRenJDMm9tNXRLOVNkTm9NUXZ3MlFGcEhCWUdpdUNMSGV1cG5lZVE3OHBpelFxZ25oYklEaEJfb0RzbThIX2oxeUx6SHpvUGZ1M1drbjhBUTV4MG0?oc=5"
+        },
+        {
+          "title": "Japan island overwhelmed by South Korean rush for cheap 'weight-loss' drug",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjEtNlNHekd0c2hXZXFnbUFRV0JlU2xfYUU4YVA0YWJMaWJqczIzV25JVlh6Y1NkZ251Q3c4LVhzb1AyUzJxTGo4R0RDM1A1SnZhc2lVRVcyVGl0VWp2cS1pUVBaVkl0dXh1MHhMMHlCdDF2UUVWNDh0ZFJTellodThfMEpRSkR3TzU4TmtKcVg1Zw?oc=5"
+        },
+        {
+          "title": "South Korea's Moreno to stay on for Asian Cup",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tbzZ6LUpqUVdYdXJHM1oyVXpIa3dmeFZIMmY2RWRTYkxTNEp5TDVLYkpXd3VSZUpaT05jRlJfOXA2elk4MTBpNldxWVlYaEt3aXFVa0JCcW9UNW9uaWxRZDhhZ2FMakxu?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "count": 1,
+      "relevant_before_cap": 1,
+      "filtered_out": 35,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Korea vs Belgium: Friendlies Women stats & head-to-head",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kUmJabVVyMVhpemYwWG1vdUxNTFRVd2JTZkVlV3l6T2ZjOVNJZFhmbVgzVl9iWFhhYkRNVUo5LVdFUGE0Z0RETjNHdnJVaWZVVzdZUWdJazlOaUduQzYxeS03SQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 17,
+      "out_of_window": 0,
+      "items": []
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "count": 0,
+      "relevant_before_cap": 0,
+      "filtered_out": 83,
+      "out_of_window": 1,
+      "items": []
+    },
+    {
+      "id": "tv5monde",
+      "name": "TV5Monde",
+      "count": 2,
+      "relevant_before_cap": 2,
+      "filtered_out": 11,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "Corée du Sud : perquisition chez un homme après des menaces contre Anthropic",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFEwc3oxUWVORjV5LVJSU0xTNU9Sb196V0FXenFNb09UdUJZYkJnb1JrOHQtNzZUUVZKM3ZlTjRMU05OZFVGbVAyVHo5R1dyNGJjcFR5eURpbTlMblNJY2ljaExYVWlXUWpySXJzTEI5b2J2ZGdjUURJSVhRRWVYX21uMi1CRkpsRzZNSTQ0dThYTzB0MXV1RzBWZ0JkMmstRjh3X3pIbGp4ZVJTMDVSVGdoQUdLaWxCZ3I3b08tazZ0RDFCQjZJ?oc=5"
+        },
+        {
+          "title": "En Corée du Sud, les sites de 'shopping fictif' séduisent une jeunesse en quête de dopamine",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFczbnBUOXlUZzhFdTlVQklmeFBLdl9obVoydEY0aFlVSGM0R1B5NDc5bVhwdlNUY1dOOHdfaG9MMlByd001dGgtTnBOblI3azZnanZaeGY2NUtzZW1TSnBDVTZOcTNkclBNQzViUmZmTHE5Y0JLbDNEYVFJNTJZUGFlVmFrOG5Va1k1N0tNdG1fd3I0MUMxZ04wNlhNYnlTelFia0JkU0Q2eTg1Nzk1VlFZNGdpa3c2SngwQi1RTWFZeEdpOEdTMUhoNVlZajJISFdwRg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "count": 9,
+      "relevant_before_cap": 9,
+      "filtered_out": 90,
+      "out_of_window": 1,
+      "items": [
+        {
+          "title": "Home Prices in Seoul Drop After Rising Every Week for Almost Two Years",
+          "published": "2026-12-03",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQWZqaW83T003bWNTMDhGTVo4Q0dYRzJQSHJoM1ZyNjF0aVY5THktT1UyTVhieTJpLXNoajhELU13ZEJBSmtreWY2Vm9fWFQ4WDVjNm1nM2ZOUHFKakVVMFgtbmJXc0ZhcElpLXE1d2dnb3VrZWlzQnpOSXpKTW5OWGlnZnpTcWxrY0pDNFFYM3NIZ3Q0eEl1STJtVmdZWUpabS1qR19QbnBMYWlILUl3NG5yMHg?oc=5"
+        },
+        {
+          "title": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+          "published": "2026-12-02",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDBPMG9uSnhlQk1EWDItQ0lLX0JOUGF5bHpqbmhOQXJRbVhKdmxSQzczbHRpUHBqY2xETi1vMmtrVzFJd0lELUZ5RjhLWGh2TFhteFFCQS1ZOXQyM3kyb2Nfa3JSRHF4bUtMRTh3VEoyeHVZNEJGc3FkdEFxa2p1VWRiQS1aZXQxdWppcVVFUEJUMUdGbkJWck1WRk1qRUNiNTZaUGJjY0VqT0NKNnZVcGpvcw?oc=5"
+        },
+        {
+          "title": "South Korea Plans EV Subsidy, Tax Credit Overhaul to Counter BYD",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzIxbUR4V2lCaVlvN2dwMl9jX1JvUmpSRVZyUzZ2VE0yT2U5dlJLY0ZlQUdUNFcwMkk4NUgtUnpubVhaVHF2cXJmNG5OXzNjSERycXV5NHVQanJ5Y1ZyY0wxbDFtdThjQjRFVVR1ckZ0Z0tGaHVrVUE2eDlwWXhUMEVBc3ZxMVFQTi1LYjhhOXFBODItNkxxcnJIMTdkU1NHMEg3VlU4QzliYUYyYU1tWU9ndG4?oc=5"
+        },
+        {
+          "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5"
+        },
+        {
+          "title": "South Korea Exports Extend Robust Growth Despite AI Market Rout",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmdCN3ZSV2JfOEdabk1VTm1iWDloVmtsSFoxbUM0OXNLWXJwYVRwN0RWZkRYSGRLX1RJSG96WDRDNGp6WG82YzFDNjhyRVBRUDB0eUtnUkdRdTlwVnZoUmw0TFNmMEJTOFg2SHBfQ19keGJOVnRsVzNwdVZVVm9BX3d6TjhxTFYxY24wWVlwWFg2ODNnd192ODBQbUN1ZUpxczBwWl9RaHVwOFRyYUYwdVlsSnI?oc=5"
+        },
+        {
+          "title": "Why South Korea Isn’t Afraid of an AI Reckoning",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5"
+        },
+        {
+          "title": "How South Korea Compares With Other Stock Bubbles",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHVzcktTcnNVRG0wdUhjNFJMX2VrLTV3TWlOQm41Wm4yUDRZQVRPNWJfS19DamtjdENzMmkyeEY3VnkxYklfLXFjb3o3WTlVQ2RiRlhVWHpKUEItcnpmMXBKN0JLQmVwY05fdGtfamVpNk5NUXJBMVljOTI5d3AyZWEtVV8yOVIzU3FCcnJiQ2piRHhwWW1IYnVUbDMzVTQzTks0Unpn?oc=5"
+        },
+        {
+          "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
+          "published": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQy01Yk5rQzBNeXRNTkFlRnVFUFNrUlRENG1lclhZZDdZZU93RlpDOG5jMjMwR2R5VnljQ3pfa2NFeDh3eExySzA4NDVrampjQjJfOWlSVmczYmFpRXA0amFESkZxTkJRZDBrQjM5RjNmcENtN29ZajFiUElEanQtVWV2cGtzSHRYcHV5Q0NMaVRULUlKdUVZNTVsd05MWms4SDRJMnFpcUJLdmltUW9Ua0l0dw?oc=5"
+        },
+        {
+          "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+          "published": "2026-11-29",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelk4dmNiYy1md0VoWktBTnhjZ2pGN3JhUTRFaDQwSW9GZVVvLUd5S1NlbGJhOU9RSUhQcWJFQXBhNTBPaVNHNWZxVnlmZ0dyWS1DVlI4c1d1OHMyMklXeWJBWGRkcjVBbVBvZ2tmaVFpQWhFMXROeUFYUW9sN2twOTZDMmotdUNxR18wWHFXRXh0WVdvZ3BlVUJaQTZYaXI0RGZPZ3l5LVJ1RzB3cTJkeUhtNGU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "wsj",
+      "name": "Wall Street Journal",
+      "count": 2,
+      "relevant_before_cap": 2,
+      "filtered_out": 52,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNmZjBua0VVdU1wNU43dmpzelZGV0IwWmVEZTg4YWRBNzhrdUNTVHJHa2x6dDJfd3NONjRWekUyUnI2OHlTQ2pmRE8xNjBNbER6bGVVdHpsLWxHc0xkRTBHWkpnNWd1TlFjZ1FoalduYkthalJrUWNzbnNwZXhRU2tiS1dYRnlyVUJkdzBWU3FJWlJHOXpzWGM1eGp6Q0x4VDcxZnNEa2QxVy03R2o4VEh3TkJhSkRz?oc=5"
+        },
+        {
+          "title": "South Korea’s Inflation Eases in November",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "count": 2,
+      "relevant_before_cap": 2,
+      "filtered_out": 54,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1J2cWZuSlBORDh0TUp5YTc5em5zV2RxQTN1MGpVT0wxemR0NFlmclVkNVVXeTdXTENEVWFsMTU3eThUQVZNWmo0c3BhSzR6anhNN0FYVFhCdjFSeVdLbWV5U1Z0aVc3MTdKU2owT3dSOVR2Y0VPdzFia3huNWRQUDliZkc?oc=5"
+        },
+        {
+          "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa3FBUHdaWl96X0wxeWFnOWZ1Ql9tUzhJUUZyazA3c0Y5T0trUE1hcmxEU2w0NlVvQmpBQjBWN0lyOUVqTGZhRkZQci14Zk81VUctLTlsNVpvellzTkZobWpZcWFVcHdVcXg3N0x2YS1kX2xIRmxwTWNCMkotRVM0VFo3TmI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "count": 2,
+      "relevant_before_cap": 2,
+      "filtered_out": 9,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Korea's Kospi reverses course to plunge after flirting with bull market territory",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UW9JT0ZNdkNKRzYxTXFsTFMyanU1UGtvTHBjVUpyYXFqM0J6ZzAtRWtoangtcDlvTGo3Zm14dlVtXzd0OFBRdmRVSENQV0k5a2JROW82azB3elBFbnZHVlVOZEtoS3ZwUUhyMWU1RWtEY09Uc1E?oc=5"
+        },
+        {
+          "title": "South Korea exports more than double in November as chip shipments surge 265%",
+          "published": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3lEVmxVaFRrc2N1TFg3VWJ0Z2pCT0psRmtmbll2UHNjcFQxVWRzOXFqME10eVZWMnpsUE5Oa19QRW9jOFFYVjF3XzJzNEpsY0llcTJBX2dackx2LUYzUjVjcnhTQjJyQlRRYThQUHVnUlBWVWN5cVljMlRCWWdkMUc4QUpRR2dKSGZwcTFMV2EwVkU0TUdFeHlBS1pSREnSAaQBQVVfeXFMTXN5bTVtUjU2WFY4d3RIWERXUlpwendXWGFlQWF4YTNnYnBUVTNoSzZfc0NuMTJaWUx1b043NjRLU2tsV1JxZGtGbGUtRnN1QXhpVFVsNG5fbjhZTkNjQzUzU3F6LTluMllIN0tlNTdmbGczcVVDMmtMMzZJaVZGd3ZBUXdZekduYldGYWNxb0xfd0Q4MTZRXzdmbGVVZzRTcXR2Tmg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "count": 1,
+      "relevant_before_cap": 1,
+      "filtered_out": 21,
+      "out_of_window": 0,
+      "items": [
+        {
+          "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+          "published": "2026-12-04",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMm9Sc0c4UjhQUmNicC1zY1lfNGEzZzl4dUJXdF81YThlbGJLZ2FMbXVFWnN3ZFNnMURTNUFVZlFFajd2VUU3SmdFcXllMko2em5fS3NWNjZicElsVFdUSmZqYldFamJKOHlzckRUQUNhVnMzaEhhTmVRUGEtRTFFWVVseVFsSXA1Y1Q4NTNHSlVqRkNOU2J6ZUtQUXdKdGdJWnBSOUhhM3kxU0RCajZBY2Z5dU1Cd9IBuwFBVV95cUxORHJBWXhQcktEZFN5NnoxRThRVTdMZ2FJR3VvbExZQzdEVXFQUFRrTmJfM2VDejZidlQ3M09PZjQ3Z0xKc2dXTldBNmFhMVlqZjNSNnY1RDRWbUxzUmpVYlFZbFZfTW5JWnh0bEpDYjFfbFVzQ1NyWldLWTJOWm55SlFFTXdlc01nbERTWXRxUGtlbk9HSzREOHZZZlZzUUNWU3ZIZ3lPdzRGbzFzU1ZTZDA4c1ZYSFZfSGtB?oc=5"
+        }
+      ]
+    }
+  ]
+}
